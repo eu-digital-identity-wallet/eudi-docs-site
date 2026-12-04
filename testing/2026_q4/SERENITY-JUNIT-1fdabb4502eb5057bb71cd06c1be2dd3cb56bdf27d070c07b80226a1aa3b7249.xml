@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="2" failures="0" name="Issuance and presentation - PID (MSO Mdoc)" skipped="0" tests="4" time="1436.43" timestamp="2026-10-07 09:06:19"><testcase name="Successful credential issuance and presentation with selective disclosure - Python Issuer - PID (MSO Mdoc)"/><testcase name="Successful credential issuance and presentation with selective disclosure - Kotlin Issuer - PID (MSO Mdoc)"><error message="java.io.IOException: HTTP/1.1 header parser received no bytes" type="java.io.UncheckedIOException">java.io.IOException: HTTP/1.1 header parser received no bytes</error><system-err>java.io.IOException: HTTP/1.1 header parser received no bytes
+io.appium.java_client.internal.filters.AppiumIdempotencyFilter.lambda$apply$0(AppiumIdempotencyFilter.java:35)
+io.appium.java_client.internal.filters.AppiumUserAgentFilter.lambda$apply$0(AppiumUserAgentFilter.java:86)
+</system-err></testcase></testsuite>

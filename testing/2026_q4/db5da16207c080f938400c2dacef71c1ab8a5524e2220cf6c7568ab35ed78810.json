@@ -1,0 +1,546 @@
+{
+  "name": "Complete data deletion request initiation flow",
+  "id": "initiate-a-data-deletion-request;complete-data-deletion-request-initiation-flow",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/validateAccessCertificateIssuanceFlow:Complete data deletion request initiation flow",
+  "methodName": "Complete data deletion request initiation flow",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Complete data deletion request initiation flow ({credential=PID (SD-JWT), issuer=Kotlin})",
+      "duration": 387431,
+      "startTime": "2026-12-04T11:31:53.051382+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 37,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user issues the PID (SD-JWT) attestation using Kotlin",
+          "duration": 196700,
+          "startTime": "2026-12-04T11:32:23.363961+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "Given the authenticated user has selected presentation transaction from the Wallet History",
+          "duration": 3203,
+          "startTime": "2026-12-04T11:35:40.068015+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "When the Presentation Information screen is shown",
+          "duration": 336,
+          "startTime": "2026-12-04T11:35:43.272433+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "Then the intended use of the presentation request is visible",
+          "duration": 1150,
+          "startTime": "2026-12-04T11:35:43.609628+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "And the applicable privacy policy is displayed when available",
+          "duration": 767,
+          "startTime": "2026-12-04T11:35:44.761588+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "And the attributes shared during the presentation transaction are listed",
+          "duration": 5286,
+          "startTime": "2026-12-04T11:35:45.530329+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "And the Initiate Deletion Request button is presented",
+          "duration": 2897,
+          "startTime": "2026-12-04T11:35:50.818097+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "When the user taps the Initiate Deletion Request button",
+          "duration": 1000,
+          "startTime": "2026-12-04T11:35:53.716742+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "Then an informational screen appears explaining that the user is about to leave the Wallet",
+          "duration": 312,
+          "startTime": "2026-12-04T11:35:54.718291+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "And the screen clarifies that the Wallet facilitates the initiation of the request by opening the appropriate communication channel",
+          "duration": 350,
+          "startTime": "2026-12-04T11:35:55.031358+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "And the screen notes that the Wallet does not submit, manage or track the request",
+          "duration": 327,
+          "startTime": "2026-12-04T11:35:55.383205+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "And the screen informs that the user is responsible for completing and submitting the request outside the Wallet",
+          "duration": 0,
+          "startTime": "2026-12-04T11:35:55.711762+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "And the screen states that the Relying Party is responsible for evaluating and processing the request",
+          "duration": 317,
+          "startTime": "2026-12-04T11:35:55.712449+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "Given the WRPRC holds a website for the Relying Party",
+          "duration": 0,
+          "startTime": "2026-12-04T11:35:56.030652+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "Then a single action button labelled Continue to [Relying Party]'s website is shown",
+          "duration": 316,
+          "startTime": "2026-12-04T11:35:56.031400+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "When the user activates the Continue to [Relying Party]'s website button",
+          "duration": 412,
+          "startTime": "2026-12-04T11:35:56.349289+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "Then the Relying Party website opens in the device's default browser",
+          "duration": 10498,
+          "startTime": "2026-12-04T11:35:56.762684+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "And the Wallet logs the data deletion request initiation",
+          "duration": 1559,
+          "startTime": "2026-12-04T11:36:07.262850+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 20,
+          "description": "When the user presses the Back navigation button",
+          "duration": 930,
+          "startTime": "2026-12-04T11:36:08.823457+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 21,
+          "description": "Then the Wallet navigates back to the Presentation Information screen",
+          "duration": 372,
+          "startTime": "2026-12-04T11:36:09.755098+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 22,
+          "description": "Given the WRPRC contains no contact information",
+          "duration": 10948,
+          "startTime": "2026-12-04T11:36:10.128024+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 23,
+          "description": "Then data deletion request cannot be initiated for PID (SD-JWT) using Kotlin",
+          "duration": 116459,
+          "startTime": "2026-12-04T11:36:21.077589+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 24,
+          "description": "And the Initiate Deletion Request button remains disabled",
+          "duration": 2886,
+          "startTime": "2026-12-04T11:38:17.537585+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "description": "2: Complete data deletion request initiation flow ({credential=PID (SD-JWT), issuer=Python})",
+      "duration": 499469,
+      "startTime": "2026-12-04T11:38:20.526228+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 38,
+      "children": [
+        {
+          "number": 26,
+          "description": "Given the user issues the PID (SD-JWT) attestation using Python",
+          "duration": 230502,
+          "startTime": "2026-12-04T11:38:45.111880+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 27,
+          "description": "Given the authenticated user has selected presentation transaction from the Wallet History",
+          "duration": 2960,
+          "startTime": "2026-12-04T11:42:35.614667+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 28,
+          "description": "When the Presentation Information screen is shown",
+          "duration": 344,
+          "startTime": "2026-12-04T11:42:38.575882+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 29,
+          "description": "Then the intended use of the presentation request is visible",
+          "duration": 1164,
+          "startTime": "2026-12-04T11:42:38.921287+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 30,
+          "description": "And the applicable privacy policy is displayed when available",
+          "duration": 680,
+          "startTime": "2026-12-04T11:42:40.086760+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 31,
+          "description": "And the attributes shared during the presentation transaction are listed",
+          "duration": 5296,
+          "startTime": "2026-12-04T11:42:40.768300+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 32,
+          "description": "And the Initiate Deletion Request button is presented",
+          "duration": 2857,
+          "startTime": "2026-12-04T11:42:46.065827+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 33,
+          "description": "When the user taps the Initiate Deletion Request button",
+          "duration": 996,
+          "startTime": "2026-12-04T11:42:48.924608+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 34,
+          "description": "Then an informational screen appears explaining that the user is about to leave the Wallet",
+          "duration": 319,
+          "startTime": "2026-12-04T11:42:49.921767+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 35,
+          "description": "And the screen clarifies that the Wallet facilitates the initiation of the request by opening the appropriate communication channel",
+          "duration": 295,
+          "startTime": "2026-12-04T11:42:50.242574+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 36,
+          "description": "And the screen notes that the Wallet does not submit, manage or track the request",
+          "duration": 328,
+          "startTime": "2026-12-04T11:42:50.538865+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 37,
+          "description": "And the screen informs that the user is responsible for completing and submitting the request outside the Wallet",
+          "duration": 0,
+          "startTime": "2026-12-04T11:42:50.868209+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 38,
+          "description": "And the screen states that the Relying Party is responsible for evaluating and processing the request",
+          "duration": 304,
+          "startTime": "2026-12-04T11:42:50.868837+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 39,
+          "description": "Given the WRPRC holds a website for the Relying Party",
+          "duration": 0,
+          "startTime": "2026-12-04T11:42:51.174400+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 40,
+          "description": "Then a single action button labelled Continue to [Relying Party]'s website is shown",
+          "duration": 310,
+          "startTime": "2026-12-04T11:42:51.174932+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 41,
+          "description": "When the user activates the Continue to [Relying Party]'s website button",
+          "duration": 333,
+          "startTime": "2026-12-04T11:42:51.486867+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 42,
+          "description": "Then the Relying Party website opens in the device's default browser",
+          "duration": 10614,
+          "startTime": "2026-12-04T11:42:51.821311+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 43,
+          "description": "And the Wallet logs the data deletion request initiation",
+          "duration": 1606,
+          "startTime": "2026-12-04T11:43:02.437312+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 44,
+          "description": "When the user presses the Back navigation button",
+          "duration": 828,
+          "startTime": "2026-12-04T11:43:04.044449+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 45,
+          "description": "Then the Wallet navigates back to the Presentation Information screen",
+          "duration": 335,
+          "startTime": "2026-12-04T11:43:04.873995+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 46,
+          "description": "Given the WRPRC contains no contact information",
+          "duration": 10573,
+          "startTime": "2026-12-04T11:43:05.211149+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 47,
+          "description": "Then data deletion request cannot be initiated for PID (SD-JWT) using Python",
+          "duration": 203353,
+          "startTime": "2026-12-04T11:43:15.784821+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 48,
+          "description": "And the Initiate Deletion Request button remains disabled",
+          "duration": 793,
+          "startTime": "2026-12-04T11:46:39.139596+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/validateAccessCertificateIssuanceFlow",
+    "storyName": "Initiate a data deletion request",
+    "displayName": "Initiate a data deletion request",
+    "path": "android/regressionTests/Automated_Regression_Tests/validateAccessCertificateIssuanceFlow",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "validateAccessCertificateIssuanceFlow",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to initiate a data deletion request to Relying Parties that have received my personal data,\n  So that I can exercise my GDPR rights and maintain control over my personal data",
+    "type": "feature"
+  },
+  "title": "Complete data deletion request initiation flow",
+  "description": "",
+  "tags": [
+    {
+      "name": "rerun_test",
+      "type": "tag",
+      "displayName": "rerun_test"
+    },
+    {
+      "name": "US_IDDR",
+      "type": "tag",
+      "displayName": "US_IDDR"
+    },
+    {
+      "name": "US_IDDR_TC_01",
+      "type": "tag",
+      "displayName": "US_IDDR_TC_01"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    }
+  ],
+  "startTime": "2026-12-04T11:31:53.050569+02:00[Europe/Athens]",
+  "endTime": "2026-12-04T11:46:39.996838+02:00[Europe/Athens]",
+  "duration": 227014,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (SD-JWT)",
+          "Kotlin"
+        ],
+        "lineNumber": 37,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (SD-JWT)",
+          "Python"
+        ],
+        "lineNumber": 38,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user issues the <credential> attestation using <issuer>\n\rGiven the authenticated user has selected presentation transaction from the Wallet History\n\rWhen the Presentation Information screen is shown\n\rThen the intended use of the presentation request is visible\n\rAnd the applicable privacy policy is displayed when available\n\rAnd the attributes shared during the presentation transaction are listed\n\rAnd the Initiate Deletion Request button is presented\n\rWhen the user taps the Initiate Deletion Request button\n\rThen an informational screen appears explaining that the user is about to leave the Wallet\n\rAnd the screen clarifies that the Wallet facilitates the initiation of the request by opening the appropriate communication channel\n\rAnd the screen notes that the Wallet does not submit, manage or track the request\n\rAnd the screen informs that the user is responsible for completing and submitting the request outside the Wallet\n\rAnd the screen states that the Relying Party is responsible for evaluating and processing the request\n\rGiven the WRPRC holds a website for the Relying Party\n\rThen a single action button labelled Continue to [Relying Party]'s website is shown\n\rWhen the user activates the Continue to [Relying Party]'s website button\n\rThen the Relying Party website opens in the device's default browser\n\rAnd the Wallet logs the data deletion request initiation\n\rWhen the user presses the Back navigation button\n\rThen the Wallet navigates back to the Presentation Information screen\n\rGiven the WRPRC contains no contact information\n\rThen data deletion request cannot be initiated for <credential> using <issuer>\n\rAnd the Initiate Deletion Request button remains disabled\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user issues the <credential> attestation using <issuer>\nGiven the authenticated user has selected presentation transaction from the Wallet History\nWhen the Presentation Information screen is shown\nThen the intended use of the presentation request is visible\nAnd the applicable privacy policy is displayed when available\nAnd the attributes shared during the presentation transaction are listed\nAnd the Initiate Deletion Request button is presented\nWhen the user taps the Initiate Deletion Request button\nThen an informational screen appears explaining that the user is about to leave the Wallet\nAnd the screen clarifies that the Wallet facilitates the initiation of the request by opening the appropriate communication channel\nAnd the screen notes that the Wallet does not submit, manage or track the request\nAnd the screen informs that the user is responsible for completing and submitting the request outside the Wallet\nAnd the screen states that the Relying Party is responsible for evaluating and processing the request\nGiven the WRPRC holds a website for the Relying Party\nThen a single action button labelled Continue to [Relying Party]'s website is shown\nWhen the user activates the Continue to [Relying Party]'s website button\nThen the Relying Party website opens in the device's default browser\nAnd the Wallet logs the data deletion request initiation\nWhen the user presses the Back navigation button\nThen the Wallet navigates back to the Presentation Information screen\nGiven the WRPRC contains no contact information\nThen data deletion request cannot be initiated for <credential> using <issuer>\nAnd the Initiate Deletion Request button remains disabled",
+  "annotatedResult": "SUCCESS"
+}

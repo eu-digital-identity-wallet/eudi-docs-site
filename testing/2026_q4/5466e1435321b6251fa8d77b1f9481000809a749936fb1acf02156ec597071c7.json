@@ -1,0 +1,384 @@
+{
+  "name": "User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "id": "present-digital-attestations-via-browser-using-eudi-wallet-on-same-device;user-presents-an-attestation-to-a-relying-party-through-the-digital-credentials-api-selector-on-the-same-device",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/remoteAttestationPresentationWithDigitalCredentialsAPISameDevice:User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "methodName": "User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device ({credential=PID (MSO Mdoc), issuer=Python})",
+      "duration": 290291,
+      "startTime": "2026-12-02T19:53:37.331035Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 27,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user issues a PID (MSO Mdoc) attestation using Python",
+          "duration": 203140,
+          "startTime": "2026-12-02T19:54:10.665070Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "And the user is on the Home screen of the Wallet",
+          "duration": 413,
+          "startTime": "2026-12-02T19:57:33.807171Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And the user opens the Relying Party service page on the same device",
+          "duration": 11007,
+          "startTime": "2026-12-02T19:57:34.221813Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "Then the browser presents a selector listing the matching attestations",
+          "duration": 24967,
+          "startTime": "2026-12-02T19:57:45.230595Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "And each listed attestation shows its credential type and the Wallet Unit that holds it",
+          "duration": 2110,
+          "startTime": "2026-12-02T19:58:10.199464Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "And the selector marks which Wallet Unit each listed attestation belongs to",
+          "duration": 0,
+          "startTime": "2026-12-02T19:58:12.310722Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "When the user picks one of the listed attestations",
+          "duration": 1056,
+          "startTime": "2026-12-02T19:58:12.311519Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "Then the matching Wallet Unit launches automatically",
+          "duration": 6195,
+          "startTime": "2026-12-02T19:58:13.368571Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "And the presentation request screen displays the requested attestations and their attributes",
+          "duration": 1466,
+          "startTime": "2026-12-02T19:58:19.564716Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "When the user consents to share the requested attributes",
+          "duration": 1167,
+          "startTime": "2026-12-02T19:58:21.031694Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "Then the Wallet prompts the user for a six-digit PIN",
+          "duration": 276,
+          "startTime": "2026-12-02T19:58:22.200032Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "When the user enters their six-digit PIN correctly",
+          "duration": 1727,
+          "startTime": "2026-12-02T19:58:22.476914Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "Then the attestation is shared successfully",
+          "duration": 904,
+          "startTime": "2026-12-02T19:58:24.205265Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the Relying Party confirms the verification was successful in the browser",
+          "duration": 2458,
+          "startTime": "2026-12-02T19:58:25.110740Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "description": "2: User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device ({credential=PID (MSO Mdoc), issuer=Kotlin})",
+      "duration": 199229,
+      "startTime": "2026-12-02T19:58:27.707709Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 28,
+      "children": [
+        {
+          "number": 17,
+          "description": "Given the user issues a PID (MSO Mdoc) attestation using Kotlin",
+          "duration": 122316,
+          "startTime": "2026-12-02T19:58:51.366967Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "And the user is on the Home screen of the Wallet",
+          "duration": 448,
+          "startTime": "2026-12-02T20:00:53.688162Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "And the user opens the Relying Party service page on the same device",
+          "duration": 10828,
+          "startTime": "2026-12-02T20:00:54.136981Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 20,
+          "description": "Then the browser presents a selector listing the matching attestations",
+          "duration": 25151,
+          "startTime": "2026-12-02T20:01:04.965637Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 21,
+          "description": "And each listed attestation shows its credential type and the Wallet Unit that holds it",
+          "duration": 1545,
+          "startTime": "2026-12-02T20:01:30.117945Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 22,
+          "description": "And the selector marks which Wallet Unit each listed attestation belongs to",
+          "duration": 0,
+          "startTime": "2026-12-02T20:01:31.664176Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 23,
+          "description": "When the user picks one of the listed attestations",
+          "duration": 1155,
+          "startTime": "2026-12-02T20:01:31.664639Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 24,
+          "description": "Then the matching Wallet Unit launches automatically",
+          "duration": 5415,
+          "startTime": "2026-12-02T20:01:32.820801Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 25,
+          "description": "And the presentation request screen displays the requested attestations and their attributes",
+          "duration": 2067,
+          "startTime": "2026-12-02T20:01:38.236948Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 26,
+          "description": "When the user consents to share the requested attributes",
+          "duration": 1161,
+          "startTime": "2026-12-02T20:01:40.304858Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 27,
+          "description": "Then the Wallet prompts the user for a six-digit PIN",
+          "duration": 296,
+          "startTime": "2026-12-02T20:01:41.466930Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 28,
+          "description": "When the user enters their six-digit PIN correctly",
+          "duration": 1689,
+          "startTime": "2026-12-02T20:01:41.764139Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 29,
+          "description": "Then the attestation is shared successfully",
+          "duration": 882,
+          "startTime": "2026-12-02T20:01:43.454135Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 30,
+          "description": "And the Relying Party confirms the verification was successful in the browser",
+          "duration": 2549,
+          "startTime": "2026-12-02T20:01:44.337272Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/remoteAttestationPresentationWithDigitalCredentialsAPISameDevice",
+    "storyName": "Present Digital Attestations via Browser using EUDI Wallet on Same Device",
+    "displayName": "Present Digital Attestations via Browser using EUDI Wallet on Same Device",
+    "path": "android/regressionTests/Automated_Regression_Tests/remoteAttestationPresentationWithDigitalCredentialsAPISameDevice",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "remoteAttestationPresentationWithDigitalCredentialsAPISameDevice",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to present digital attestations to a requestor Relying Party residing on the same device as my EUDI Wallet, by utilising browser capabilities\n  So that I can provide verified information through the browser seamlessly, without manual app switching.",
+    "type": "feature"
+  },
+  "title": "User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_RAPDCAPISD",
+      "type": "tag",
+      "displayName": "US_RAPDCAPISD"
+    },
+    {
+      "name": "US_RAPDCAPISD_TC_01",
+      "type": "tag",
+      "displayName": "US_RAPDCAPISD_TC_01"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:53:37.330905Z[UTC]",
+  "endTime": "2026-12-02T20:01:46.938317Z[UTC]",
+  "duration": 236474,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python"
+        ],
+        "lineNumber": 27,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Kotlin"
+        ],
+        "lineNumber": 28,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user issues a <credential> attestation using <issuer>\n\rAnd the user is on the Home screen of the Wallet\n\rAnd the user opens the Relying Party service page on the same device\n\rThen the browser presents a selector listing the matching attestations\n\rAnd each listed attestation shows its credential type and the Wallet Unit that holds it\n\rAnd the selector marks which Wallet Unit each listed attestation belongs to\n\rWhen the user picks one of the listed attestations\n\rThen the matching Wallet Unit launches automatically\n\rAnd the presentation request screen displays the requested attestations and their attributes\n\rWhen the user consents to share the requested attributes\n\rThen the Wallet prompts the user for a six-digit PIN\n\rWhen the user enters their six-digit PIN correctly\n\rThen the attestation is shared successfully\n\rAnd the Relying Party confirms the verification was successful in the browser\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user issues a <credential> attestation using <issuer>\nAnd the user is on the Home screen of the Wallet\nAnd the user opens the Relying Party service page on the same device\nThen the browser presents a selector listing the matching attestations\nAnd each listed attestation shows its credential type and the Wallet Unit that holds it\nAnd the selector marks which Wallet Unit each listed attestation belongs to\nWhen the user picks one of the listed attestations\nThen the matching Wallet Unit launches automatically\nAnd the presentation request screen displays the requested attestations and their attributes\nWhen the user consents to share the requested attributes\nThen the Wallet prompts the user for a six-digit PIN\nWhen the user enters their six-digit PIN correctly\nThen the attestation is shared successfully\nAnd the Relying Party confirms the verification was successful in the browser",
+  "annotatedResult": "SUCCESS"
+}

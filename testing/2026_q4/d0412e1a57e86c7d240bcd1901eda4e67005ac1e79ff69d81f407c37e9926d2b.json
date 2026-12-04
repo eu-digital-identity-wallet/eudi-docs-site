@@ -1,0 +1,354 @@
+{
+  "name": "Issuing and storing PID in both mdoc and SD-JWT VC formats",
+  "id": "pid-07-issuing-mdoc-and-sd-jwt-pid-together-at-once;issuing-and-storing-pid-in-both-mdoc-and-sd-jwt-vc-formats",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/issuingMdocAndSdjwtPidTogetherAtOnce:Issuing and storing PID in both mdoc and SD-JWT VC formats",
+  "methodName": "Issuing and storing PID in both mdoc and SD-JWT VC formats",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Issuing and storing PID in both mdoc and SD-JWT VC formats ({credential=PID (MSO Mdoc), issuer=Python, issuance_method=from list, issue_scenario=same device})",
+      "duration": 4723,
+      "startTime": "2026-12-02T19:15:52.809910+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 27,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given a wallet user navigates to Documents section and selects to add from a list PID (MSO Mdoc) using Python",
+          "duration": 24626,
+          "startTime": "2026-12-02T20:26:11.827917+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "When the documents on list are displayed using from list",
+          "duration": 93301,
+          "startTime": "2026-12-02T20:26:36.455506+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "Then the user can see one PID option without format indication on a same device for the PID (MSO Mdoc) and from list",
+          "duration": 0,
+          "startTime": "2026-12-02T20:28:09.758111+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the wallet user requests a PID issuance",
+          "duration": 0,
+          "startTime": "2026-12-02T20:28:09.759335+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "And the PID provider processes the request of issuance",
+          "duration": 0,
+          "startTime": "2026-12-02T20:28:09.759892+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "Then both ISO mdoc and SD-JWT VC formats are generated the same time",
+          "duration": 0,
+          "startTime": "2026-12-02T20:28:09.760311+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "And both formats are delivered to user's wallet in a secure transaction",
+          "duration": 27758,
+          "startTime": "2026-12-02T20:28:09.760744+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "And both formats are stored in wallet",
+          "duration": 29735,
+          "startTime": "2026-12-02T20:28:37.519999+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "And both formats are accessible in Documents section",
+          "duration": 0,
+          "startTime": "2026-12-02T20:29:07.256339+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "And they appear as PID mdoc and PID sd-jwt docs",
+          "duration": 0,
+          "startTime": "2026-12-02T20:29:07.257128+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "When service requests PID-based identity verification",
+          "duration": 0,
+          "startTime": "2026-12-02T20:29:07.257420+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "Then the wallet automatically selects appropriate format for Python",
+          "duration": 75033,
+          "startTime": "2026-12-02T20:29:07.257647+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "description": "2: Issuing and storing PID in both mdoc and SD-JWT VC formats ({credential=PID (MSO Mdoc), issuer=Kotlin, issuance_method=from list, issue_scenario=same device})",
+      "duration": 213125,
+      "startTime": "2026-12-02T19:15:57.566439+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 28,
+      "children": [
+        {
+          "number": 15,
+          "description": "Given a wallet user navigates to Documents section and selects to add from a list PID (MSO Mdoc) using Kotlin",
+          "duration": 24694,
+          "startTime": "2026-12-02T19:16:03.544766+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "When the documents on list are displayed using from list",
+          "duration": 58772,
+          "startTime": "2026-12-02T19:16:28.240145+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "Then the user can see one PID option without format indication on a same device for the PID (MSO Mdoc) and from list",
+          "duration": 0,
+          "startTime": "2026-12-02T19:17:27.012826+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "When the wallet user requests a PID issuance",
+          "duration": 0,
+          "startTime": "2026-12-02T19:17:27.013695+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "And the PID provider processes the request of issuance",
+          "duration": 0,
+          "startTime": "2026-12-02T19:17:27.013928+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 20,
+          "description": "Then both ISO mdoc and SD-JWT VC formats are generated the same time",
+          "duration": 0,
+          "startTime": "2026-12-02T19:17:27.014112+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 21,
+          "description": "And both formats are delivered to user's wallet in a secure transaction",
+          "duration": 20635,
+          "startTime": "2026-12-02T19:17:27.014266+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 22,
+          "description": "And both formats are stored in wallet",
+          "duration": 31934,
+          "startTime": "2026-12-02T19:17:47.650438+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 23,
+          "description": "And both formats are accessible in Documents section",
+          "duration": 0,
+          "startTime": "2026-12-02T19:18:19.586172+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 24,
+          "description": "And they appear as PID mdoc and PID sd-jwt docs",
+          "duration": 0,
+          "startTime": "2026-12-02T19:18:19.587109+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 25,
+          "description": "When service requests PID-based identity verification",
+          "duration": 0,
+          "startTime": "2026-12-02T19:18:19.587482+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 26,
+          "description": "Then the wallet automatically selects appropriate format for Kotlin",
+          "duration": 69993,
+          "startTime": "2026-12-02T19:18:19.587800+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/issuingMdocAndSdjwtPidTogetherAtOnce",
+    "storyName": "PID-07 Issuing mdoc and sd-jwt PID together at once",
+    "displayName": "PID-07 Issuing mdoc and sd-jwt PID together at once",
+    "path": "ios/regressionTests/Automated_Regression_Tests/issuingMdocAndSdjwtPidTogetherAtOnce",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "issuingMdocAndSdjwtPidTogetherAtOnce",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a wallet user requesting a PID\n  I want to receive my PID in both ISO mdoc and SD-JWT VC formats simultaneously\n  So that I can use my digital identity across different systems and services\n\n  https://github.com/eu-digital-identity-wallet/eudi-wallet-product-roadmap/issues/249",
+    "type": "feature"
+  },
+  "title": "Issuing and storing PID in both mdoc and SD-JWT VC formats",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_IMASPTAO_TC_01",
+      "type": "tag",
+      "displayName": "US_IMASPTAO_TC_01"
+    },
+    {
+      "name": "US_IMASPTAO",
+      "type": "tag",
+      "displayName": "US_IMASPTAO"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:15:52.809804+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T19:19:30.692304+02:00[Europe/Athens]",
+  "duration": 4723,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer",
+      "issuance_method",
+      "issue_scenario"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python",
+          "from list",
+          "same device"
+        ],
+        "lineNumber": 27,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Kotlin",
+          "from list",
+          "same device"
+        ],
+        "lineNumber": 28,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given a wallet user navigates to Documents section and selects to add from a list <credential> using <issuer>\n\rWhen the documents on list are displayed using <issuance_method>\n\rThen the user can see one PID option without format indication on a <issue_scenario> for the <credential> and <issuance_method>\n\rWhen the wallet user requests a PID issuance\n\rAnd the PID provider processes the request of issuance\n\rThen both ISO mdoc and SD-JWT VC formats are generated the same time\n\rAnd both formats are delivered to user's wallet in a secure transaction\n\rAnd both formats are stored in wallet\n\rAnd both formats are accessible in Documents section\n\rAnd they appear as PID mdoc and PID sd-jwt docs\n\rWhen service requests PID-based identity verification\n\rThen the wallet automatically selects appropriate format for <issuer>\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given a wallet user navigates to Documents section and selects to add from a list <credential> using <issuer>\nWhen the documents on list are displayed using <issuance_method>\nThen the user can see one PID option without format indication on a <issue_scenario> for the <credential> and <issuance_method>\nWhen the wallet user requests a PID issuance\nAnd the PID provider processes the request of issuance\nThen both ISO mdoc and SD-JWT VC formats are generated the same time\nAnd both formats are delivered to user's wallet in a secure transaction\nAnd both formats are stored in wallet\nAnd both formats are accessible in Documents section\nAnd they appear as PID mdoc and PID sd-jwt docs\nWhen service requests PID-based identity verification\nThen the wallet automatically selects appropriate format for <issuer>",
+  "annotatedResult": "SUCCESS"
+}

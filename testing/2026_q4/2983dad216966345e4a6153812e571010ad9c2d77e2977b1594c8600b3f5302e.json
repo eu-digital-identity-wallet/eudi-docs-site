@@ -1,0 +1,190 @@
+{
+  "name": "Display Trust Mark when opening the Wallet for the first time",
+  "id": "view-wallet-trust-mark;display-trust-mark-when-opening-the-wallet-for-the-first-time",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/ViewWalletTrustMark:Display Trust Mark when opening the Wallet for the first time",
+  "methodName": "Display Trust Mark when opening the Wallet for the first time",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user opens the Wallet for first time",
+      "duration": 4,
+      "startTime": "2026-12-02T18:33:32.959904Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "And the Wallet displays Trust Mark view",
+      "duration": 1561,
+      "startTime": "2026-12-02T18:33:32.964444Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "When the user selects the Continue button",
+      "duration": 1288,
+      "startTime": "2026-12-02T18:33:34.526988Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And the Wallet displays Login screen",
+      "duration": 6563,
+      "startTime": "2026-12-02T18:33:35.816276Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the authenticated user is on Wallet home screen",
+      "duration": 690,
+      "startTime": "2026-12-02T18:33:42.380568Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "When user selects the burger menu and chooses About EUDI Wallet",
+      "duration": 1788,
+      "startTime": "2026-12-02T18:33:43.071561Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "Then Wallet displays the Trust Mark view",
+      "duration": 305,
+      "startTime": "2026-12-02T18:33:44.861070Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "When Trust Mark content is displayed",
+      "duration": 343,
+      "startTime": "2026-12-02T18:33:45.166797Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "Then Wallet displays the official EU Digital Identity Wallet Trust Mark graphics or logo",
+      "duration": 261,
+      "startTime": "2026-12-02T18:33:45.510301Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 10,
+      "description": "And Wallet displays informational text according to the device language settings",
+      "duration": 164352,
+      "startTime": "2026-12-02T18:33:45.772473Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 11,
+      "description": "And Wallet provides links to certification status information",
+      "duration": 629,
+      "startTime": "2026-12-02T18:36:30.125673Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 12,
+      "description": "When the user selects back arrow",
+      "duration": 768,
+      "startTime": "2026-12-02T18:36:30.755981Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 13,
+      "description": "Then the Wallet returns to Wallet home screen",
+      "duration": 197,
+      "startTime": "2026-12-02T18:36:31.525411Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/ViewWalletTrustMark",
+    "storyName": "View Wallet Trust Mark",
+    "displayName": "View Wallet Trust Mark",
+    "path": "android/regressionTests/Automated_Regression_Tests/ViewWalletTrustMark",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "ViewWalletTrustMark",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to view the Wallet Trust Mark within the wallet application,\n  so that I can access information that helps me verify whether the wallet solution I am using is officially certified and trusted within the EUDI Wallet ecosystem.",
+    "type": "feature"
+  },
+  "title": "Display Trust Mark when opening the Wallet for the first time",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_VWTM",
+      "type": "tag",
+      "displayName": "US_VWTM"
+    },
+    {
+      "name": "US_VWTM_TC_01",
+      "type": "tag",
+      "displayName": "US_VWTM_TC_01"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:32:54.576379Z[UTC]",
+  "endTime": "2026-12-02T18:36:31.778310Z[UTC]",
+  "duration": 38387,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

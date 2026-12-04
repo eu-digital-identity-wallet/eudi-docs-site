@@ -1,0 +1,528 @@
+{
+  "name": "User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "id": "present-digital-attestations-via-browser-using-eudi-wallet-on-same-device;user-presents-an-attestation-to-a-relying-party-through-the-digital-credentials-api-selector-on-the-same-device",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/remoteAttestationPresentationWithDigitalCredentialsAPISameDevice:User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "methodName": "User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device ({credential=PID (MSO Mdoc), issuer=Python})",
+      "duration": 317907,
+      "startTime": "2026-12-02T19:30:37.474374+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 35,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user issues a PID (MSO Mdoc) attestation using Python",
+          "duration": 148136,
+          "startTime": "2026-12-02T19:30:43.473768+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "And the user is on the Home screen of the Wallet",
+          "duration": 2085,
+          "startTime": "2026-12-02T19:33:11.610613+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And the user opens the Relying Party multipaz service page on the same device",
+          "duration": 12869,
+          "startTime": "2026-12-02T19:33:13.696478+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the user starts the wallet verification flow from the multipaz Relying Party page",
+          "duration": 29564,
+          "startTime": "2026-12-02T19:33:26.566201+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "Then the Relying Party raises a presentation request",
+          "duration": 0,
+          "startTime": "2026-12-02T19:33:56.131376+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "When Chrome invokes the Digital Credentials API for the presentation request",
+          "duration": 0,
+          "startTime": "2026-12-02T19:33:56.131924+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "Then the browser asks the user to grant permission to proceed",
+          "duration": 0,
+          "startTime": "2026-12-02T19:33:56.132264+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "When the user grants the requested permission",
+          "duration": 0,
+          "startTime": "2026-12-02T19:33:56.132570+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "Then the device searches the installed Wallet Units for matching attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:33:56.132826+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "And the process ends with a user notification when no attestations match the request",
+          "duration": 3599,
+          "startTime": "2026-12-02T19:33:56.133054+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "When suitable attestations are located on the device",
+          "duration": 2251,
+          "startTime": "2026-12-02T19:33:59.732677+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "Then the browser presents a selector listing the matching attestations",
+          "duration": 50845,
+          "startTime": "2026-12-02T19:34:01.984487+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "And each listed attestation shows its credential type and the Wallet Unit that holds it",
+          "duration": 0,
+          "startTime": "2026-12-02T19:34:52.830290+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the selector marks which Wallet Unit each listed attestation belongs to",
+          "duration": 0,
+          "startTime": "2026-12-02T19:34:52.830913+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "When the user picks one of the listed attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:34:52.831324+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "Then the matching Wallet Unit launches automatically",
+          "duration": 20578,
+          "startTime": "2026-12-02T19:34:52.831658+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "And the presentation request screen displays the requested attestations and their attributes",
+          "duration": 17039,
+          "startTime": "2026-12-02T19:35:13.410126+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "When the user consents to share the requested attributes",
+          "duration": 3521,
+          "startTime": "2026-12-02T19:35:30.449535+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 20,
+          "description": "Then the Wallet prompts the user for a six-digit PIN",
+          "duration": 744,
+          "startTime": "2026-12-02T19:35:33.971305+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 21,
+          "description": "When the user enters their six-digit PIN correctly",
+          "duration": 17438,
+          "startTime": "2026-12-02T19:35:34.716629+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 22,
+          "description": "Then the attestation is shared successfully for multipaz",
+          "duration": 0,
+          "startTime": "2026-12-02T19:35:52.155297+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 23,
+          "description": "And the Relying Party confirms the verification was successful in the browser",
+          "duration": 2115,
+          "startTime": "2026-12-02T19:35:52.155823+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "description": "2: User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device ({credential=PID (MSO Mdoc), issuer=Kotlin})",
+      "duration": 277732,
+      "startTime": "2026-12-02T19:35:55.416495+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 36,
+      "children": [
+        {
+          "number": 25,
+          "description": "Given the user issues a PID (MSO Mdoc) attestation using Kotlin",
+          "duration": 104851,
+          "startTime": "2026-12-02T19:36:01.398645+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 26,
+          "description": "And the user is on the Home screen of the Wallet",
+          "duration": 2103,
+          "startTime": "2026-12-02T19:37:46.250019+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 27,
+          "description": "And the user opens the Relying Party multipaz service page on the same device",
+          "duration": 13161,
+          "startTime": "2026-12-02T19:37:48.354101+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 28,
+          "description": "When the user starts the wallet verification flow from the multipaz Relying Party page",
+          "duration": 31048,
+          "startTime": "2026-12-02T19:38:01.515724+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 29,
+          "description": "Then the Relying Party raises a presentation request",
+          "duration": 0,
+          "startTime": "2026-12-02T19:38:32.564770+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 30,
+          "description": "When Chrome invokes the Digital Credentials API for the presentation request",
+          "duration": 0,
+          "startTime": "2026-12-02T19:38:32.565070+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 31,
+          "description": "Then the browser asks the user to grant permission to proceed",
+          "duration": 0,
+          "startTime": "2026-12-02T19:38:32.565228+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 32,
+          "description": "When the user grants the requested permission",
+          "duration": 0,
+          "startTime": "2026-12-02T19:38:32.565331+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 33,
+          "description": "Then the device searches the installed Wallet Units for matching attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:38:32.565409+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 34,
+          "description": "And the process ends with a user notification when no attestations match the request",
+          "duration": 4447,
+          "startTime": "2026-12-02T19:38:32.565486+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 35,
+          "description": "When suitable attestations are located on the device",
+          "duration": 1337,
+          "startTime": "2026-12-02T19:38:37.013833+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 36,
+          "description": "Then the browser presents a selector listing the matching attestations",
+          "duration": 52067,
+          "startTime": "2026-12-02T19:38:38.351917+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 37,
+          "description": "And each listed attestation shows its credential type and the Wallet Unit that holds it",
+          "duration": 0,
+          "startTime": "2026-12-02T19:39:30.420057+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 38,
+          "description": "And the selector marks which Wallet Unit each listed attestation belongs to",
+          "duration": 0,
+          "startTime": "2026-12-02T19:39:30.420536+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 39,
+          "description": "When the user picks one of the listed attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:39:30.420889+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 40,
+          "description": "Then the matching Wallet Unit launches automatically",
+          "duration": 20607,
+          "startTime": "2026-12-02T19:39:30.421114+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 41,
+          "description": "And the presentation request screen displays the requested attestations and their attributes",
+          "duration": 17089,
+          "startTime": "2026-12-02T19:39:51.028778+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 42,
+          "description": "When the user consents to share the requested attributes",
+          "duration": 3537,
+          "startTime": "2026-12-02T19:40:08.118566+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 43,
+          "description": "Then the Wallet prompts the user for a six-digit PIN",
+          "duration": 766,
+          "startTime": "2026-12-02T19:40:11.657015+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 44,
+          "description": "When the user enters their six-digit PIN correctly",
+          "duration": 17491,
+          "startTime": "2026-12-02T19:40:12.424118+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 45,
+          "description": "Then the attestation is shared successfully for multipaz",
+          "duration": 0,
+          "startTime": "2026-12-02T19:40:29.916437+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 46,
+          "description": "And the Relying Party confirms the verification was successful in the browser",
+          "duration": 2105,
+          "startTime": "2026-12-02T19:40:29.916879+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/remoteAttestationPresentationWithDigitalCredentialsAPISameDevice",
+    "storyName": "Present Digital Attestations via Browser using EUDI Wallet on Same Device",
+    "displayName": "Present Digital Attestations via Browser using EUDI Wallet on Same Device",
+    "path": "ios/regressionTests/Automated_Regression_Tests/remoteAttestationPresentationWithDigitalCredentialsAPISameDevice",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "remoteAttestationPresentationWithDigitalCredentialsAPISameDevice",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to present digital attestations to a requestor Relying Party residing on the same device as my EUDI Wallet, by utilising browser capabilities\n  So that I can provide verified information through the browser seamlessly, without manual app switching.",
+    "type": "feature"
+  },
+  "title": "User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_RAPDCAPISD",
+      "type": "tag",
+      "displayName": "US_RAPDCAPISD"
+    },
+    {
+      "name": "US_RAPDCAPISD_TC_01",
+      "type": "tag",
+      "displayName": "US_RAPDCAPISD_TC_01"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:30:37.474169+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T19:40:33.149789+02:00[Europe/Athens]",
+  "duration": 154135,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python"
+        ],
+        "lineNumber": 35,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Kotlin"
+        ],
+        "lineNumber": 36,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user issues a <credential> attestation using <issuer>\n\rAnd the user is on the Home screen of the Wallet\n\rAnd the user opens the Relying Party multipaz service page on the same device\n\rWhen the user starts the wallet verification flow from the multipaz Relying Party page\n\rThen the Relying Party raises a presentation request\n\rWhen Chrome invokes the Digital Credentials API for the presentation request\n\rThen the browser asks the user to grant permission to proceed\n\rWhen the user grants the requested permission\n\rThen the device searches the installed Wallet Units for matching attestations\n\rAnd the process ends with a user notification when no attestations match the request\n\rWhen suitable attestations are located on the device\n\rThen the browser presents a selector listing the matching attestations\n\rAnd each listed attestation shows its credential type and the Wallet Unit that holds it\n\rAnd the selector marks which Wallet Unit each listed attestation belongs to\n\rWhen the user picks one of the listed attestations\n\rThen the matching Wallet Unit launches automatically\n\rAnd the presentation request screen displays the requested attestations and their attributes\n\rWhen the user consents to share the requested attributes\n\rThen the Wallet prompts the user for a six-digit PIN\n\rWhen the user enters their six-digit PIN correctly\n\rThen the attestation is shared successfully for multipaz\n\rAnd the Relying Party confirms the verification was successful in the browser\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user issues a <credential> attestation using <issuer>\nAnd the user is on the Home screen of the Wallet\nAnd the user opens the Relying Party multipaz service page on the same device\nWhen the user starts the wallet verification flow from the multipaz Relying Party page\nThen the Relying Party raises a presentation request\nWhen Chrome invokes the Digital Credentials API for the presentation request\nThen the browser asks the user to grant permission to proceed\nWhen the user grants the requested permission\nThen the device searches the installed Wallet Units for matching attestations\nAnd the process ends with a user notification when no attestations match the request\nWhen suitable attestations are located on the device\nThen the browser presents a selector listing the matching attestations\nAnd each listed attestation shows its credential type and the Wallet Unit that holds it\nAnd the selector marks which Wallet Unit each listed attestation belongs to\nWhen the user picks one of the listed attestations\nThen the matching Wallet Unit launches automatically\nAnd the presentation request screen displays the requested attestations and their attributes\nWhen the user consents to share the requested attributes\nThen the Wallet prompts the user for a six-digit PIN\nWhen the user enters their six-digit PIN correctly\nThen the attestation is shared successfully for multipaz\nAnd the Relying Party confirms the verification was successful in the browser",
+  "annotatedResult": "SUCCESS"
+}

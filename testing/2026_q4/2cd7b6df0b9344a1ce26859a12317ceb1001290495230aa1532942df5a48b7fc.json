@@ -1,0 +1,453 @@
+{
+  "name": "Completing the deferred credential delivery process with Python Issuer",
+  "id": "deferred-credential-issuance;completing-the-deferred-credential-delivery-process-with-python-issuer",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/deferedIssuing:Completing the deferred credential delivery process with Python Issuer",
+  "methodName": "Completing the deferred credential delivery process with Python Issuer",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Completing the deferred credential delivery process with Python Issuer ({issuer=Python})",
+      "duration": 256715,
+      "startTime": "2026-12-02T18:43:55.708067Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 33,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user is accessing Python service",
+          "duration": 17851,
+          "startTime": "2026-12-02T20:33:38.456486Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "When the user chooses to deliver a deferred credential to the wallet with Python",
+          "duration": 23573,
+          "startTime": "2026-12-02T20:33:56.314126Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "Then the EUDI Wallet application is opened",
+          "duration": 16422,
+          "startTime": "2026-12-02T20:34:19.889073Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "And the issuance information is displayed to the user for Python",
+          "duration": 203,
+          "startTime": "2026-12-02T20:34:36.313768Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "Then the user selects the ISSUE button for Python",
+          "duration": 605,
+          "startTime": "2026-12-02T20:34:36.518201Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "And the user is redirected to the issuer service for authentication and authorization for Python",
+          "duration": 100322,
+          "startTime": "2026-12-02T20:34:37.124520Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "When the user completes authentication and confirms the issuance for Python",
+          "duration": 12607,
+          "startTime": "2026-12-02T20:36:17.449378Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "And the user is navigated to the EUDI wallet application",
+          "duration": 0,
+          "startTime": "2026-12-02T20:36:30.061044Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "And a notification indicates that the credential request is being processed",
+          "duration": 4613,
+          "startTime": "2026-12-02T20:36:30.062133Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "When the user dismisses the notification by pressing OK",
+          "duration": 413,
+          "startTime": "2026-12-02T20:36:34.677458Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "And the user is on the Home page",
+          "duration": 293,
+          "startTime": "2026-12-02T20:36:35.091745Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "And the document is displayed as unavailable with a pending status",
+          "duration": 1337,
+          "startTime": "2026-12-02T20:36:35.385680Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "When the issuer provides the requested credential to the wallet",
+          "duration": 0,
+          "startTime": "2026-12-02T20:36:36.724180Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "When the user chooses to inspect the document details",
+          "duration": 7572,
+          "startTime": "2026-12-02T20:36:36.725053Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "Then the issued credential information is displayed for Python",
+          "duration": 302,
+          "startTime": "2026-12-02T20:36:44.298078Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "And the user presses the X button to close the document",
+          "duration": 820,
+          "startTime": "2026-12-02T20:36:44.600904Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "Then the document details are no longer displayed",
+          "duration": 303,
+          "startTime": "2026-12-02T20:36:45.422494Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "And the document appears on the documents screen for Python",
+          "duration": 316,
+          "startTime": "2026-12-02T20:36:45.726977Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "description": "2: Completing the deferred credential delivery process with Python Issuer ({issuer=Kotlin})",
+      "duration": 196478,
+      "startTime": "2026-12-02T18:48:12.905736Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 34,
+      "children": [
+        {
+          "number": 21,
+          "description": "Given the user is accessing Kotlin service",
+          "duration": 12671,
+          "startTime": "2026-12-02T18:48:43.824283Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 22,
+          "description": "When the user chooses to deliver a deferred credential to the wallet with Kotlin",
+          "duration": 30530,
+          "startTime": "2026-12-02T18:48:56.497142Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 23,
+          "description": "Then the EUDI Wallet application is opened",
+          "duration": 18055,
+          "startTime": "2026-12-02T18:49:27.030503Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 24,
+          "description": "And the issuance information is displayed to the user for Kotlin",
+          "duration": 36465,
+          "startTime": "2026-12-02T18:49:45.088546Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 25,
+          "description": "Then the user selects the ISSUE button for Kotlin",
+          "duration": 0,
+          "startTime": "2026-12-02T18:50:21.556194Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 26,
+          "description": "And the user is redirected to the issuer service for authentication and authorization for Kotlin",
+          "duration": 0,
+          "startTime": "2026-12-02T18:50:21.557650Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 27,
+          "description": "When the user completes authentication and confirms the issuance for Kotlin",
+          "duration": 0,
+          "startTime": "2026-12-02T18:50:21.558217Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 28,
+          "description": "And the user is navigated to the EUDI wallet application",
+          "duration": 0,
+          "startTime": "2026-12-02T18:50:21.559Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 29,
+          "description": "And a notification indicates that the credential request is being processed",
+          "duration": 2919,
+          "startTime": "2026-12-02T18:50:21.559637Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 30,
+          "description": "When the user dismisses the notification by pressing OK",
+          "duration": 438,
+          "startTime": "2026-12-02T18:50:24.480137Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 31,
+          "description": "And the user is on the Home page",
+          "duration": 338,
+          "startTime": "2026-12-02T18:50:24.919699Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 32,
+          "description": "And the document is displayed as unavailable with a pending status",
+          "duration": 1280,
+          "startTime": "2026-12-02T18:50:25.258932Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 33,
+          "description": "When the issuer provides the requested credential to the wallet",
+          "duration": 0,
+          "startTime": "2026-12-02T18:50:26.539969Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 34,
+          "description": "When the user chooses to inspect the document details",
+          "duration": 60936,
+          "startTime": "2026-12-02T18:50:26.541052Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 35,
+          "description": "Then the issued credential information is displayed for Kotlin",
+          "duration": 339,
+          "startTime": "2026-12-02T18:51:27.479207Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 36,
+          "description": "And the user presses the X button to close the document",
+          "duration": 842,
+          "startTime": "2026-12-02T18:51:27.818885Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 37,
+          "description": "Then the document details are no longer displayed",
+          "duration": 365,
+          "startTime": "2026-12-02T18:51:28.661792Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 38,
+          "description": "And the document appears on the documents screen for Kotlin",
+          "duration": 301,
+          "startTime": "2026-12-02T18:51:29.027564Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/deferedIssuing",
+    "storyName": "Deferred Credential Issuance",
+    "displayName": "Deferred Credential Issuance",
+    "path": "android/regressionTests/Automated_Regression_Tests/deferedIssuing",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "deferedIssuing",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user interacting with the issuer service\n  I want to receive a credential through deferred issuance\n  So that the credential can be securely delivered to my EUDI Wallet",
+    "type": "feature"
+  },
+  "title": "Completing the deferred credential delivery process with Python Issuer",
+  "description": "",
+  "tags": [
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "US_DI",
+      "type": "tag",
+      "displayName": "US_DI"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "US_DI_TC_01",
+      "type": "tag",
+      "displayName": "US_DI_TC_01"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:43:55.707791Z[UTC]",
+  "endTime": "2026-12-02T18:51:29.385184Z[UTC]",
+  "duration": 49656,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "Python"
+        ],
+        "lineNumber": 33,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "Kotlin"
+        ],
+        "lineNumber": 34,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user is accessing <issuer> service\n\rWhen the user chooses to deliver a deferred credential to the wallet with <issuer>\n\rThen the EUDI Wallet application is opened\n\rAnd the issuance information is displayed to the user for <issuer>\n\rThen the user selects the ISSUE button for <issuer>\n\rAnd the user is redirected to the issuer service for authentication and authorization for <issuer>\n\rWhen the user completes authentication and confirms the issuance for <issuer>\n\rAnd the user is navigated to the EUDI wallet application\n\rAnd a notification indicates that the credential request is being processed\n\rWhen the user dismisses the notification by pressing OK\n\rAnd the user is on the Home page\n\rAnd the document is displayed as unavailable with a pending status\n\rWhen the issuer provides the requested credential to the wallet\n\rWhen the user chooses to inspect the document details\n\rThen the issued credential information is displayed for <issuer>\n\rAnd the user presses the X button to close the document\n\rThen the document details are no longer displayed\n\rAnd the document appears on the documents screen for <issuer>\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user is accessing <issuer> service\nWhen the user chooses to deliver a deferred credential to the wallet with <issuer>\nThen the EUDI Wallet application is opened\nAnd the issuance information is displayed to the user for <issuer>\nThen the user selects the ISSUE button for <issuer>\nAnd the user is redirected to the issuer service for authentication and authorization for <issuer>\nWhen the user completes authentication and confirms the issuance for <issuer>\nAnd the user is navigated to the EUDI wallet application\nAnd a notification indicates that the credential request is being processed\nWhen the user dismisses the notification by pressing OK\nAnd the user is on the Home page\nAnd the document is displayed as unavailable with a pending status\nWhen the issuer provides the requested credential to the wallet\nWhen the user chooses to inspect the document details\nThen the issued credential information is displayed for <issuer>\nAnd the user presses the X button to close the document\nThen the document details are no longer displayed\nAnd the document appears on the documents screen for <issuer>",
+  "annotatedResult": "SUCCESS"
+}

@@ -1,0 +1,766 @@
+{
+  "name": "Batch Issuance of Attestations in EUDI Wallet",
+  "id": "batch-issuance-of-attestations-in-eudi-wallet;batch-issuance-of-attestations-in-eudi-wallet",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/issueMultipleInstancesOfACredentialIssuerInitiatedRemoteCrossAndSameDevice:Batch Issuance of Attestations in EUDI Wallet",
+  "methodName": "Batch Issuance of Attestations in EUDI Wallet",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Batch Issuance of Attestations in EUDI Wallet ({credential=PID (MSO Mdoc), issuer=Python, issuance_method=from list, issue_scenario=same device})",
+      "duration": 182888,
+      "startTime": "2026-12-02T18:58:44.362838+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 23,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Python",
+          "duration": 24076,
+          "startTime": "2026-12-02T18:58:50.365504+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "And the issuance method is from list",
+          "duration": 93597,
+          "startTime": "2026-12-02T18:59:14.442760+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And the issuance is performed on a same device for the PID (MSO Mdoc) and from list",
+          "duration": 3,
+          "startTime": "2026-12-02T19:00:48.041137+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the issuance flow is completed",
+          "duration": 27888,
+          "startTime": "2026-12-02T19:00:48.044508+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 29653,
+          "startTime": "2026-12-02T19:01:15.934126+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "And the issuer service generates multiple attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:01:45.589083+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "And the Wallet shows a counter indicating the total number of attestations issued",
+          "duration": 553,
+          "startTime": "2026-12-02T19:01:45.589823+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "When the issuer advertised maximum batch size is below the Wallet internal minimum threshold",
+          "duration": 0,
+          "startTime": "2026-12-02T19:01:46.143796+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "Then the issuance process continues with the issuer's maximum batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:01:46.144545+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "And the Wallet saves the attestations based on the issuer-defined batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:01:46.144778+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "description": "2: Batch Issuance of Attestations in EUDI Wallet ({credential=PID (MSO Mdoc), issuer=Kotlin, issuance_method=from list, issue_scenario=same device})",
+      "duration": 146515,
+      "startTime": "2026-12-02T19:01:47.288854+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 24,
+      "children": [
+        {
+          "number": 13,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Kotlin",
+          "duration": 27260,
+          "startTime": "2026-12-02T19:01:53.368258+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "And the issuance method is from list",
+          "duration": 58730,
+          "startTime": "2026-12-02T19:02:20.628965+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the issuance is performed on a same device for the PID (MSO Mdoc) and from list",
+          "duration": 0,
+          "startTime": "2026-12-02T19:03:19.360186+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "When the issuance flow is completed",
+          "duration": 20762,
+          "startTime": "2026-12-02T19:03:19.361116+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 31984,
+          "startTime": "2026-12-02T19:03:40.124941+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "And the issuer service generates multiple attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:04:12.110704+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "And the Wallet shows a counter indicating the total number of attestations issued",
+          "duration": 572,
+          "startTime": "2026-12-02T19:04:12.111082+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 20,
+          "description": "When the issuer advertised maximum batch size is below the Wallet internal minimum threshold",
+          "duration": 0,
+          "startTime": "2026-12-02T19:04:12.683945+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 21,
+          "description": "Then the issuance process continues with the issuer's maximum batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:04:12.684451+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 22,
+          "description": "And the Wallet saves the attestations based on the issuer-defined batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:04:12.684751+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "description": "3: Batch Issuance of Attestations in EUDI Wallet ({credential=PID (MSO Mdoc), issuer=Python, issuance_method=credential offer, issue_scenario=same device})",
+      "duration": 191681,
+      "startTime": "2026-12-02T19:04:13.851402+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 25,
+      "children": [
+        {
+          "number": 24,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Python",
+          "duration": 24465,
+          "startTime": "2026-12-02T19:04:19.925531+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 25,
+          "description": "And the issuance method is credential offer",
+          "duration": 1049,
+          "startTime": "2026-12-02T19:04:44.391632+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 26,
+          "description": "And the issuance is performed on a same device for the PID (MSO Mdoc) and credential offer",
+          "duration": 103892,
+          "startTime": "2026-12-02T19:04:45.441537+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 27,
+          "description": "When the issuance flow is completed",
+          "duration": 24218,
+          "startTime": "2026-12-02T19:06:29.334371+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 28,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 30320,
+          "startTime": "2026-12-02T19:06:53.553335+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 29,
+          "description": "And the issuer service generates multiple attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:07:23.874613+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 30,
+          "description": "And the Wallet shows a counter indicating the total number of attestations issued",
+          "duration": 547,
+          "startTime": "2026-12-02T19:07:23.875332+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 31,
+          "description": "When the issuer advertised maximum batch size is below the Wallet internal minimum threshold",
+          "duration": 0,
+          "startTime": "2026-12-02T19:07:24.423916+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 32,
+          "description": "Then the issuance process continues with the issuer's maximum batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:07:24.424474+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 33,
+          "description": "And the Wallet saves the attestations based on the issuer-defined batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:07:24.424779+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "description": "4: Batch Issuance of Attestations in EUDI Wallet ({credential=PID (MSO Mdoc), issuer=Kotlin, issuance_method=credential offer, issue_scenario=same device})",
+      "duration": 142102,
+      "startTime": "2026-12-02T19:07:25.592019+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 26,
+      "children": [
+        {
+          "number": 35,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Kotlin",
+          "duration": 24960,
+          "startTime": "2026-12-02T19:07:31.630194+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 36,
+          "description": "And the issuance method is credential offer",
+          "duration": 27944,
+          "startTime": "2026-12-02T19:07:56.591989+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 37,
+          "description": "And the issuance is performed on a same device for the PID (MSO Mdoc) and credential offer",
+          "duration": 28096,
+          "startTime": "2026-12-02T19:08:24.537406+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 38,
+          "description": "When the issuance flow is completed",
+          "duration": 20599,
+          "startTime": "2026-12-02T19:08:52.634681+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 39,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 32881,
+          "startTime": "2026-12-02T19:09:13.234544+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 40,
+          "description": "And the issuer service generates multiple attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:09:46.117157+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 41,
+          "description": "And the Wallet shows a counter indicating the total number of attestations issued",
+          "duration": 542,
+          "startTime": "2026-12-02T19:09:46.117633+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 42,
+          "description": "When the issuer advertised maximum batch size is below the Wallet internal minimum threshold",
+          "duration": 0,
+          "startTime": "2026-12-02T19:09:46.660868+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 43,
+          "description": "Then the issuance process continues with the issuer's maximum batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:09:46.661579+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 44,
+          "description": "And the Wallet saves the attestations based on the issuer-defined batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:09:46.661878+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "description": "5: Batch Issuance of Attestations in EUDI Wallet ({credential=PID (MSO Mdoc), issuer=Python, issuance_method=credential offer, issue_scenario=cross device})",
+      "duration": 206917,
+      "startTime": "2026-12-02T19:09:47.754753+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 27,
+      "children": [
+        {
+          "number": 46,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Python",
+          "duration": 24108,
+          "startTime": "2026-12-02T19:09:53.842813+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 47,
+          "description": "And the issuance method is credential offer",
+          "duration": 2058,
+          "startTime": "2026-12-02T19:10:17.951992+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 48,
+          "description": "And the issuance is performed on a cross device for the PID (MSO Mdoc) and credential offer",
+          "duration": 120010,
+          "startTime": "2026-12-02T19:10:20.011678+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 49,
+          "description": "When the issuance flow is completed",
+          "duration": 23633,
+          "startTime": "2026-12-02T19:12:20.022681+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 50,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 29442,
+          "startTime": "2026-12-02T19:12:43.656251+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 51,
+          "description": "And the issuer service generates multiple attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T19:13:13.099836+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 52,
+          "description": "And the Wallet shows a counter indicating the total number of attestations issued",
+          "duration": 527,
+          "startTime": "2026-12-02T19:13:13.100272+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 53,
+          "description": "When the issuer advertised maximum batch size is below the Wallet internal minimum threshold",
+          "duration": 0,
+          "startTime": "2026-12-02T19:13:13.628574+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 54,
+          "description": "Then the issuance process continues with the issuer's maximum batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:13:13.629175+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 55,
+          "description": "And the Wallet saves the attestations based on the issuer-defined batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T19:13:13.629459+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "description": "6: Batch Issuance of Attestations in EUDI Wallet ({credential=PID (MSO Mdoc), issuer=Kotlin, issuance_method=credential offer, issue_scenario=cross device})",
+      "duration": 158026,
+      "startTime": "2026-12-02T19:13:14.728966+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 28,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Kotlin",
+          "duration": 24538,
+          "startTime": "2026-12-02T20:23:30.409847+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "And the issuance method is credential offer",
+          "duration": 26895,
+          "startTime": "2026-12-02T20:23:54.949279+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And the issuance is performed on a cross device for the PID (MSO Mdoc) and credential offer",
+          "duration": 48821,
+          "startTime": "2026-12-02T20:24:21.845010+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the issuance flow is completed",
+          "duration": 20538,
+          "startTime": "2026-12-02T20:25:10.668176+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 32980,
+          "startTime": "2026-12-02T20:25:31.207285+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "And the issuer service generates multiple attestations",
+          "duration": 0,
+          "startTime": "2026-12-02T20:26:04.188365+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "And the Wallet shows a counter indicating the total number of attestations issued",
+          "duration": 528,
+          "startTime": "2026-12-02T20:26:04.189395+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "When the issuer advertised maximum batch size is below the Wallet internal minimum threshold",
+          "duration": 0,
+          "startTime": "2026-12-02T20:26:04.718708+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "Then the issuance process continues with the issuer's maximum batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T20:26:04.719991+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "And the Wallet saves the attestations based on the issuer-defined batch size",
+          "duration": 0,
+          "startTime": "2026-12-02T20:26:04.720321+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/issueMultipleInstancesOfACredentialIssuerInitiatedRemoteCrossAndSameDevice",
+    "storyName": "Batch Issuance of Attestations in EUDI Wallet",
+    "displayName": "Batch Issuance of Attestations in EUDI Wallet",
+    "path": "ios/regressionTests/Automated_Regression_Tests/issueMultipleInstancesOfACredentialIssuerInitiatedRemoteCrossAndSameDevice",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "issueMultipleInstancesOfACredentialIssuerInitiatedRemoteCrossAndSameDevice",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User,\n  I want to request the issuance of multiple attestations of the same attestation type, attribute values and technical validity period (batch issuance)\n  so that my privacy is protected when presenting attributes from an attestation multiple times to the same Relying Party or colluding Relying Parties (Relying Party linkability)",
+    "type": "feature"
+  },
+  "title": "Batch Issuance of Attestations in EUDI Wallet",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_IMIOACIIRCASD",
+      "type": "tag",
+      "displayName": "US_IMIOACIIRCASD"
+    },
+    {
+      "name": "Q2_2025",
+      "type": "tag",
+      "displayName": "Q2_2025"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:58:44.362750+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T19:15:52.756092+02:00[Europe/Athens]",
+  "duration": 30079,
+  "projectKey": "",
+  "annotatedResult": "SUCCESS",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer",
+      "issuance_method",
+      "issue_scenario"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python",
+          "from list",
+          "same device"
+        ],
+        "lineNumber": 23,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Kotlin",
+          "from list",
+          "same device"
+        ],
+        "lineNumber": 24,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python",
+          "credential offer",
+          "same device"
+        ],
+        "lineNumber": 25,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Kotlin",
+          "credential offer",
+          "same device"
+        ],
+        "lineNumber": 26,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python",
+          "credential offer",
+          "cross device"
+        ],
+        "lineNumber": 27,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Kotlin",
+          "credential offer",
+          "cross device"
+        ],
+        "lineNumber": 28,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user initiates a <credential> issuance using the <issuer>\n\rAnd the issuance method is <issuance_method>\n\rAnd the issuance is performed on a <issue_scenario> for the <credential> and <issuance_method>\n\rWhen the issuance flow is completed\n\rThen the credential is stored in the Wallet\n\rAnd the issuer service generates multiple attestations\n\rAnd the Wallet shows a counter indicating the total number of attestations issued\n\rWhen the issuer advertised maximum batch size is below the Wallet internal minimum threshold\n\rThen the issuance process continues with the issuer's maximum batch size\n\rAnd the Wallet saves the attestations based on the issuer-defined batch size\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user initiates a <credential> issuance using the <issuer>\nAnd the issuance method is <issuance_method>\nAnd the issuance is performed on a <issue_scenario> for the <credential> and <issuance_method>\nWhen the issuance flow is completed\nThen the credential is stored in the Wallet\nAnd the issuer service generates multiple attestations\nAnd the Wallet shows a counter indicating the total number of attestations issued\nWhen the issuer advertised maximum batch size is below the Wallet internal minimum threshold\nThen the issuance process continues with the issuer's maximum batch size\nAnd the Wallet saves the attestations based on the issuer-defined batch size"
+}

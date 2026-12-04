@@ -1,0 +1,2167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Serenity Reports</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+<!-- JQuery -->
+<script type="text/javascript" src="scripts/jquery-1.11.1.min.js"></script><!-- Required Stylesheets -->
+<link href="bootstrap-treeview/dist/bootstrap-treeview.min.css" rel="stylesheet">
+
+<!-- Required Javascript -->
+<script src="bootstrap-treeview/dist/bootstrap-treeview.min.js"></script><!-- DataTables -->
+<link type="text/css" href="datatables/1.13.1/datatables.min.css" rel="stylesheet" />
+<script type="text/javascript" src="datatables/1.13.1/datatables.min.js"></script>
+<script type="text/javascript" src="datatables/1.13.1/time-elapsed-dhms.js"></script>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+
+<script>
+    jQuery.fn.dataTable.ext.type.order['time-elapsed-dhms-pre'] = function(data) {
+
+        var matches = data.match(/^(\d+(?:\.\d+)?)\s*([a-z]+)/i);
+        var multipliers = {
+            ms: 1,
+            s: 1000,
+            m: 60000,
+            h: 3600000,
+            d: 86400000
+        };
+
+        if (matches) {
+            var multiplier = multipliers[matches[2].toLowerCase()];
+            return parseFloat(matches[1]) * multiplier;
+        } else {
+            return -1;
+        };
+    };
+</script>
+<link rel="stylesheet" href="css/core.css"/>
+<link rel="stylesheet" href="css/link.css"/>
+<link type="text/css" media="screen" href="css/screen.css" rel="Stylesheet"/>
+<!--CHART.JS-->
+<script src="chartjs/chart.js"></script>
+<script src="chartjs/chartjs-plugin-datalabels@2.0.0.min.js"></script>
+<script src="chartjs/patternomaly.min.js"></script>
+<script>
+    // Register the plugin to all charts:
+    Chart.register(ChartDataLabels);
+</script>
+<!-- JQuery-UI -->
+<link type="text/css" href="jqueryui/1.11.2-start/jquery-ui.min.css" rel="Stylesheet" />
+<script type="text/javascript" src="jqueryui/1.11.2-start/jquery-ui.min.js"></script><!-- DataTables -->
+<link type="text/css" href="datatables/1.13.1/datatables.min.css" rel="stylesheet" />
+<script type="text/javascript" src="datatables/1.13.1/datatables.min.js"></script>
+<script type="text/javascript" src="datatables/1.13.1/time-elapsed-dhms.js"></script>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+
+<script>
+    jQuery.fn.dataTable.ext.type.order['time-elapsed-dhms-pre'] = function(data) {
+
+        var matches = data.match(/^(\d+(?:\.\d+)?)\s*([a-z]+)/i);
+        var multipliers = {
+            ms: 1,
+            s: 1000,
+            m: 60000,
+            h: 3600000,
+            d: 86400000
+        };
+
+        if (matches) {
+            var multiplier = multipliers[matches[2].toLowerCase()];
+            return parseFloat(matches[1]) * multiplier;
+        } else {
+            return -1;
+        };
+    };
+</script>
+
+
+
+    <script class="code" type="text/javascript">$(document).ready(function () {
+
+
+            $("#scenario-results").DataTable({
+                "order": [[0, "asc",], [3, "asc",]],
+                "language": {
+                    searchPlaceholder: "Filter",
+                    search: ""
+                },
+                columnDefs: [
+                    {type: 'time-elapsed-dhms', targets: 4}
+                ]
+            })
+            $("#manual-scenario-results").DataTable({
+                "order": [[0, "asc",], [1, "asc",]],
+                "language": {
+                    searchPlaceholder: "Filter",
+                    search: ""
+                },
+            })
+
+        // Results table
+        $('#test-results-table').DataTable({
+            "order": [[0, "asc",], [3, "asc",]],
+            "pageLength": 100,
+            "lengthMenu": [[25, 50, 100, 200, -1], [25, 50, 100, 200, "All"]]
+        });
+
+    })
+    ;
+    </script>
+</head>
+
+<body class="results-page">
+<div id="topheader">
+    <div id="topbanner">
+        <div id="logo"><a href="index.html"><img src="images/serenity-logo.png" border="0"/></a></div>
+        <div id="projectname-banner" style="float:right">
+            <span class="projectname">
+                <span class="projecttitle">EUDI Wallet Test Report</span>
+                <span class="projectsubtitle"></span>
+            </span>
+        </div>
+    </div>
+</div>
+
+<div class="middlecontent">
+
+    <div id="contenttop">
+        <div class="middlebg">
+        <span class="breadcrumbs"><a href="index.html">Home</a>
+                > Tag 
+        </span>
+        </div>
+        <div class="rightbg"></div>
+    </div>
+
+    <div class="clr"></div>
+    <!--/* starts second table*/-->
+<div>
+    <ul class="nav nav-tabs" role="tablist">
+        <li class="active">
+            <a href="#"><i class="bi bi-journal-check"></i> Overall Test Results</a>
+        </li>
+        <li >
+            <a href="capabilities.html"><i class="bi bi-journal-text"></i> Requirements</a>
+        </li>
+        <li >
+            <a href="dd7750c6dc86be28f39572a355a41442ba81daa3e70b6c781cfbc96e905bd672.html"><i class="bi bi-chat-text"></i> Platforms</a>
+        </li>
+        <li >
+            <a href="0272dadd83d6e6ac748d9a947522ca78b8873f5156f9bd38d6a0eb735ee5993b.html"><i class="bi bi-chat-text"></i> Epics</a>
+        </li>
+        <li >
+            <a href="576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html"><i class="bi bi-chat-text"></i> Features</a>
+        </li>
+        <li >
+            <a href="f00f76a04d2d99822f342e19edfb456d954ef898f485c501f324bafd9ade930f.html"><i class="bi bi-chat-text"></i> ##s</a>
+        </li>
+    </ul>
+    <span class="date-and-time"><a href="build-info.html"><i class="bi bi-info-circle"></i></a> Report generated 04-12-2026 17:51:02</span>
+    <br style="clear:left"/>
+</div>
+    <div class="clr"></div>
+    <div id="beforetable"></div>
+    <div id="results-dashboard">
+        <div class="middlb">
+            <div class="table">
+
+                <h2>Test Results: All Tests</h2>
+                <table class='overview'>
+                    <tr>
+                        <td width="375px" valign="top">
+                            <div class="test-count-summary">
+                                <div>
+
+                                    8 tests
+
+                                     |
+                                        <a href="4c86b6277d718c561d597aa8540f789d227523164cf50360aea8db96f3e9017a.csv" title="Download CSV"> <i class="bi bi-cloud-arrow-down" title="Download CSV"></i></a>
+
+                                    <p class="report-info"><i class="bi bi-info-circle"></i> Note that results include
+                                        data-driven scenarios containing tests ,
+                                        which may also contain results other than tests .</p>
+
+
+
+                                </div>
+                            </div>
+
+                            <div>
+                                <ul class="nav nav-tabs">
+                                    <li class="active">
+                                        <a data-toggle="tab" href="#summary"><i class="bi bi-house-door"></i> Summary</a>
+                                    </li>
+                                    <li>
+                                        <a data-toggle="tab" href="#tests"><i class="bi bi-speedometer"></i> Test
+                                            Results</a>
+                                    </li>
+                                </ul>
+
+                                <div class="card border">
+                                    <div class="tab-content" id="pills-tabContent">
+                                        <div id="summary" class="tab-pane fade in active">
+                                            <div class="container-fluid">
+                                                <div class="row">
+                                                    <div class="col-sm-4">
+    <div>
+        <h3><i class="bi bi-speedometer2"></i> Key Statistics</h3>
+        <div>
+            <table class="table table-striped table-hover">
+                <tbody>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-card-checklist"></i> Number of Scenarios
+                    </td>
+                    <td>8</td>
+                </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-caret-right"></i> Total Number of Test Cases
+                    </td>
+                    <td>8</td>
+                </tr>
+                    <tr scope="row">
+                        <td>
+                            <i class="bi bi-person"></i> Number of Manual Test Cases
+                        </td>
+                        <td>8</td>
+                    </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-flag-fill"></i> Tests Started
+                    </td>
+                    <td>Dec 04, 2026 12:17:49</td>
+                </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-stop-circle"></i> Tests
+                        Finished
+                    </td>
+                    <td>Dec 04, 2026 12:20:10</td>
+                </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-stopwatch"></i> Total
+                        Duration
+                    </td>
+                    <td> 2m 20s</td>
+                </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-trophy"></i> Fastest Test
+                    </td>
+                    <td>16s</td>
+                </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-skip-start"></i> Slowest
+                        Test
+                    </td>
+                    <td>17s</td>
+                </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-stopwatch"></i> Average
+                        Execution Time
+                    </td>
+                    <td>17s</td>
+                </tr>
+                <tr scope="row">
+                    <td>
+                        <i class="bi bi-stopwatch-fill"></i> Total
+                        Execution Time
+                    </td>
+                    <td> 2m 19s</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+                                                    </div>
+                                                    <div class="col-sm-4">
+                                                        <h4><i class="bi bi-check-square"></i> Test Outcomes</h4>
+                                                        <!-- Severity bar chart -->
+                                                        <div class="chart-container" style="position: relative; width:30vw">
+                                                            <canvas id="severityChart" width="300" height="300"></canvas>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-sm-4">
+                                                        <h4><i class="bi bi-graph-up"></i> Test Performance</h4>
+
+                                                        <!-- Duration bar chart -->
+                                                        <div class="chart-container" style="position: relative; width:30vw">
+                                                            <canvas id="durationChart" width="300" height="300"></canvas>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="container-fluid">
+                                                <div class="row">
+                                                        <div class="col-sm-12">
+                                                            <!-- High level coverage bar chart -->
+                                                            <div class="chart-container" style="position: relative; width:60vw">
+                                                                <h3><i class="bi bi-reception-3"></i> Functional Coverage Overview</h3>
+                                                                <h4>Features</h4>
+                                                                <canvas id="coverageChart"></canvas>
+                                                            </div>
+                                                        </div>
+                                                </div>
+                                                    <div class="row">
+                                                        <div class="col-sm-12">
+                                                            <h3>Tags</h3>
+
+                                                                <div class="card">
+                                                                    <div class="card-body">
+                                                                        <div>
+                                                                                <a href="f753ad88b3ac8e5ecd27fd2eea4fd428f343b53a8a44c9d309dc1680bdade7ea.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV&nbsp;&nbsp;&nbsp;8
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="fbe102b15b76df3e18efaccb55b1cc27fe3021493b727df950ea3356ae52345e.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> Q4 2026&nbsp;&nbsp;&nbsp;8
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="9a26bd101adfda745f743db04eb3269922eb1ff4d86d9997efeca1ebfe995ac4.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> Manual&nbsp;&nbsp;&nbsp;8
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="a87abd4204ec96c8db74264eb8886fbfe73d8c3e1714488bb853210c21fb4e5a.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> Android&nbsp;&nbsp;&nbsp;8
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="dd5ec4b1fd6d0c4b5deec39a65f8bb4be3853f5ebc6ebc7bd63f7605d058e73a.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 03&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="793b38137fcb57c7487d2d82859a1a509de219a55a524996e65762c7e740d1a1.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 02&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="8b70b1a093e512dc1ab8c0a9ccda8a806c2c5ae7acc5d3e5e14fb3cb1c3215de.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 01&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="e4c41fdeaf47e372970d72d688f022df15ce79dcf0a0fff41581d13eba8f1fb6.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 07&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="8797a7f3de197c653e478a73ff32ed125808a7c50f3692f5d8aacd4912d7e8cf.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 06&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="1020302a6fb891c9442606a139bf6a69f6c8e27c6560834ec2d76f3929f36ae3.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 05&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="370d4546b3822f87fcee6ca78392972dcb1b0a5b499f3f35165618dc892fec7f.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 04&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                                <a href="70a1964aaefc2ece4cf1b918628feafb98e7c234f021c51f1c73202423ca0fec.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> US SWTIWV TC 08&nbsp;&nbsp;&nbsp;1
+                                                                                    </span>
+                                                                                </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="card">
+                                                                    <div class="card-body">
+                                                                            <h5 class="card-title">Manual</h5>
+                                                                        <div>
+                                                                                <a href="220d8ef6080eb8a7746b6ccaff3b44ac3c1f123a09790bb9a8ff31e7b07c9746.html">
+                                                                                    <span class="badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                                                                        <i class="bi bi-tag"></i> Passed&nbsp;&nbsp;&nbsp;8
+                                                                                    </span>
+                                                                                </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                        </div>
+                                                    </div>
+                                            </div>
+
+                                            <div class="container-fluid">
+                                                    <div class="row">
+                                                        <div class="col-sm-11">
+                                                            <h3>Functional Coverage Details</h3>
+
+
+                                                                    <h4>Features</h4>
+
+                                                                    <table class="table feature-coverage-table-with-pagination" id="Feature">
+                                                                        <thead>
+                                                                        <tr>
+                                                                            <th>Feature</th>
+                                                                            <th style="width:1em;">Test&nbsp;Cases</th>
+                                                                            <th style="width:1em;">Scenarios</th>
+                                                                            <th style="width:1em;">%&nbsp;Pass</th>
+                                                                            <th style="width:1em;">Result</th>
+                                                                            <th>Coverage</th>
+                                                                        </tr>
+                                                                        </thead>
+                                                                        <tbody>
+                                                                                <tr>
+                                                                                    <td>
+                                                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html" > Android/ security code review improvements 267/ show whether the issuer was verified 421 > Show whether the issuer was verified</a>
+                                                                                    </td>
+                                                                                    <td>8</td>
+                                                                                    <td>8</td>
+                                                                                    <td>100%</td>
+                                                                                    <td>
+                                                                                            <a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a>
+                                                                                    </td>
+                                                                                    <td>
+                                                                                        <div class="progress">
+                                                                                                <div class="progress-bar"
+                                                                                                     role="progressbar"
+                                                                                                     style="width: 100%; background-color: #b0cf73"
+                                                                                                     aria-valuenow="8"
+                                                                                                     title="100% success"
+                                                                                                     aria-valuemin="0"
+                                                                                                     aria-valuemax="100">
+                                                                                                </div>
+                                                                                        </div>
+                                                                                    </td>
+                                                                                </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                        </div>
+                                                    </div>
+
+                                            </div>
+                                            <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12">
+                <h3>Tags</h3>
+                    <div class="card">
+                        <div class="card-body">
+                            <div>
+                                    <a href="f753ad88b3ac8e5ecd27fd2eea4fd428f343b53a8a44c9d309dc1680bdade7ea.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="fbe102b15b76df3e18efaccb55b1cc27fe3021493b727df950ea3356ae52345e.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Q4 2026&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="9a26bd101adfda745f743db04eb3269922eb1ff4d86d9997efeca1ebfe995ac4.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Manual&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="a87abd4204ec96c8db74264eb8886fbfe73d8c3e1714488bb853210c21fb4e5a.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Android&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="dd5ec4b1fd6d0c4b5deec39a65f8bb4be3853f5ebc6ebc7bd63f7605d058e73a.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 03&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="793b38137fcb57c7487d2d82859a1a509de219a55a524996e65762c7e740d1a1.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 02&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="8b70b1a093e512dc1ab8c0a9ccda8a806c2c5ae7acc5d3e5e14fb3cb1c3215de.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 01&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="e4c41fdeaf47e372970d72d688f022df15ce79dcf0a0fff41581d13eba8f1fb6.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 07&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="8797a7f3de197c653e478a73ff32ed125808a7c50f3692f5d8aacd4912d7e8cf.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 06&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="1020302a6fb891c9442606a139bf6a69f6c8e27c6560834ec2d76f3929f36ae3.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 05&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="370d4546b3822f87fcee6ca78392972dcb1b0a5b499f3f35165618dc892fec7f.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 04&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="70a1964aaefc2ece4cf1b918628feafb98e7c234f021c51f1c73202423ca0fec.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 08&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                                <h5 class="card-title">Manual</h5>
+                            <div>
+                                    <a href="220d8ef6080eb8a7746b6ccaff3b44ac3c1f123a09790bb9a8ff31e7b07c9746.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Passed&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+                                            </div>
+                                        </div>
+                                        <div id="tests" class="tab-pane fade in">
+                                            <div class="container-fluid">
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <h3><i class="bi bi-gear"></i> Automated Tests</h3>
+
+                                            No automated tests were executed
+
+                                                    </div>
+                                                </div>
+
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <h3><i class="bi bi-hand-index-thumb"></i> Manual Tests</h3>
+
+                                            <table class="scenario-result-table table" id="manual-scenario-results">
+                                                <thead>
+                                                <tr>
+                                                    <th>##</th>
+                                                    <th class="test-name-column" style="width:60em;">Scenario</th>
+                                                    <th>Steps</th>
+                                                    <th>Result</th>
+                                                </tr>
+                                                </thead>
+                                                <tbody>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="c6b1dc46c8425b99d8a0f8cc78f03fa8923a33925320c3423f58deba9ad98569.html">Issuance-success screen shows the verified badge for a single verified document</a>
+                                                    </td>
+                                                    <td>4</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="baafd01901b5600b42dce1c0d4872a1d77c2cbe1a5123435f2852d884e5ec450.html">Issuance-success screen shows the verified badge when all documents are verified</a>
+                                                    </td>
+                                                    <td>4</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="a4f717bb7a3b252dbe52ab85b49079bdac2ce6bc4e7ba9c12abb8bb29b2be43c.html">Issuance-success screen does NOT show the verified badge for a single unverified document</a>
+                                                    </td>
+                                                    <td>5</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="0714cdde07b277f3c2f4b7f48ee3e7822c8b7990b538063fd372b6b6d3135099.html">Issuance-success screen does NOT show the verified badge when one of several documents is unverified</a>
+                                                    </td>
+                                                    <td>5</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="744971009551d91695b50a00976b034f23b1166f604153300024aefd93034b3c.html">Issuance-success screen does NOT show the verified badge when all documents are unverified</a>
+                                                    </td>
+                                                    <td>5</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="b494e4a1e08be5496171ffc253b67676853dc194ada1c478478674b27cf3d982.html">Issuer card on document details shows "Issuer not verified" in a warning colour for an unverified issuer</a>
+                                                    </td>
+                                                    <td>4</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="c5a354add7cafdb6bc9d0ce4ce18713589e70d1976783a4c27700441ad8fef2a.html">Issuer card on document details shows "Issuer verified" for a verified issuer</a>
+                                                    </td>
+                                                    <td>4</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                            <a href="864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html">Show whether the issuer was verified</a>
+                                                    </td>
+                                                    <td>
+                                                        <a href="1299d2558335f6122f36335d98393201ef43d745dc7efdc3fef0e79a803ba710.html">Single unverified document in an otherwise verified multi-document flow — badge absent</a>
+                                                    </td>
+                                                    <td>5</td>
+                                                    <td><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon ' title='SUCCESS'></i></a> <span
+                                                            style="display:none">SUCCESS</span></td>
+                                                </tr>
+                                                </tbody>
+                                            </table>
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12">
+                <h3>Tags</h3>
+                    <div class="card">
+                        <div class="card-body">
+                            <div>
+                                    <a href="f753ad88b3ac8e5ecd27fd2eea4fd428f343b53a8a44c9d309dc1680bdade7ea.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="fbe102b15b76df3e18efaccb55b1cc27fe3021493b727df950ea3356ae52345e.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Q4 2026&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="9a26bd101adfda745f743db04eb3269922eb1ff4d86d9997efeca1ebfe995ac4.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Manual&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="a87abd4204ec96c8db74264eb8886fbfe73d8c3e1714488bb853210c21fb4e5a.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Android&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                                    <a href="dd5ec4b1fd6d0c4b5deec39a65f8bb4be3853f5ebc6ebc7bd63f7605d058e73a.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 03&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="793b38137fcb57c7487d2d82859a1a509de219a55a524996e65762c7e740d1a1.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 02&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="8b70b1a093e512dc1ab8c0a9ccda8a806c2c5ae7acc5d3e5e14fb3cb1c3215de.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 01&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="e4c41fdeaf47e372970d72d688f022df15ce79dcf0a0fff41581d13eba8f1fb6.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 07&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="8797a7f3de197c653e478a73ff32ed125808a7c50f3692f5d8aacd4912d7e8cf.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 06&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="1020302a6fb891c9442606a139bf6a69f6c8e27c6560834ec2d76f3929f36ae3.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 05&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="370d4546b3822f87fcee6ca78392972dcb1b0a5b499f3f35165618dc892fec7f.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 04&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                                    <a href="70a1964aaefc2ece4cf1b918628feafb98e7c234f021c51f1c73202423ca0fec.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> US SWTIWV TC 08&nbsp;&nbsp;&nbsp;1
+                                    </span>
+                                    </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                                <h5 class="card-title">Manual</h5>
+                            <div>
+                                    <a href="220d8ef6080eb8a7746b6ccaff3b44ac3c1f123a09790bb9a8ff31e7b07c9746.html">
+                                    <span class="tag-badge badge" style="background-color:#b0cf73; margin:1em;padding:4px;">
+                                        <i class="bi bi-tag-fill"></i> Passed&nbsp;&nbsp;&nbsp;8
+                                    </span>
+                                    </a>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="beforefooter"></div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-12">
+            <span class="version">Serenity BDD version 4.2.22</span>
+        </div>
+    </div>
+</div>
+
+<!-- Chart data -->
+    <!-- PIE CHART -->
+    <script>
+
+        // The results pie chart
+        const outcomeChartCtx = document.getElementById('resultChart');
+
+        // Options define for display value on top of bars
+        const outcomeDetailsReports = [
+            { title: 'Passing Test Cases', link: "a17a3b46fe9e5ec3c6846a6151118071781c397ab4c22c47c052c31c0f0b1eb9.html" },
+            { title: 'Pending Test Cases', link: "356cac48dccef5ce7cda2ded6581aecb5fe3592ac5f113e230906babf6200f0a.html" },
+            { title: 'Ignored Test Cases', link: "936b57801e2c548868dcf1356f4303362374bd70b99a408872ebeb8802ae33c6.html" },
+            { title: 'Skipped Test Cases', link: "7de243e605dce42f4e03bac0b10382919f64fd0eb36c3a2d35be6015bed47ceb.html" },
+            { title: 'Aborted Test Cases',  link: "af25ae04a9c126d64b21877e629f6e477bbdf891ebd15bcf97532a900f4bb8e9.html"},
+            { title: 'Failed Test Cases', link: "d8e83abbdbe9da3a618b993e1569e1e7caf974e5096357a61d633553c0224839.html"  },
+            { title: 'Broken Test Cases', link: "b3282391002bfd6c0f0bd4fa0d8e5d7fafe712bc65717ab7edcadc803318a035.html"    },
+            { title: 'Compromised Test Cases',  link: "1c67a04fec2c6597bc77d3b023484b13aba51a15ba30f8c87d109d1735889782.html" },
+        ]
+        const outcomeData = {
+            labels: ['Passing Test Cases', 'Pending Test Cases', 'Ignored Test Cases', 'Skipped Test Cases', 'Aborted Test Cases', 'Failed Test Cases', 'Broken Test Cases', 'Compromised Test Cases','Undefined Test Cases'],
+            datasets: [{
+                label: 'Test Results',
+                fill: false,
+                data: [{meta: 'Passing tests', value: 8}, {meta: 'Pending tests', value: 0}, {meta: 'Ignored tests', value: 0}, {meta: 'Skipped tests', value: 0}, {meta: 'Aborted tests', value: 0}, {meta: 'Failing tests', value: 0}, {meta: 'Broken tests', value: 0}, {meta: 'Compromised tests', value: 0}],
+                backgroundColor: ['rgba(153,204,51,0.5)','rgba(165, 199, 238, 0.5)','rgba(168, 168, 168, 0.5)','rgba(238, 224, 152, 0.75)','rgba(255, 153, 102, 0.5)','rgba(255, 22, 49, 0.5)','rgba(255, 97, 8, 0.5)','rgba(255, 104, 255, 0.5)','rgba(83, 50, 168, 0.5)'],
+                borderColor: ['rgba(153,204,51,1)','rgba(165, 199, 238, 1)','rgba(168, 168, 168, 1)','rgba(238, 224, 152, 1)','rgba(255, 153, 102, 1)','rgba(255, 22, 49, 1)','rgba(255, 97, 8, 1)','rgba(255, 104, 255, 1)','rgba(83, 50, 168, 1)'],
+                borderWidth: 1,
+            }]
+        }
+        const outcomeOptions = {
+            responsive: true,
+            plugins: {
+                legend: {
+                    display: true,
+                    position: 'bottom'
+                },
+                // Change options for ALL labels of THIS CHART
+                datalabels: {
+                    color: '#444444',
+                    'font.weight': 'bold',
+                    formatter: (value, ctx) => {
+                        let sum = 0;
+                        let dataArr = ctx.chart.data.datasets[0].data;
+                        dataArr.map(data => {
+                            sum += data;
+                        });
+                        let percentage = (value * 100 / sum).toFixed(0) + "%";
+                        if (percentage === '0%' || percentage === 'NaN%') {
+                            return '';
+                        } else {
+                            return percentage;
+                        }
+                    },
+                },
+            }
+        }
+
+        const outcomeChart = new Chart(outcomeChartCtx, {
+            type: 'doughnut',
+            data: outcomeData,
+            options: outcomeOptions,
+            plugins: [
+                {
+                    id: 'text',
+                    beforeDraw: function (chart, a, b) {
+                        var width = chart.width,
+                            height = chart.height,
+                            ctx = chart.ctx;
+
+                        ctx.restore();
+                        var fontSize = (height / 200).toFixed(1);
+                        ctx.font = fontSize + "em sans-serif";
+                        ctx.textBaseline = "middle";
+
+                        var text = "100%"
+                        textX = 10 + Math.round((width - ctx.measureText(text).width) / 2);
+                        textY = (height / 2) - 40;
+
+                        ctx.fillText(text, textX, textY);
+                        ctx.save();
+                    }
+                }]
+        });
+
+        function clickHandler(click) {
+            const points = outcomeChart.getElementsAtEventForMode(click, 'nearest', {intersect: true}, true);
+            if (points.length) {
+                const firstPoint = points[0];
+                window.open(outcomeDetailsReports[firstPoint.index].link, "_self")
+
+            }
+        }
+        outcomeChartCtx.onclick = clickHandler;
+    </script>
+    <!-- END PIE CHART -->
+
+    <!-- SUMMARY BAR CHART -->
+    <script>
+
+        // The Severity bar chart
+        const severityChartCtx = document.getElementById('severityChart');
+
+        // Options define for display value on top of bars
+
+        const severityDetailsReports = [
+            { title: 'Passing Scenarios', link: "a17a3b46fe9e5ec3c6846a6151118071781c397ab4c22c47c052c31c0f0b1eb9.html" },
+            { title: 'Pending Scenarios', link: "356cac48dccef5ce7cda2ded6581aecb5fe3592ac5f113e230906babf6200f0a.html" },
+            { title: 'Ignored Scenarios', link: "936b57801e2c548868dcf1356f4303362374bd70b99a408872ebeb8802ae33c6.html" },
+            { title: 'Skipped Scenarios', link: "7de243e605dce42f4e03bac0b10382919f64fd0eb36c3a2d35be6015bed47ceb.html" },
+            { title: 'Aborted Scenarios',  link: "af25ae04a9c126d64b21877e629f6e477bbdf891ebd15bcf97532a900f4bb8e9.html"},
+            { title: 'Failed Scenarios', link: "d8e83abbdbe9da3a618b993e1569e1e7caf974e5096357a61d633553c0224839.html"  },
+            { title: 'Broken Scenarios', link: "b3282391002bfd6c0f0bd4fa0d8e5d7fafe712bc65717ab7edcadc803318a035.html"    },
+            { title: 'Compromised Scenarios',  link: "1c67a04fec2c6597bc77d3b023484b13aba51a15ba30f8c87d109d1735889782.html" },
+        ]
+        const severityData = {
+            labels: ['Passing', 'Pending', 'Ignored', 'Skipped', 'Aborted', 'Failed', 'Broken', 'Compromised'],
+            datasets: [
+                {
+                    label: 'Automated',
+                    data: [0,0,0,0,0,0,0,0],
+                    backgroundColor: ['rgba(153,204,51,0.5)','rgba(165, 199, 238, 0.5)','rgba(168, 168, 168, 0.5)','rgba(238, 224, 152, 0.75)','rgba(255, 153, 102, 0.5)','rgba(255, 22, 49, 0.5)','rgba(255, 97, 8, 0.5)','rgba(255, 104, 255, 0.5)','rgba(83, 50, 168, 0.5)'],
+                    borderColor: ['rgba(153,204,51,1)','rgba(165, 199, 238, 1)','rgba(168, 168, 168, 1)','rgba(238, 224, 152, 1)','rgba(255, 153, 102, 1)','rgba(255, 22, 49, 1)','rgba(255, 97, 8, 1)','rgba(255, 104, 255, 1)','rgba(83, 50, 168, 1)'],
+                    borderWidth: 1
+                },
+                {
+                    label: 'Manual',
+                    data: [8,0,0,0,0,0,0,0],
+                    backgroundColor: ['rgba(153,204,51,0.25)','rgba(165, 199, 238, 0.25)','rgba(168, 168, 168, 0.25)','rgba(238, 224, 152, 0.375)','rgba(255, 153, 102, 0.25)','rgba(255, 22, 49, 0.25)','rgba(255, 97, 8, 0.25)','rgba(255, 104, 255, 0.25)','rgba(83, 50, 168, 0.25)'],
+                    borderColor: ['rgba(153,204,51,1)','rgba(165, 199, 238, 1)','rgba(168, 168, 168, 1)','rgba(238, 224, 152, 1)','rgba(255, 153, 102, 1)','rgba(255, 22, 49, 1)','rgba(255, 97, 8, 1)','rgba(255, 104, 255, 1)','rgba(83, 50, 168, 1)'],
+                    borderWidth: 1
+                },
+
+            ]
+        }
+        const severityOptions = {
+            responsive: true,
+            skipNull: true,
+            scales: {
+                x: {
+                    stacked: true,
+                },
+                y: {
+                    stacked: true,
+                }
+            },
+            plugins: {
+                // Change options for ALL labels of THIS CHART
+                datalabels: {
+                    color: '#444444',
+                    'font.weight': 'bold',
+                    formatter: (value, ctx) => {
+                        if (value === 0) {
+                            return '';
+                        } else {
+                            return value;
+                        }
+                    },
+                }
+            }
+        }
+        const severityChart = new Chart(severityChartCtx, {
+            type: 'bar',
+            data: severityData,
+            options: severityOptions
+        });
+
+        function clickHandler(click) {
+            const points = severityChart.getElementsAtEventForMode(click, 'nearest', {intersect: true}, true);
+            if (points.length) {
+                const firstPoint = points[0];
+                window.open(severityDetailsReports[firstPoint.index].link, "_self")
+
+            }
+        }
+        severityChartCtx.onclick = clickHandler;
+    </script>
+    <!-- END SUMMARY CHART -->
+
+    <!-- DURATION CHART -->
+    <script>
+
+        // Options define for display value on top of bars
+        const durationDetailsReports = [
+                {title: "Under 1 second", link: "1c5cd869ee22980b64b7549d423f456c66a9c1485d32acac35873c65d7742d05.html"},
+                {title: "1 to 10 seconds", link: "c8058167e0ba61f82ad2131c8bcf5d05723ff20f2bba9a80909dbdc1c5527888.html"},
+                {title: "10 to 30 seconds", link: "7c8301bb4a3af25bbb863f57c954e2d3ee66fec851641757e544be23e86d9f46.html"},
+                {title: "30 to 60 seconds", link: "eb5989a068afe4c53e581f057b4f849745d1705619050025bb26682ebf89f86c.html"},
+                {title: "1 to 2 minutes", link: "3126e3f618b59122a5beabac25e9e7cdeb328c504d3dee3588372c0d78f12904.html"},
+                {title: "2 to 5 minutes", link: "0c7529446d8f34cc886ffd56a681e892a1e2897404ab3eee417c6f5330edc221.html"},
+                {title: "5 to 10 minutes", link: "206b9e402aa875c562b3c30ef080219e40eb01d793edcac27d3de52a8c8a5c52.html"},
+                {title: "10 minutes or over", link: "70c1a107417d6c68f9964e5f4bcabf59d3effb48e42384ecd4c1c15a4309dc82.html"},
+        ]
+        // The Severity bar chart
+        const durationChartCtx = document.getElementById('durationChart');
+
+        // Options define for display value on top of bars
+
+        const durationData = {
+            labels: ['Under 1 second','1 to 10 seconds','10 to 30 seconds','30 to 60 seconds','1 to 2 minutes','2 to 5 minutes','5 to 10 minutes','10 minutes or over'],
+            datasets: [{
+                label: 'Number of tests per duration',
+                fill: false,
+                data: ['0','0','8','0','0','0','0','0'],
+                backgroundColor: 'rgba(83, 146, 255,0.5)',
+                borderColor: 'rgba(83, 146, 255, 1)',
+            }]
+        }
+        const durationOptions = {
+            responsive: true,
+            plugins: {
+                // Change options for ALL labels of THIS CHART
+                datalabels: {
+                    color: '#444444',
+                    'font.weight': 'bold',
+                    formatter: (value, ctx) => {
+                        if (value > 0) {
+                            return value;
+                        } else {
+                            return '';
+                        }
+                    },
+                },
+                tooltip: {
+                    enabled: true,
+                    usePointStyle: true,
+                    callbacks: {
+                        label: (data) => {
+                            return data.parsed.y + ' tests'
+                        }
+                    },
+                },
+            },
+        }
+
+        const durationChart = new Chart(durationChartCtx, {
+            type: 'bar',
+            data: durationData,
+            options: durationOptions
+        });
+
+        function durationClickHandler(click) {
+            const points = durationChart.getElementsAtEventForMode(click, 'nearest', {intersect: true}, true);
+            if (points.length) {
+                const firstPoint = points[0];
+                window.open(durationDetailsReports[firstPoint.index].link, "_self")
+
+            }
+        }
+
+        durationChartCtx.onclick = durationClickHandler;
+    </script>
+    <!-- END DURATION CHART -->
+
+
+
+    <!-- COVERAGE BAR CHART -->
+    <script>
+
+        // The coverage bar chart
+        const coverageChartCtx = document.getElementById('coverageChart');
+
+        // Options define for display value on top of bars
+
+        const coverageReports = [
+            {
+                title: 'Show whether the issuer was verified',
+                result: 'SUCCESS',
+                link: "864c9b4831de709a5dc9630929012d214123f1d6f0474680daa24964c06d79e8.html"
+            },
+            {
+                title: 'Improve Add Document Flow UI',
+                result: 'SUCCESS',
+                link: "eaee4709301964bb24da89464d5c40e8c419c48ecd4555047af29b6e5868f3b3.html"
+            },
+            {
+                title: 'EUDI Wallet Home Screen',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Cross-Device Presentation of Digital Attestations via EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'PID-07 Issuing mdoc and sd-jwt PID together at once',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Wallet Presents Alternative Credential Combinations from a DCQL Query',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Retrieval and display of the interacting party\'s identity from the Access Certificate',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Check and update periodically all attestations revocation status',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'User onboarding experience',
+                result: 'SUCCESS',
+                link: "0bb7853ef611ffad1dbda4416e2120c01e9d0188426745e3ce5b7bdd572030d0.html"
+            },
+            {
+                title: 'Present Digital Attestations via Browser using EUDI Wallet on Same Device',
+                result: 'SUCCESS',
+                link: "673f254d25dcde9948e1f805b923343638d89f9ea466a19dbf2a80e14f83376b.html"
+            },
+            {
+                title: 'Block ineligible documents from being shared',
+                result: 'SUCCESS',
+                link: "b24ee65059c84ee6d1ab323e2c840516f66f149b3132a8a711ed40df8c61daee.html"
+            },
+            {
+                title: 'Improve Add Document Flow UI',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Prevent reissue of blocked documents',
+                result: 'SUCCESS',
+                link: "f69c56006b1ed74df973e78ea3a44a3ad84b95f686dbf99f509e8ef78b389f9a.html"
+            },
+            {
+                title: 'Retrieve and View Document in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Improve My Wallet Flow UI',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Batch Issuance of Attestations in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Improve My Wallet Flow UI',
+                result: 'SUCCESS',
+                link: "1c3ee9293039dcd12bfd112d98fad19754868b8250cfa7b4f7b8919ba7b34787.html"
+            },
+            {
+                title: 'EUDI Wallet Documents Screen',
+                result: 'SUCCESS',
+                link: "ff8a7b4922b39149a4bb0de665207b62f4c828e4f44320110f247822446a8af9.html"
+            },
+            {
+                title: 'Present Attestations from EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Presentation of Batch Issued Attestations in Proximity Scenario',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet User Engagement with Trusted Issuers',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Presentation of Batch Issued Attestations in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Issuance and presentation - PID (MSO Mdoc)',
+                result: 'SUCCESS',
+                link: "f5f457faf5706fb76e5fa6fce55658b2d4972583c21faa989957a773832cd27c.html"
+            },
+            {
+                title: 'EUDI Wallet User Logs into a Relying Party',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet User Authenticates to QTSP for Document Signing',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Validate History Flow UI Improvements',
+                result: 'SUCCESS',
+                link: "5d4a9460949d74dd06f0af95495af7094e89c59be2dc858d60d27065b6fb96dc.html"
+            },
+            {
+                title: 'Report documents missing from a partial issuance',
+                result: 'SUCCESS',
+                link: "293442004e1491d1d5d4b3ac622bb056f9bbbb30feb31e9af51ca07326396cb8.html"
+            },
+            {
+                title: 'Deferred Issuing',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Select Document to be Signed',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Sign Document through EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Preserve revocation status and show suspended documents',
+                result: 'SUCCESS',
+                link: "7dfd59c8e9115a65a8924c559796ecf1f6bc657789e131ff10170f531a8f780d.html"
+            },
+            {
+                title: 'Issuing and storing attestations in the EUDI Wallet via QR code',
+                result: 'SUCCESS',
+                link: "e4b40c1a426d04adaa7d0a5e2655ddc82f6531e945bb9c5cc871b4e89fe463ea.html"
+            },
+            {
+                title: 'Filtering and sorting documents in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet Menu Screen',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Require authentication in the iOS ID Provider extension',
+                result: 'SUCCESS',
+                link: "923045a190cf983d7035741118b6f693b16d02a63ec72bfa93e72b88f45d34b4.html"
+            },
+            {
+                title: 'Sign Document through EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'View previously attempted transaction reports',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Credential Issuance Cancellation',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Check and update periodically all attestations revocation status',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Batch Issuance of Attestations in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet Home Screen',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Display of RP\'s registered details on the Consent Screen',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Credential issuance process for the same device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Reject credential offers from unconfigured issuers',
+                result: 'SUCCESS',
+                link: "7f858a5a367812ae4a014c223151cc5d92b1d3d94e3757bcc2ebd5ef5afa57fc.html"
+            },
+            {
+                title: 'Disable log retrieval in release builds',
+                result: 'SUCCESS',
+                link: "696a36bea7d3209e3d128b0da549e4bd91a81636a9fcf9b7260f5204c0393fc2.html"
+            },
+            {
+                title: 'Improve Authentication Flow UI',
+                result: 'SUCCESS',
+                link: "affaf80cc1b7c07b94120c3a245460a78faf694cd11256d8334a6efb998895c3.html"
+            },
+            {
+                title: 'Report documents missing from a partial issuance',
+                result: 'SUCCESS',
+                link: "bbd2579ba8d1f3103f6ff7f1a800ebd010c175f667ed34f94bb065a618c19c8d.html"
+            },
+            {
+                title: 'Attestations',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Maintain a separate session for each presentation',
+                result: 'SUCCESS',
+                link: "affee375d5a3a31e0f1be8925f7a90b7aaaa4713a1b29919f4926edec26dda84.html"
+            },
+            {
+                title: 'Deferred Credential Issuance',
+                result: 'SUCCESS',
+                link: "57c16b59f92db091296d51628373f4b1f529155767329dfd7962fa96983b29e5.html"
+            },
+            {
+                title: 'Credential issuance process for cross device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Present Attestations from EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Credential issuance process for the same device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Pre-authorization code cross device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'List Transactions in History tab',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Presentation of Batch Issued Attestations in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "fa3f57695fc7a0eef34d5c2917fefc6df59eaa552eebf0cd03c65c098f82dbef.html"
+            },
+            {
+                title: 'Sign Document through EUDI Wallet',
+                result: 'SUCCESS',
+                link: "73ca82c7d9bfd7431636352233b06564672c5a9d97d8c855dabdc289aac4fa65.html"
+            },
+            {
+                title: 'Filter and Sort Transactions in History tab',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Prevent locked wallet links from bypassing login',
+                result: 'SUCCESS',
+                link: "d1f2b151f6b24ce96987475a64f1a4367b9d0fb394bd3ab6838393981b913bbb.html"
+            },
+            {
+                title: 'View Wallet Trust Mark',
+                result: 'SUCCESS',
+                link: "07f789e8ddd5b10838d62ac0d1a6687d01a05b6e71f69582dc9225b9c8d43bd3.html"
+            },
+            {
+                title: 'View Wallet Solution certification information',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Wallet Interprets Credential Reuse Policy Metadata',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet Online Document Presentation',
+                result: 'SUCCESS',
+                link: "96fcb3cf53d764347b5f48a316d3d2e7eedf07db3521446cb70c5a2409ccaea8.html"
+            },
+            {
+                title: 'Block issuance when issuer registration cannot be verified',
+                result: 'SUCCESS',
+                link: "a4c503d4fc93c7480bc13bf83663caee0ae5da0e5ea8c550f95180c705d952f5.html"
+            },
+            {
+                title: 'Prevent duplicate responses after a failed remote share',
+                result: 'SUCCESS',
+                link: "59c9e564a1f5ce40b7623ff08dc7bfcc45698df30ca0bd3b485bef05980553e2.html"
+            },
+            {
+                title: 'Present Digital Attestations via Browser using EUDI Wallet on Same Device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Protecting the portrait as biometric data',
+                result: 'SUCCESS',
+                link: "57409bd85a1a0a7de2da01a044d933d95a0ae433e2869549dea5c2160be523d6.html"
+            },
+            {
+                title: 'EUDI Wallet User Engagement with Trusted Issuers',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Control whether documents are offered to apps and websites',
+                result: 'SUCCESS',
+                link: "a2d5e3fcb5b347a6f2c6aaf954bdc6a3b8409239051767febf7be50bfd6c3cba.html"
+            },
+            {
+                title: 'Present Digital Attestations via Browser using EUDI Wallet on Same Device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Check and update on presentation request the requested attestations revocation status',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Dynamic issuance process',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Stop proximity sharing when the user leaves the wallet',
+                result: 'SUCCESS',
+                link: "61ba15ecf700da3676ab0501ed9b157e0c2992e407ba64182136bcd48b906ddc.html"
+            },
+            {
+                title: 'Access the official list of certified Wallet Solutions',
+                result: 'SUCCESS',
+                link: "61186766c63a835d02bed91573a4075219f0f6b4f29e1a62f4e52bdcc0f6365a.html"
+            },
+            {
+                title: 'Issuing and storing attestations in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Retain transaction history after removing a document',
+                result: 'SUCCESS',
+                link: "6cb961dd77602ec48150daf5de38ffd6678a0f59483355378e2a084bc87a876f.html"
+            },
+            {
+                title: 'PID-07 Issuing mdoc and sd-jwt PID together at once',
+                result: 'SUCCESS',
+                link: "db1cd24d5cb4ecdd476e0bbbc8de88f8b771c8625e18b3afd685ebb9d83e59f2.html"
+            },
+            {
+                title: 'Disable log retrieval in release builds',
+                result: 'SUCCESS',
+                link: "0a231a3971ca1414000db85351a15fe5e6495e8885ad69d6fc932eff09f8c76e.html"
+            },
+            {
+                title: 'PID-07 Issuing mdoc and sd-jwt PID together at once',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Stop proximity sharing when the user leaves the wallet',
+                result: 'SUCCESS',
+                link: "e3348df3bff5193f7c9d365f3cc5dc91eaabbdbc78094ddb869dea1721180627.html"
+            },
+            {
+                title: 'EUDI Wallet User Logs into a Relying Party',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Credential Issuance Cancellation',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Presentation of Batch Issued Attestations to Relying Party on Separate Device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Searching for documents in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Issuance and presentation - Proximity case',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'View Wallet Trust Mark',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Searching for documents in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Transaction Search in History tab',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'RP Access Certificate verification failure in issuance flow',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Prevent locked wallet links from bypassing login',
+                result: 'SUCCESS',
+                link: "7e049c6386802d252451ba6f67c00ec31ed91badd3e132de8f0c1e72f2ab11ce.html"
+            },
+            {
+                title: 'Control whether documents are offered to apps and websites',
+                result: 'SUCCESS',
+                link: "e4ad941e3276bf7254d361348c74bfbb4e209aa9fa42333056ecd37c0602aeff.html"
+            },
+            {
+                title: 'View Transactions in History tab',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Warning for presentation requests that exceed RP\'s registered scope',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Deferred Issuing',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Batch Issuance of Attestations in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "ed939d4b90d2abdd6bbeee5a7b9db2e4015e0b9df507c03908056369d16d32d2.html"
+            },
+            {
+                title: 'Reject malformed credential offers and isolate each offer',
+                result: 'SUCCESS',
+                link: "45b45efb2acd4f99e36d2a25438738fdcd28dd8f1968d7fb28118cd12d1c3a39.html"
+            },
+            {
+                title: 'Filtering and sorting documents in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Present Attestations from EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDIW Web Verifier',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Block ineligible documents from being shared',
+                result: 'SUCCESS',
+                link: "f5b62bc865867adf4c2d6004615dee68ceec61f8a4e760d533a90edb97c62254.html"
+            },
+            {
+                title: 'One-time-use attestation issuance under Method A (once_only)',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Pre-authorization code cross device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Delete a transaction from transaction log',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Share only what is shown on the consent screen',
+                result: 'SUCCESS',
+                link: "3ab9bc4081bf7af61a4354390bccc4cc5f772644fa0553eee564b5bbf9550dea.html"
+            },
+            {
+                title: 'Preserve revocation status',
+                result: 'SUCCESS',
+                link: "4c294a16564ff861f3e160f02586b4e26fbb92613445a544effce02d918bbb3c.html"
+            },
+            {
+                title: 'User document management experience',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDIW Web Verifier',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet User Signs Document through QTSP with Explicit Consent',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'RP Access Certificate verification failure in presentation flow',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Reusable attestation with silent renewal under Method B (limited_time)',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Viewing and managing attestations in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Access the official list of certified Wallet Solutions',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Authenticate to QTSPs using EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Viewing and managing attestations in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Credential issuance process for cross device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Pre-authorization code same device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Issuing and storing attestations in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Return Signed Document to Relying Party',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet Menu Screen',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Retain transaction history after removing a document',
+                result: 'SUCCESS',
+                link: "88ee0222de15c767d38e9bc02279033a77bbe90222a5c2dbda29ccf16b8d671e.html"
+            },
+            {
+                title: 'Improve History Flow UI',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Warn users when a relying party cannot be verified',
+                result: 'SUCCESS',
+                link: "a4516c11c29067541a5ca2a2f39cfb9957fcb3085b947279823c325824bb1759.html"
+            },
+            {
+                title: 'View previously attempted data deletion requests',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Authenticate to QTSPs using EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Automatic validation of Provider\'s registration certificate before issuance',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Prevent reissue of blocked documents',
+                result: 'SUCCESS',
+                link: "783f0e1bd83a4c59bbf87c1bbc1a925da56fdbf7947405688224f665622de7d8.html"
+            },
+            {
+                title: 'Retrieve a document from the Relying Party to EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Support PDA1 Attestation in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Warn users when a relying party cannot be verified',
+                result: 'SUCCESS',
+                link: "5bec2cf30f2e0ed46e12145b8cf21c7c1fdf165a42621adb9c13043b6e427139.html"
+            },
+            {
+                title: 'Initiate a report for an unlawful or suspicious data request',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Issuance and presentation - mDL',
+                result: 'SUCCESS',
+                link: "d0d5f55356fbe657ba714e94821355d79f851948968f0cf36a388af000af44c0.html"
+            },
+            {
+                title: 'Warning when the provider\'s registration certificate cannot be validated',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Access Wallet Solution certification status information',
+                result: 'SUCCESS',
+                link: "e8d9d2094f1e413ab290bb0bf280f40118eb5e8c78eadd651fc54a7de642dcce.html"
+            },
+            {
+                title: 'Initiate a data deletion request',
+                result: 'SUCCESS',
+                link: "5d8cc6dc1d44a3534744883280eff3b0147ee6895ecc949d5bc72d5786b70e3a.html"
+            },
+            {
+                title: 'View, bookmark and manage attestations in the EUDI Wallet',
+                result: 'SUCCESS',
+                link: "4538b3ad31b14bdc8d73e30912c7d1fb7a0409270eb012b6facc29ee85845d5d.html"
+            },
+            {
+                title: 'Issuing and storing attestations in the EUDI Wallet via QR code',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Attestations',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet User Signs Document through QTSP with Explicit Consent',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Select Document to be Signed',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'RP Access Certificate verification failure in presentation flow',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'View Wallet Solution certification information',
+                result: 'SUCCESS',
+                link: "5dc42db45a0e409c8960200c0150f9a265e6cea35907bd0cb91b820e8e47a942.html"
+            },
+            {
+                title: 'RP Access Certificate verification failure in issuance flow',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Support the latest version of PID in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet User Views Document in Relying Party Service',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'User onboarding experience',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Cross-Device Presentation of Digital Attestations via EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Randomized balanced rotation with silent renewal under Method C (rotating-batch)',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Review and authorise QES transaction data',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDIW Web Verifier',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Support EHIC Attestation in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Issuance and presentation - PID (SD-JWT)',
+                result: 'SUCCESS',
+                link: "6b92a21d5e74acd8a6668867801b61c8ff7b7a03851b148c05507e434f36218e.html"
+            },
+            {
+                title: 'EUDI Wallet Home Screen',
+                result: 'SUCCESS',
+                link: "0e7996872c17d2d6903469b5e459227e247386312a969a8080d0acc298399cf6.html"
+            },
+            {
+                title: 'EUDIW Web Verifier',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'User document management experience',
+                result: 'SUCCESS',
+                link: "1b8d32b3902eb41ef85aa9e38fb633ca092ae159e0e8fd1c07fad425d5385a10.html"
+            },
+            {
+                title: 'Check and update on presentation request the requested attestations revocation status',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Pre-authorization code same device',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDIW Web Verifier',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Reject credential offers from unconfigured issuers',
+                result: 'SUCCESS',
+                link: "30399a54129ffe66a63ad43ee0b33dccbed877120fbe2bf9b2daed0fbb713056.html"
+            },
+            {
+                title: 'Initiate a data deletion request',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Present Attestations from EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Reject malformed credential offers and isolate each offer',
+                result: 'SUCCESS',
+                link: "9f2d906c8ba80c4855e7f4789bc23c39d98256b11569c5dfbacc55121115b681.html"
+            },
+            {
+                title: 'Engage with trusted issuers for issuer-initiated attestation flows in EUDI Wallet',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Credential Issuance Cancellation',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet User Authenticates to QTSP for Document Signing',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'EUDI Wallet User Views Document in Relying Party Service',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Dynamic issuance process',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Improve Authentication Flow UI',
+                result: 'SUCCESS',
+                link: "#"
+            },
+            {
+                title: 'Pre-authorization code same device',
+                result: 'SUCCESS',
+                link: "493b1972d9ec8eb74fb03aaa409e7e29451b7a1983a2b54351ca53a606a44a9b.html"
+            },
+            {
+                title: 'Protecting the portrait as biometric data',
+                result: 'SUCCESS',
+                link: "388bbcca86e468e4e0464a268f386895bc8d82199253c3d2638780d7a19d5a22.html"
+            },
+            {
+                title: 'Access Wallet Solution certification status information',
+                result: 'SUCCESS',
+                link: "#"
+            },
+        ]
+        const coverageData = {
+            labels: [
+                'Show whether the issuer was verified',
+                'Improve Add Document Flow UI',
+                'EUDI Wallet Home Screen',
+                'Cross-Device Presentation of Digital Attestations via EUDI Wallet',
+                'PID-07 Issuing mdoc and sd-jwt PID together at once',
+                'Wallet Presents Alternative Credential Combinations from a DCQL Query',
+                'Retrieval and display of the interacting party\'s identity from the Access Certificate',
+                'Check and update periodically all attestations revocation status',
+                'User onboarding experience',
+                'Present Digital Attestations via Browser using EUDI Wallet on Same Device',
+                'Block ineligible documents from being shared',
+                'Improve Add Document Flow UI',
+                'Prevent reissue of blocked documents',
+                'Retrieve and View Document in EUDI Wallet',
+                'Improve My Wallet Flow UI',
+                'Batch Issuance of Attestations in EUDI Wallet',
+                'Improve My Wallet Flow UI',
+                'EUDI Wallet Documents Screen',
+                'Present Attestations from EUDI Wallet',
+                'Presentation of Batch Issued Attestations in Proximity Scenario',
+                'EUDI Wallet User Engagement with Trusted Issuers',
+                'Presentation of Batch Issued Attestations in EUDI Wallet',
+                'Issuance and presentation - PID (MSO Mdoc)',
+                'EUDI Wallet User Logs into a Relying Party',
+                'EUDI Wallet User Authenticates to QTSP for Document Signing',
+                'Validate History Flow UI Improvements',
+                'Report documents missing from a partial issuance',
+                'Deferred Issuing',
+                'Select Document to be Signed',
+                'Sign Document through EUDI Wallet',
+                'Preserve revocation status and show suspended documents',
+                'Issuing and storing attestations in the EUDI Wallet via QR code',
+                'Filtering and sorting documents in the EUDI Wallet',
+                'EUDI Wallet Menu Screen',
+                'Require authentication in the iOS ID Provider extension',
+                'Sign Document through EUDI Wallet',
+                'View previously attempted transaction reports',
+                'Credential Issuance Cancellation',
+                'Check and update periodically all attestations revocation status',
+                'Batch Issuance of Attestations in EUDI Wallet',
+                'EUDI Wallet Home Screen',
+                'Display of RP\'s registered details on the Consent Screen',
+                'Credential issuance process for the same device',
+                'Reject credential offers from unconfigured issuers',
+                'Disable log retrieval in release builds',
+                'Improve Authentication Flow UI',
+                'Report documents missing from a partial issuance',
+                'Attestations',
+                'Maintain a separate session for each presentation',
+                'Deferred Credential Issuance',
+                'Credential issuance process for cross device',
+                'Present Attestations from EUDI Wallet',
+                'Credential issuance process for the same device',
+                'Pre-authorization code cross device',
+                'List Transactions in History tab',
+                'Presentation of Batch Issued Attestations in EUDI Wallet',
+                'Sign Document through EUDI Wallet',
+                'Filter and Sort Transactions in History tab',
+                'Prevent locked wallet links from bypassing login',
+                'View Wallet Trust Mark',
+                'View Wallet Solution certification information',
+                'Wallet Interprets Credential Reuse Policy Metadata',
+                'EUDI Wallet Online Document Presentation',
+                'Block issuance when issuer registration cannot be verified',
+                'Prevent duplicate responses after a failed remote share',
+                'Present Digital Attestations via Browser using EUDI Wallet on Same Device',
+                'Protecting the portrait as biometric data',
+                'EUDI Wallet User Engagement with Trusted Issuers',
+                'Control whether documents are offered to apps and websites',
+                'Present Digital Attestations via Browser using EUDI Wallet on Same Device',
+                'Check and update on presentation request the requested attestations revocation status',
+                'Dynamic issuance process',
+                'Stop proximity sharing when the user leaves the wallet',
+                'Access the official list of certified Wallet Solutions',
+                'Issuing and storing attestations in the EUDI Wallet',
+                'Retain transaction history after removing a document',
+                'PID-07 Issuing mdoc and sd-jwt PID together at once',
+                'Disable log retrieval in release builds',
+                'PID-07 Issuing mdoc and sd-jwt PID together at once',
+                'Stop proximity sharing when the user leaves the wallet',
+                'EUDI Wallet User Logs into a Relying Party',
+                'Credential Issuance Cancellation',
+                'Presentation of Batch Issued Attestations to Relying Party on Separate Device',
+                'Searching for documents in the EUDI Wallet',
+                'Issuance and presentation - Proximity case',
+                'View Wallet Trust Mark',
+                'Searching for documents in the EUDI Wallet',
+                'Transaction Search in History tab',
+                'RP Access Certificate verification failure in issuance flow',
+                'Prevent locked wallet links from bypassing login',
+                'Control whether documents are offered to apps and websites',
+                'View Transactions in History tab',
+                'Warning for presentation requests that exceed RP\'s registered scope',
+                'Deferred Issuing',
+                'Batch Issuance of Attestations in EUDI Wallet',
+                'Reject malformed credential offers and isolate each offer',
+                'Filtering and sorting documents in the EUDI Wallet',
+                'Present Attestations from EUDI Wallet',
+                'EUDIW Web Verifier',
+                'Block ineligible documents from being shared',
+                'One-time-use attestation issuance under Method A (once_only)',
+                'Pre-authorization code cross device',
+                'Delete a transaction from transaction log',
+                'Share only what is shown on the consent screen',
+                'Preserve revocation status',
+                'User document management experience',
+                'EUDIW Web Verifier',
+                'EUDI Wallet User Signs Document through QTSP with Explicit Consent',
+                'RP Access Certificate verification failure in presentation flow',
+                'Reusable attestation with silent renewal under Method B (limited_time)',
+                'Viewing and managing attestations in the EUDI Wallet',
+                'Access the official list of certified Wallet Solutions',
+                'Authenticate to QTSPs using EUDI Wallet',
+                'Viewing and managing attestations in the EUDI Wallet',
+                'Credential issuance process for cross device',
+                'Pre-authorization code same device',
+                'Issuing and storing attestations in the EUDI Wallet',
+                'Return Signed Document to Relying Party',
+                'EUDI Wallet Menu Screen',
+                'Retain transaction history after removing a document',
+                'Improve History Flow UI',
+                'Warn users when a relying party cannot be verified',
+                'View previously attempted data deletion requests',
+                'Authenticate to QTSPs using EUDI Wallet',
+                'Automatic validation of Provider\'s registration certificate before issuance',
+                'Prevent reissue of blocked documents',
+                'Retrieve a document from the Relying Party to EUDI Wallet',
+                'Support PDA1 Attestation in EUDI Wallet',
+                'Warn users when a relying party cannot be verified',
+                'Initiate a report for an unlawful or suspicious data request',
+                'Issuance and presentation - mDL',
+                'Warning when the provider\'s registration certificate cannot be validated',
+                'Access Wallet Solution certification status information',
+                'Initiate a data deletion request',
+                'View, bookmark and manage attestations in the EUDI Wallet',
+                'Issuing and storing attestations in the EUDI Wallet via QR code',
+                'Attestations',
+                'EUDI Wallet User Signs Document through QTSP with Explicit Consent',
+                'Select Document to be Signed',
+                'RP Access Certificate verification failure in presentation flow',
+                'View Wallet Solution certification information',
+                'RP Access Certificate verification failure in issuance flow',
+                'Support the latest version of PID in EUDI Wallet',
+                'EUDI Wallet User Views Document in Relying Party Service',
+                'User onboarding experience',
+                'Cross-Device Presentation of Digital Attestations via EUDI Wallet',
+                'Randomized balanced rotation with silent renewal under Method C (rotating-batch)',
+                'Review and authorise QES transaction data',
+                'EUDIW Web Verifier',
+                'Support EHIC Attestation in EUDI Wallet',
+                'Issuance and presentation - PID (SD-JWT)',
+                'EUDI Wallet Home Screen',
+                'EUDIW Web Verifier',
+                'User document management experience',
+                'Check and update on presentation request the requested attestations revocation status',
+                'Pre-authorization code same device',
+                'EUDIW Web Verifier',
+                'Reject credential offers from unconfigured issuers',
+                'Initiate a data deletion request',
+                'Present Attestations from EUDI Wallet',
+                'Reject malformed credential offers and isolate each offer',
+                'Engage with trusted issuers for issuer-initiated attestation flows in EUDI Wallet',
+                'Credential Issuance Cancellation',
+                'EUDI Wallet User Authenticates to QTSP for Document Signing',
+                'EUDI Wallet User Views Document in Relying Party Service',
+                'Dynamic issuance process',
+                'Improve Authentication Flow UI',
+                'Pre-authorization code same device',
+                'Protecting the portrait as biometric data',
+                'Access Wallet Solution certification status information',
+            ],
+            datasets: [
+                {
+                    label: ['Passing Tests'],
+                    data: [8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(153,204,51,0.5)' ]
+                },
+                {
+                    label: ['Pending Tests'],
+                    data: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(165, 199, 238, 0.5)' ]
+                },
+                {
+                    label: ['Ignored Tests'],
+                    data: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(168, 168, 168, 0.5)' ]
+                },
+                {
+                    label: ['Skipped Tests'],
+                    data: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(238, 224, 152, 0.75)' ]
+                },
+                {
+                    label: ['Aborted Tests'],
+                    data: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(255, 153, 102, 0.5)' ]
+                },
+                {
+                    label: ['Failed Tests'],
+                    data: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(255, 22, 49, 0.5)' ]
+                },
+                {
+                    label: ['Errors'],
+                    data: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(255, 97, 8, 0.5)' ]
+                },
+                {
+                    label: ['Compromised Tests'],
+                    data: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+                    backgroundColor: [ 'rgba(255, 104, 255, 0.5)' ]
+                },
+            ]
+        }
+        const coverageOptions = {
+            responsive: true,
+            indexAxis: 'y',
+            // barPercentage: ,
+            barThickness: 'flex',
+            maxBarThickness: 30,
+            minBarLength: 2,
+            skipNull: true,
+            scales: {
+                x: {
+                    stacked: true,
+                },
+                y: {
+                    stacked: true,
+                }
+            },
+            plugins: {
+                // Change options for ALL labels of THIS CHART
+                datalabels: {
+                    color: '#444444',
+                    'font.weight': 'bold'
+                },
+                tooltip: {
+                    enabled: true,
+                    usePointStyle: true,
+                },
+            },
+        }
+
+        const coverageChart = new Chart(coverageChartCtx, {
+            type: 'bar',
+            data: coverageData,
+            options: coverageOptions
+        });
+
+        function coverageClickHandler(click) {
+            const points = coverageChart.getElementsAtEventForMode(click, 'nearest', {intersect: true}, true);
+            if (points.length) {
+                const firstPoint = points[0];
+                if (coverageReports[firstPoint.index].link) {
+                    window.open(coverageReports[firstPoint.index].link, "_self")
+                }
+            }
+        }
+
+        coverageChartCtx.onclick = coverageClickHandler;
+    </script>
+    <!-- END COVERAGE CHART -->
+
+</body>
+</html>

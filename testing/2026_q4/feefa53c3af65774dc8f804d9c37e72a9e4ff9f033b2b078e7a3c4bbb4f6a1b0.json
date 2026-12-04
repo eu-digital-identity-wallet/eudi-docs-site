@@ -1,0 +1,300 @@
+{
+  "name": "Verify + button is removed in Android",
+  "id": "user-document-management-experience;verify-+-button-is-removed-in-android",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/improveDocumentFlowUieudidoctestingapplication:Verify + button is removed in Android",
+  "methodName": "Verify + button is removed in Android",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user launches the app",
+      "duration": 12114,
+      "startTime": "2026-12-04T11:21:10.593593+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "When Document List screen is displayed",
+      "duration": 0,
+      "startTime": "2026-12-04T11:21:22.709487+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then the + button is not visible anymore",
+      "duration": 100277,
+      "startTime": "2026-12-04T11:21:22.710221+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And the user is on Document List screen",
+      "duration": 560,
+      "startTime": "2026-12-04T11:23:02.988470+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "Then search field should display the label Search",
+      "duration": 411,
+      "startTime": "2026-12-04T11:23:03.550768+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "When user scrolls down the list",
+      "duration": 0,
+      "startTime": "2026-12-04T11:23:03.962117+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "Then Add document FAB should collapse to icon only",
+      "duration": 0,
+      "startTime": "2026-12-04T11:23:03.962568+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "When user scrolls up",
+      "duration": 0,
+      "startTime": "2026-12-04T11:23:03.962875+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "Then FAB should expand to show label and icon",
+      "duration": 0,
+      "startTime": "2026-12-04T11:23:03.963118+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 10,
+      "description": "Given user opens a document details screen",
+      "duration": 698,
+      "startTime": "2026-12-04T11:23:03.963339+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 11,
+      "description": "When user navigates at the bottom of the screen",
+      "duration": 18398,
+      "startTime": "2026-12-04T11:23:04.662870+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 12,
+      "description": "And the remaining instances section is displayed at the bottom of the screen page",
+      "duration": 508,
+      "startTime": "2026-12-04T11:23:23.062255+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 13,
+      "description": "And Eye button should be placed next to Document Details text",
+      "duration": 2883,
+      "startTime": "2026-12-04T11:23:23.571782+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 14,
+      "description": "When user observes the top of the screen",
+      "duration": 0,
+      "startTime": "2026-12-04T11:23:26.456509+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 15,
+      "description": "And Issuer details card is displayed on top",
+      "duration": 114528,
+      "startTime": "2026-12-04T11:23:26.457576+02:00[Europe/Athens]",
+      "exception": {
+        "errorType": "org.openqa.selenium.TimeoutException",
+        "message": "Expected condition failed: waiting for visibility of element found by AppiumBy.androidUIAutomator: new UiSelector().className(\"android.widget.TextView\").textStartsWith(\"Issued on:\"), but... org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters..\n(tried for 110 seconds with 500 milliseconds interval)\nBuild info: version: '4.40.0', revision: 'b3333f1'\nSystem info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.7.3', java.version: '23.0.1'\nDriver info: io.appium.java_client.android.AndroidDriver\nCapabilities {appium:appActivity: eu.europa.ec.assemblylogic...., appium:appPackage: eu.europa.ec.euidi.dev, appium:autoGrantPermissions: true, appium:autoRotate: true, appium:automationName: UiAutomator2, appium:browserstack.appiumLogs: false, appium:browserstack.debug: true, appium:browserstack.deviceLogs: true, appium:browserstack.interactiveDebugging: true, appium:browserstack.video: true, appium:bundleID: eu.europa.ec.euidi.dev, appium:bundleId: eu.europa.ec.euidi.dev, appium:chromedriverPorts: [[18166, 18176]], appium:databaseEnabled: false, appium:desired: {appActivity: eu.europa.ec.assemblylogic...., appPackage: eu.europa.ec.euidi.dev, autoGrantPermissions: true, autoRotate: true, automationName: UiAutomator2, browserstack.appiumLogs: false, browserstack.debug: true, browserstack.deviceLogs: true, browserstack.interactiveDebugging: true, browserstack.video: true, bundleID: eu.europa.ec.euidi.dev, bundleId: eu.europa.ec.euidi.dev, chromedriverPorts: [[18166, 18176]], deviceName: Samsung Galaxy S24 Ultra, disableIdLocatorAutocompletion: true, disableSuppressAccessibilityService: false, disableWindowAnimation: true, feature_name: improveDocumentFlowUieudido..., goog:chromeOptions: {}, name: improveDocumentFlowUieudido..., nativeWebScreenshot: true, newCommandTimeout: 0, orientation: PORTRAIT, platformName: Android, platformVersion: 14.0, sessionName: improveDocumentFlowUieudido..., settings: {allowInvisibleElements: true}, skipServerInstallation: true, systemPort: 8206, udid: R5CX13G60BE}, appium:deviceApiLevel: 34, appium:deviceManufacturer: samsung, appium:deviceModel: SM-S928B, appium:deviceName: R5CX13G60BE, appium:deviceScreenDensity: 450, appium:deviceScreenSize: 1080x2340, appium:deviceUDID: R5CX13G60BE, appium:disableIdLocatorAutocompletion: true, appium:disableSuppressAccessibilityService: false, appium:disableWindowAnimation: true, appium:feature_name: improveDocumentFlowUieudido..., appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:name: improveDocumentFlowUieudido..., appium:nativeWebScreenshot: true, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 0, appium:orientation: PORTRAIT, appium:pixelRatio: 2.8125, appium:platformVersion: 14, appium:sessionName: improveDocumentFlowUieudido..., appium:settings: {allowInvisibleElements: true}, appium:skipServerInstallation: true, appium:statBarHeight: 76, appium:systemPort: 8206, appium:takesScreenshot: true, appium:udid: R5CX13G60BE, appium:viewportRect: {height: 2053, left: 0, top: 76, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, goog:chromeOptions: {}, platformName: ANDROID}\nSession ID: f0d4b4739a2547903fa0b0fe6568dada1eeaef40\nBuild info: version: '4.40.0', revision: 'b3333f1'\nSystem info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.7.3', java.version: '23.0.1'\nDriver info: driver.version: unknown",
+        "stackTrace": [
+          {
+            "declaringClass": "eu.europa.eudi.pages.Wallet",
+            "methodName": "issuerDetailsAreDisplayed",
+            "fileName": "Wallet.java",
+            "lineNumber": 2616
+          },
+          {
+            "declaringClass": "eu.europa.eudi.stepdefs.AutomatedStepDefs",
+            "methodName": "issuerDetailsCardIsDisplayedOnTop",
+            "fileName": "AutomatedStepDefs.java",
+            "lineNumber": 1681
+          },
+          {
+            "declaringClass": "\u273d",
+            "methodName": "Issuer details card is displayed on top",
+            "fileName": "file:///Users/ftheofil/Documents/eudi-doc-testing-application-internal/src/test/resources/features/android/regressionTests/Automated_Regression_Tests/improveDocumentFlowUieudidoctestingapplication.feature",
+            "lineNumber": 25
+          }
+        ]
+      },
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 16,
+      "description": "And button should be labeled Remove from wallet",
+      "duration": 0,
+      "startTime": "2026-12-04T11:25:20.986607+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 17,
+      "description": "And text Delete document should not be visible",
+      "duration": 0,
+      "startTime": "2026-12-04T11:25:20.987215+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 18,
+      "description": "And user opens the Filter screen on device",
+      "duration": 0,
+      "startTime": "2026-12-04T11:25:20.987480+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 19,
+      "description": "And filter section is collapsed",
+      "duration": 0,
+      "startTime": "2026-12-04T11:25:20.987739+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 20,
+      "description": "Then arrow icon should point down",
+      "duration": 0,
+      "startTime": "2026-12-04T11:25:20.987990+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 21,
+      "description": "And user expands a filter section",
+      "duration": 0,
+      "startTime": "2026-12-04T11:25:20.988319+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 22,
+      "description": "Then arrow icon should point up",
+      "duration": 0,
+      "startTime": "2026-12-04T11:25:20.988627+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/improveDocumentFlowUieudidoctestingapplication",
+    "storyName": "User document management experience",
+    "displayName": "User document management experience",
+    "path": "android/regressionTests/Automated_Regression_Tests/improveDocumentFlowUieudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveDocumentFlowUieudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user\n  I want a clearer and more intuitive document management experience\n  So that I can view, manage, and update my documents with minimal confusion and consistent UI patterns",
+    "type": "feature"
+  },
+  "title": "Verify + button is removed in Android",
+  "description": "",
+  "tags": [
+    {
+      "name": "rerun_test",
+      "type": "tag",
+      "displayName": "rerun_test"
+    },
+    {
+      "name": "US_IDFUEDTA",
+      "type": "tag",
+      "displayName": "US_IDFUEDTA"
+    },
+    {
+      "name": "US_IDFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IDFUEDTA_TC_01"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-04T11:20:38.854789+02:00[Europe/Athens]",
+  "endTime": "2026-12-04T11:25:21.059302+02:00[Europe/Athens]",
+  "duration": 43852,
+  "projectKey": "",
+  "annotatedResult": "SUCCESS",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS"
+}

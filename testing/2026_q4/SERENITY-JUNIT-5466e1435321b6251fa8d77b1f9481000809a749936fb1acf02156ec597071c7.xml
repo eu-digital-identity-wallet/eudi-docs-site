@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Present Digital Attestations via Browser using EUDI Wallet on Same Device" skipped="0" tests="2" time="489.61" timestamp="2026-12-02 07:53:37"><testcase name="User presents an attestation to a Relying Party through the Digital Credentials API selector on the same device"/></testsuite>

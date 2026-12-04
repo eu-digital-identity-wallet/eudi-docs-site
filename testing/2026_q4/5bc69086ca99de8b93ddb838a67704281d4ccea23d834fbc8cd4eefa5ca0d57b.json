@@ -1,0 +1,265 @@
+{
+  "name": "User can cancel and then complete an online data sharing presentation",
+  "id": "eudi-wallet-online-document-presentation;user-can-cancel-and-then-complete-an-online-data-sharing-presentation",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/presentDocumentOnline:User can cancel and then complete an online data sharing presentation",
+  "methodName": "User can cancel and then complete an online data sharing presentation",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: User can cancel and then complete an online data sharing presentation ({credential=PID (MSO Mdoc), issuer=Python})",
+      "duration": 217286,
+      "startTime": "2026-12-02T19:27:00.139621+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 30,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user issues a PID (MSO Mdoc) attestation using Python",
+          "duration": 146978,
+          "startTime": "2026-12-02T20:52:11.478728+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "And the user is on the Home screen of the Wallet",
+          "duration": 2145,
+          "startTime": "2026-12-02T20:54:38.459571+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And a Relying Party renders a presentation request as a QR code",
+          "duration": 8439,
+          "startTime": "2026-12-02T20:54:40.606858+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the user opens the Online option from the Authenticate section",
+          "duration": 22752,
+          "startTime": "2026-12-02T20:54:49.046945+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "And the Wallet scans the Relying Party's presentation request QR code",
+          "duration": 553,
+          "startTime": "2026-12-02T20:55:11.800642+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "Then the Wallet displays the attestation details requested for sharing",
+          "duration": 9446,
+          "startTime": "2026-12-02T20:55:12.354189+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "When the user cancels the presentation request",
+          "duration": 1290,
+          "startTime": "2026-12-02T20:55:21.801767+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "Then the user returns to the Wallet Home screen",
+          "duration": 82322,
+          "startTime": "2026-12-02T20:55:23.093428+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "And a Relying Party renders a presentation request as a QR code",
+          "duration": 7743,
+          "startTime": "2026-12-02T20:56:45.416398+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "When the user opens the Online option from the Authenticate section",
+          "duration": 71292,
+          "startTime": "2026-12-02T20:56:53.160086+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "And the Wallet scans the Relying Party's presentation request QR code",
+          "duration": 133,
+          "startTime": "2026-12-02T20:58:04.452963+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "Then the Wallet displays the attestation details requested for sharing",
+          "duration": 8851,
+          "startTime": "2026-12-02T20:58:04.586499+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "When the user selects the Share button",
+          "duration": 1255,
+          "startTime": "2026-12-02T20:58:13.439447+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the user enters their six-digit PIN correctly",
+          "duration": 11354,
+          "startTime": "2026-12-02T20:58:14.696056+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "Then a success message is displayed for the successful presentation of the PID",
+          "duration": 1131,
+          "startTime": "2026-12-02T20:58:26.052311+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "When the user closes the success screen",
+          "duration": 1561,
+          "startTime": "2026-12-02T20:58:27.184755+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "Then the user returns to the Wallet Home screen",
+          "duration": 82511,
+          "startTime": "2026-12-02T20:58:28.747360+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/presentDocumentOnline",
+    "storyName": "EUDI Wallet Online Document Presentation",
+    "displayName": "EUDI Wallet Online Document Presentation",
+    "path": "ios/regressionTests/Automated_Regression_Tests/presentDocumentOnline",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "presentDocumentOnline",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to be able to present attestations from my EUDI Wallet\n  So that I can authenticate, authorise transactions and present personal information upon requests of a Relying Party in remote scenarios",
+    "type": "feature"
+  },
+  "title": "User can cancel and then complete an online data sharing presentation",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_PDO_TC_01",
+      "type": "tag",
+      "displayName": "US_PDO_TC_01"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "US_PDO",
+      "type": "tag",
+      "displayName": "US_PDO"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:27:00.139548+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T19:30:37.426972+02:00[Europe/Athens]",
+  "duration": 155959,
+  "projectKey": "",
+  "annotatedResult": "SUCCESS",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python"
+        ],
+        "lineNumber": 30,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user issues a <credential> attestation using <issuer>\n\rAnd the user is on the Home screen of the Wallet\n\rAnd a Relying Party renders a presentation request as a QR code\n\rWhen the user opens the Online option from the Authenticate section\n\rAnd the Wallet scans the Relying Party's presentation request QR code\n\rThen the Wallet displays the attestation details requested for sharing\n\rWhen the user cancels the presentation request\n\rThen the user returns to the Wallet Home screen\n\rAnd a Relying Party renders a presentation request as a QR code\n\rWhen the user opens the Online option from the Authenticate section\n\rAnd the Wallet scans the Relying Party's presentation request QR code\n\rThen the Wallet displays the attestation details requested for sharing\n\rWhen the user selects the Share button\n\rAnd the user enters their six-digit PIN correctly\n\rThen a success message is displayed for the successful presentation of the PID\n\rWhen the user closes the success screen\n\rThen the user returns to the Wallet Home screen\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user issues a <credential> attestation using <issuer>\nAnd the user is on the Home screen of the Wallet\nAnd a Relying Party renders a presentation request as a QR code\nWhen the user opens the Online option from the Authenticate section\nAnd the Wallet scans the Relying Party's presentation request QR code\nThen the Wallet displays the attestation details requested for sharing\nWhen the user cancels the presentation request\nThen the user returns to the Wallet Home screen\nAnd a Relying Party renders a presentation request as a QR code\nWhen the user opens the Online option from the Authenticate section\nAnd the Wallet scans the Relying Party's presentation request QR code\nThen the Wallet displays the attestation details requested for sharing\nWhen the user selects the Share button\nAnd the user enters their six-digit PIN correctly\nThen a success message is displayed for the successful presentation of the PID\nWhen the user closes the success screen\nThen the user returns to the Wallet Home screen"
+}

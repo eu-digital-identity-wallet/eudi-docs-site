@@ -1,0 +1,181 @@
+{
+  "name": "Display Trust Mark when openi",
+  "id": "access-the-official-list-of-certified-wallet-solutions;display-trust-mark-when-openi",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/AccessListOfCertifiedWalletSolutions:Display Trust Mark when openi",
+  "methodName": "Display Trust Mark when openi",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user opens the Wallet for first time",
+      "duration": 34,
+      "startTime": "2026-12-02T18:27:44.998615Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "And the Wallet displays Trust Mark view",
+      "duration": 1630,
+      "startTime": "2026-12-02T18:27:45.033914Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "When the user selects the Continue button",
+      "duration": 1689,
+      "startTime": "2026-12-02T18:27:46.665182Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "Then the Wallet displays Login screen",
+      "duration": 7921,
+      "startTime": "2026-12-02T18:27:48.354862Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the authenticated user is on Wallet home screen",
+      "duration": 843,
+      "startTime": "2026-12-02T18:27:56.276709Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "When user selects the burger menu and chooses About EUDI Wallet",
+      "duration": 2579,
+      "startTime": "2026-12-02T18:27:57.120891Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "Then Wallet displays the Trust Mark view",
+      "duration": 489,
+      "startTime": "2026-12-02T18:27:59.701342Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "And Trust Mark content is displayed",
+      "duration": 486,
+      "startTime": "2026-12-02T18:28:00.191589Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "And Wallet displays a link to the EUDI Wallet Provider Trusted List",
+      "duration": 478,
+      "startTime": "2026-12-02T18:28:00.678174Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 10,
+      "description": "And user selects the link",
+      "duration": 552,
+      "startTime": "2026-12-02T18:28:01.157215Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 11,
+      "description": "When Wallet opens the European Commission-hosted webpage in an external browser or supported web view",
+      "duration": 4693,
+      "startTime": "2026-12-02T18:28:01.710212Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 12,
+      "description": "Then webpage allows the user to view the officially certified Wallet Solutions",
+      "duration": 0,
+      "startTime": "2026-12-02T18:28:06.404087Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/AccessListOfCertifiedWalletSolutions",
+    "storyName": "Access the official list of certified Wallet Solutions",
+    "displayName": "Access the official list of certified Wallet Solutions",
+    "path": "android/regressionTests/Automated_Regression_Tests/AccessListOfCertifiedWalletSolutions",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "AccessListOfCertifiedWalletSolutions",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to access the official list of certified Wallet Solutions,\n  so that I can verify which Wallet Solutions are officially certified within the EUDI Wallet ecosystem.",
+    "type": "feature"
+  },
+  "title": "Display Trust Mark when openi",
+  "description": "  ng the Wallet for the first time",
+  "tags": [
+    {
+      "name": "US_ALOCWS",
+      "type": "tag",
+      "displayName": "US_ALOCWS"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "US_ALOCWS_TC_01",
+      "type": "tag",
+      "displayName": "US_ALOCWS_TC_01"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:27:09.711106Z[UTC]",
+  "endTime": "2026-12-02T18:28:06.467391Z[UTC]",
+  "duration": 35321,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

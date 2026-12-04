@@ -1,0 +1,159 @@
+{
+  "name": "Bottom navigation bar options",
+  "id": "eudi-wallet-home-screen;bottom-navigation-bar-options",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/homeScreen:Bottom navigation bar options",
+  "methodName": "Bottom navigation bar options",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user is viewing the EUDI Wallet Home screen",
+      "duration": 9938,
+      "startTime": "2026-12-02T19:01:14.399592Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "Then the bottom navigation bar displays Home, Documents, and Transactions",
+      "duration": 1264,
+      "startTime": "2026-12-02T19:01:24.338820Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "When the user chooses the Home option from the bottom navigation bar",
+      "duration": 0,
+      "startTime": "2026-12-02T19:01:25.603368Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "Then the Home option appears highlighted",
+      "duration": 415,
+      "startTime": "2026-12-02T19:01:25.603666Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the Home screen presents the Authenticate and Sign a document sections",
+      "duration": 724,
+      "startTime": "2026-12-02T19:01:26.019742Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "When the user taps the Authenticate section",
+      "duration": 316,
+      "startTime": "2026-12-02T19:01:26.744580Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "Then the Authenticate section provides In Person and Online options",
+      "duration": 1716,
+      "startTime": "2026-12-02T19:01:27.061178Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "When the user selects the Sign a document section",
+      "duration": 2495,
+      "startTime": "2026-12-02T19:01:28.779463Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "Then the Sign Document screen appears",
+      "duration": 838,
+      "startTime": "2026-12-02T19:01:31.276001Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/homeScreen",
+    "storyName": "EUDI Wallet Home Screen",
+    "displayName": "EUDI Wallet Home Screen",
+    "path": "android/regressionTests/Automated_Regression_Tests/homeScreen",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "homeScreen",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to have a \u2018Home\u2019 screen as the main screen of the EUDI Wallet\n  So that I can have quick access to the key functionalities of the EUDI Wallet",
+    "type": "feature"
+  },
+  "title": "Bottom navigation bar options",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_HS",
+      "type": "tag",
+      "displayName": "US_HS"
+    },
+    {
+      "name": "Q4_2024",
+      "type": "tag",
+      "displayName": "Q4_2024"
+    },
+    {
+      "name": "US_HS_TC_01",
+      "type": "tag",
+      "displayName": "US_HS_TC_01"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:00:32.188075Z[UTC]",
+  "endTime": "2026-12-02T19:01:32.172460Z[UTC]",
+  "duration": 52150,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

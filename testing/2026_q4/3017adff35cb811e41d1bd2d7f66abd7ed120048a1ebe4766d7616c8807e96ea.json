@@ -1,0 +1,363 @@
+{
+  "name": "Sign a document through the EUDI Wallet",
+  "id": "sign-document-through-eudi-wallet;sign-a-document-through-the-eudi-wallet",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/signDocument:Sign a document through the EUDI Wallet",
+  "methodName": "Sign a document through the EUDI Wallet",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Sign a document through the EUDI Wallet ({issuer=Kotlin})",
+      "duration": 214188,
+      "startTime": "2026-12-02T20:01:46.999784Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 26,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user uploads a document and an attestation using Kotlin and selects a QTSP",
+          "duration": 104664,
+          "startTime": "2026-12-02T20:02:34.678152Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "When the EUDI Wallet fetches the Credential ID details from the QTSP",
+          "duration": 4587,
+          "startTime": "2026-12-02T20:04:19.345547Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "Then the EUDI Wallet displays the Credential ID details to the user",
+          "duration": 2204,
+          "startTime": "2026-12-02T20:04:23.933198Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "And the user agrees to proceed with the signing operation",
+          "duration": 4850,
+          "startTime": "2026-12-02T20:04:26.138569Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "When the user opts not to proceed",
+          "duration": 1649,
+          "startTime": "2026-12-02T20:04:30.989272Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "Then the user selects the Abort operation option",
+          "duration": 0,
+          "startTime": "2026-12-02T20:04:32.639148Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "And the EUDI Wallet redirects the user to the main page",
+          "duration": 197,
+          "startTime": "2026-12-02T20:04:32.639488Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "When the EUDI Wallet asks the user to consent to the release of the requested attestation",
+          "duration": 10935,
+          "startTime": "2026-12-02T20:04:32.837465Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "And the user successfully authenticates in the Wallet",
+          "duration": 3423,
+          "startTime": "2026-12-02T20:04:43.774744Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "Then the EUDI Wallet shares the requested attestation with the QTSP",
+          "duration": 22112,
+          "startTime": "2026-12-02T20:04:47.198803Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "And a success screen appears with the signed document",
+          "duration": 4522,
+          "startTime": "2026-12-02T20:05:09.312163Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "When the EUDI Wallet obtains the signed document",
+          "duration": 5532,
+          "startTime": "2026-12-02T20:05:13.834953Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "Then the EUDI Wallet allows the user to share the document or close the process",
+          "duration": 1768,
+          "startTime": "2026-12-02T20:05:19.367937Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "description": "2: Sign a document through the EUDI Wallet ({issuer=Python})",
+      "duration": 237612,
+      "startTime": "2026-12-02T20:05:21.249338Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 27,
+      "children": [
+        {
+          "number": 16,
+          "description": "Given the user uploads a document and an attestation using Python and selects a QTSP",
+          "duration": 138446,
+          "startTime": "2026-12-02T20:06:00.211862Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "When the EUDI Wallet fetches the Credential ID details from the QTSP",
+          "duration": 4058,
+          "startTime": "2026-12-02T20:08:18.660517Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "Then the EUDI Wallet displays the Credential ID details to the user",
+          "duration": 2245,
+          "startTime": "2026-12-02T20:08:22.718912Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "And the user agrees to proceed with the signing operation",
+          "duration": 4751,
+          "startTime": "2026-12-02T20:08:24.964393Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 20,
+          "description": "When the user opts not to proceed",
+          "duration": 1436,
+          "startTime": "2026-12-02T20:08:29.716906Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 21,
+          "description": "Then the user selects the Abort operation option",
+          "duration": 0,
+          "startTime": "2026-12-02T20:08:31.153934Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 22,
+          "description": "And the EUDI Wallet redirects the user to the main page",
+          "duration": 231,
+          "startTime": "2026-12-02T20:08:31.154538Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 23,
+          "description": "When the EUDI Wallet asks the user to consent to the release of the requested attestation",
+          "duration": 10616,
+          "startTime": "2026-12-02T20:08:31.386899Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 24,
+          "description": "And the user successfully authenticates in the Wallet",
+          "duration": 3377,
+          "startTime": "2026-12-02T20:08:42.003552Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 25,
+          "description": "Then the EUDI Wallet shares the requested attestation with the QTSP",
+          "duration": 21230,
+          "startTime": "2026-12-02T20:08:45.380919Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 26,
+          "description": "And a success screen appears with the signed document",
+          "duration": 4439,
+          "startTime": "2026-12-02T20:09:06.611968Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 27,
+          "description": "When the EUDI Wallet obtains the signed document",
+          "duration": 5615,
+          "startTime": "2026-12-02T20:09:11.051922Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 28,
+          "description": "Then the EUDI Wallet allows the user to share the document or close the process",
+          "duration": 2142,
+          "startTime": "2026-12-02T20:09:16.667659Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/signDocument",
+    "storyName": "Sign Document through EUDI Wallet",
+    "displayName": "Sign Document through EUDI Wallet",
+    "path": "android/regressionTests/Automated_Regression_Tests/signDocument",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "signDocument",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User,\n  I want to provide my explicit consent on signing a document through my EUDI Wallet and sing the document\n  So that I can ensure that I am the sole signer of the specific document.",
+    "type": "feature"
+  },
+  "title": "Sign a document through the EUDI Wallet",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_SD_TC_01",
+      "type": "tag",
+      "displayName": "US_SD_TC_01"
+    },
+    {
+      "name": "US_SD",
+      "type": "tag",
+      "displayName": "US_SD"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T20:01:46.999630Z[UTC]",
+  "endTime": "2026-12-02T20:09:18.863034Z[UTC]",
+  "duration": 152342,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "Kotlin"
+        ],
+        "lineNumber": 26,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "Python"
+        ],
+        "lineNumber": 27,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user uploads a document and an attestation using <issuer> and selects a QTSP\n\rWhen the EUDI Wallet fetches the Credential ID details from the QTSP\n\rThen the EUDI Wallet displays the Credential ID details to the user\n\rAnd the user agrees to proceed with the signing operation\n\rWhen the user opts not to proceed\n\rThen the user selects the Abort operation option\n\rAnd the EUDI Wallet redirects the user to the main page\n\rWhen the EUDI Wallet asks the user to consent to the release of the requested attestation\n\rAnd the user successfully authenticates in the Wallet\n\rThen the EUDI Wallet shares the requested attestation with the QTSP\n\rAnd a success screen appears with the signed document\n\rWhen the EUDI Wallet obtains the signed document\n\rThen the EUDI Wallet allows the user to share the document or close the process\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user uploads a document and an attestation using <issuer> and selects a QTSP\nWhen the EUDI Wallet fetches the Credential ID details from the QTSP\nThen the EUDI Wallet displays the Credential ID details to the user\nAnd the user agrees to proceed with the signing operation\nWhen the user opts not to proceed\nThen the user selects the Abort operation option\nAnd the EUDI Wallet redirects the user to the main page\nWhen the EUDI Wallet asks the user to consent to the release of the requested attestation\nAnd the user successfully authenticates in the Wallet\nThen the EUDI Wallet shares the requested attestation with the QTSP\nAnd a success screen appears with the signed document\nWhen the EUDI Wallet obtains the signed document\nThen the EUDI Wallet allows the user to share the document or close the process",
+  "annotatedResult": "SUCCESS"
+}

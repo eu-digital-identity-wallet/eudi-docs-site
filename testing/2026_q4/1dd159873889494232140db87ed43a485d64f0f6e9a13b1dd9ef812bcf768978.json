@@ -1,0 +1,457 @@
+{
+  "name": "Relying Party initiated presentation flow",
+  "id": "presentation-of-batch-issued-attestations-in-eudi-wallet;relying-party-initiated-presentation-flow",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/presentAnInstanceOfACredentialRelyingPartyInitiatedRemoteSameDevice:Relying Party initiated presentation flow",
+  "methodName": "Relying Party initiated presentation flow",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Relying Party initiated presentation flow ({credential=PID (MSO Mdoc), issuer=Python, issuance_method=from list, issue_scenario=same device, verifier=Web verifier, presentation_scenario=same device})",
+      "duration": 297063,
+      "startTime": "2026-12-02T19:21:58.251717+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 33,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user is registered to a valid EUDI Wallet on their mobile device",
+          "duration": 6,
+          "startTime": "2026-12-02T19:22:04.441188+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "And the EUDI Wallet and the Relying Party User Interface reside on the same device",
+          "duration": 0,
+          "startTime": "2026-12-02T19:22:04.448636+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And there is an active internet connection",
+          "duration": 0,
+          "startTime": "2026-12-02T19:22:04.449584+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Python",
+          "duration": 24670,
+          "startTime": "2026-12-02T19:22:04.450135+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "And the issuance method is from list",
+          "duration": 116070,
+          "startTime": "2026-12-02T19:22:29.121113+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "And the issuance is performed on a same device for the PID (MSO Mdoc) and from list",
+          "duration": 0,
+          "startTime": "2026-12-02T19:24:25.191844+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "When the issuance flow is completed",
+          "duration": 27780,
+          "startTime": "2026-12-02T19:24:25.192197+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 29588,
+          "startTime": "2026-12-02T19:24:52.973304+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "And the user accesses the Relying Party service through their mobile device using Web verifier",
+          "duration": 13426,
+          "startTime": "2026-12-02T19:25:22.562544+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "When the user chooses to present an attestation type",
+          "duration": 38195,
+          "startTime": "2026-12-02T19:25:35.990148+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "Then the Relying Party service navigates the user to the EUDI Wallet",
+          "duration": 2103,
+          "startTime": "2026-12-02T19:26:14.186518+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "When the user is unable to authenticate using a six-digit PIN or Biometrics",
+          "duration": 20159,
+          "startTime": "2026-12-02T19:26:16.291050+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "Then the Wallet displays an authentication error",
+          "duration": 1082,
+          "startTime": "2026-12-02T19:26:36.451978+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the user is allowed to attempt the authentication again",
+          "duration": 0,
+          "startTime": "2026-12-02T19:26:37.535199+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "When the user verifies their identity using a six-digit PIN or Biometrics",
+          "duration": 11245,
+          "startTime": "2026-12-02T19:26:37.535836+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "And the authentication is completed successfully",
+          "duration": 1538,
+          "startTime": "2026-12-02T19:26:48.782296+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "Then the EUDI Wallet notifies the user that the Relying Party is requesting an attestation with same device",
+          "duration": 3942,
+          "startTime": "2026-12-02T19:26:50.322028+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "description": "2: Relying Party initiated presentation flow ({credential=PID (MSO Mdoc), issuer=Kotlin, issuance_method=from list, issue_scenario=same device, verifier=Web verifier, presentation_scenario=same device})",
+      "duration": 4730,
+      "startTime": "2026-12-02T19:26:55.371222+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 34,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user is registered to a valid EUDI Wallet on their mobile device",
+          "duration": 5,
+          "startTime": "2026-12-02T20:30:29.393929+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "And the EUDI Wallet and the Relying Party User Interface reside on the same device",
+          "duration": 0,
+          "startTime": "2026-12-02T20:30:29.400036+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And there is an active internet connection",
+          "duration": 0,
+          "startTime": "2026-12-02T20:30:29.400404+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "Given the user initiates a PID (MSO Mdoc) issuance using the Kotlin",
+          "duration": 24444,
+          "startTime": "2026-12-02T20:30:29.400663+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "And the issuance method is from list",
+          "duration": 58567,
+          "startTime": "2026-12-02T20:30:53.845091+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "And the issuance is performed on a same device for the PID (MSO Mdoc) and from list",
+          "duration": 0,
+          "startTime": "2026-12-02T20:31:52.413800+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "When the issuance flow is completed",
+          "duration": 20727,
+          "startTime": "2026-12-02T20:31:52.414588+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "Then the credential is stored in the Wallet",
+          "duration": 32050,
+          "startTime": "2026-12-02T20:32:13.143017+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "And the user accesses the Relying Party service through their mobile device using Web verifier",
+          "duration": 13345,
+          "startTime": "2026-12-02T20:32:45.193924+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "When the user chooses to present an attestation type",
+          "duration": 38075,
+          "startTime": "2026-12-02T20:32:58.540529+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "Then the Relying Party service navigates the user to the EUDI Wallet",
+          "duration": 3051,
+          "startTime": "2026-12-02T20:33:36.617473+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "When the user is unable to authenticate using a six-digit PIN or Biometrics",
+          "duration": 13537,
+          "startTime": "2026-12-02T20:33:39.670074+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "Then the Wallet displays an authentication error",
+          "duration": 1066,
+          "startTime": "2026-12-02T20:33:53.208466+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the user is allowed to attempt the authentication again",
+          "duration": 0,
+          "startTime": "2026-12-02T20:33:54.275961+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "When the user verifies their identity using a six-digit PIN or Biometrics",
+          "duration": 11096,
+          "startTime": "2026-12-02T20:33:54.276933+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "And the authentication is completed successfully",
+          "duration": 882,
+          "startTime": "2026-12-02T20:34:05.374635+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "Then the EUDI Wallet notifies the user that the Relying Party is requesting an attestation with same device",
+          "duration": 3963,
+          "startTime": "2026-12-02T20:34:06.257465+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/presentAnInstanceOfACredentialRelyingPartyInitiatedRemoteSameDevice",
+    "storyName": "Presentation of Batch Issued Attestations in EUDI Wallet",
+    "displayName": "Presentation of Batch Issued Attestations in EUDI Wallet",
+    "path": "ios/regressionTests/Automated_Regression_Tests/presentAnInstanceOfACredentialRelyingPartyInitiatedRemoteSameDevice",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "presentAnInstanceOfACredentialRelyingPartyInitiatedRemoteSameDevice",
+        "description": ""
+      }
+    ],
+    "narrative": "  As an EUDI Wallet User,,\n  I want to present attributes of a batch issued attestation to a requestor Relying Party residing on the same device as my EUDI Wallet\n  so that my privacy is protected when presenting attributes from an attestation multiple times to the same Relying Party or colluding Relying Parties (Relying Party linkability)",
+    "type": "feature"
+  },
+  "title": "Relying Party initiated presentation flow",
+  "description": "",
+  "backgroundTitle": "",
+  "backgroundDescription": "",
+  "tags": [
+    {
+      "name": "US_PAIOACRPIRSD",
+      "type": "tag",
+      "displayName": "US_PAIOACRPIRSD"
+    },
+    {
+      "name": "Q2_2025",
+      "type": "tag",
+      "displayName": "Q2_2025"
+    },
+    {
+      "name": "US_PAIOACRPIRSD_TC_01",
+      "type": "tag",
+      "displayName": "US_PAIOACRPIRSD_TC_01"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:21:58.251592+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T19:27:00.102611+02:00[Europe/Athens]",
+  "duration": 6196,
+  "projectKey": "",
+  "annotatedResult": "SUCCESS",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer",
+      "issuance_method",
+      "issue_scenario",
+      "verifier",
+      "presentation_scenario"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python",
+          "from list",
+          "same device",
+          "Web verifier",
+          "same device"
+        ],
+        "lineNumber": 33,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Kotlin",
+          "from list",
+          "same device",
+          "Web verifier",
+          "same device"
+        ],
+        "lineNumber": 34,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user initiates a <credential> issuance using the <issuer>\n\rAnd the issuance method is <issuance_method>\n\rAnd the issuance is performed on a <issue_scenario> for the <credential> and <issuance_method>\n\rWhen the issuance flow is completed\n\rThen the credential is stored in the Wallet\n\rAnd the user accesses the Relying Party service through their mobile device using <verifier>\n\rWhen the user chooses to present an attestation type\n\rThen the Relying Party service navigates the user to the EUDI Wallet\n\rWhen the user is unable to authenticate using a six-digit PIN or Biometrics\n\rThen the Wallet displays an authentication error\n\rAnd the user is allowed to attempt the authentication again\n\rWhen the user verifies their identity using a six-digit PIN or Biometrics\n\rAnd the authentication is completed successfully\n\rThen the EUDI Wallet notifies the user that the Relying Party is requesting an attestation with <presentation_scenario>\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user initiates a <credential> issuance using the <issuer>\nAnd the issuance method is <issuance_method>\nAnd the issuance is performed on a <issue_scenario> for the <credential> and <issuance_method>\nWhen the issuance flow is completed\nThen the credential is stored in the Wallet\nAnd the user accesses the Relying Party service through their mobile device using <verifier>\nWhen the user chooses to present an attestation type\nThen the Relying Party service navigates the user to the EUDI Wallet\nWhen the user is unable to authenticate using a six-digit PIN or Biometrics\nThen the Wallet displays an authentication error\nAnd the user is allowed to attempt the authentication again\nWhen the user verifies their identity using a six-digit PIN or Biometrics\nAnd the authentication is completed successfully\nThen the EUDI Wallet notifies the user that the Relying Party is requesting an attestation with <presentation_scenario>"
+}

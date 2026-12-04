@@ -1,0 +1,181 @@
+{
+  "name": "Verify onboarding screens and wallet setup information",
+  "id": "user-onboarding-experience;verify-onboarding-screens-and-wallet-setup-information",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/improveOnboardingFlowUIeudidoctestingapplication:Verify onboarding screens and wallet setup information",
+  "methodName": "Verify onboarding screens and wallet setup information",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user launches the application for the first time or opens it again",
+      "duration": 4043,
+      "startTime": "2026-12-02T19:11:24.240725Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "When the user proceeds through the onboarding flow",
+      "duration": 0,
+      "startTime": "2026-12-02T19:11:28.284539Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then the updated wallet logo is shown consistently across the onboarding screens",
+      "duration": 424,
+      "startTime": "2026-12-02T19:11:28.284695Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And the message Secure your wallet with a PIN code and connect to your National System is displayed on the screen",
+      "duration": 512,
+      "startTime": "2026-12-02T19:11:28.710560Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the Type a PIN label is displayed above the PIN input fields",
+      "duration": 524,
+      "startTime": "2026-12-02T19:11:29.223079Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "And the Next button is not displayed after a PIN is entered",
+      "duration": 0,
+      "startTime": "2026-12-02T19:11:29.747654Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "When the user completes the PIN entry",
+      "duration": 2501,
+      "startTime": "2026-12-02T19:11:29.748039Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "And the Confirm PIN label is displayed above the input fields",
+      "duration": 1328,
+      "startTime": "2026-12-02T19:11:32.249703Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "And the user re-enters the PIN",
+      "duration": 2544,
+      "startTime": "2026-12-02T19:11:33.578589Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 10,
+      "description": "When the user opens the application again after successfully issuing a PID",
+      "duration": 97102,
+      "startTime": "2026-12-02T19:11:36.125629Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 11,
+      "description": "And navigates to the Home tab",
+      "duration": 694,
+      "startTime": "2026-12-02T19:13:13.230984Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 12,
+      "description": "Then the greeting displays Welcome, [Name]",
+      "duration": 302,
+      "startTime": "2026-12-02T19:13:13.925622Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/improveOnboardingFlowUIeudidoctestingapplication",
+    "storyName": "User onboarding experience",
+    "displayName": "User onboarding experience",
+    "path": "android/regressionTests/Automated_Regression_Tests/improveOnboardingFlowUIeudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveOnboardingFlowUIeudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a new user\n  I want a clear onboarding flow\n  So that I can set up my wallet smoothly",
+    "type": "feature"
+  },
+  "title": "Verify onboarding screens and wallet setup information",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_IOFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IOFUEDTA_TC_01"
+    },
+    {
+      "name": "US_IOFUEDTA",
+      "type": "tag",
+      "displayName": "US_IOFUEDTA"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:10:55.149422Z[UTC]",
+  "endTime": "2026-12-02T19:13:14.283339Z[UTC]",
+  "duration": 33134,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

@@ -1,0 +1,11 @@
+Serenity report generated 04-12-2026 12:49:39
+
+Number of scenarios:  99
+Number of test cases: 146
+Passed:               144
+Failed:               2
+Failed with errors:   0
+Compromised:          0
+Pending:              0
+Ignored:              0
+Skipped:              0

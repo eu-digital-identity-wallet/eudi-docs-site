@@ -1,0 +1,204 @@
+{
+  "name": "User initiates credential issuance",
+  "id": "pre-authorization-code-same-device;user-initiates-credential-issuance",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/preAuthorizationCodeSameDevice:User initiates credential issuance",
+  "methodName": "User initiates credential issuance",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user is accessing the issuer service",
+      "duration": 18751,
+      "startTime": "2026-12-04T11:27:11.598291+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "When the user selects to issue a document using pre-authorization",
+      "duration": 11385,
+      "startTime": "2026-12-04T11:27:30.350960+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then the user provides their personal information",
+      "duration": 111572,
+      "startTime": "2026-12-04T11:27:41.737670+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And a transaction code is generated",
+      "duration": 1741,
+      "startTime": "2026-12-04T11:29:33.311317+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the user chooses to register through the EUDI wallet app",
+      "duration": 257,
+      "startTime": "2026-12-04T11:29:35.054101+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "And the user is navigated to the EUDI wallet application",
+      "duration": 0,
+      "startTime": "2026-12-04T11:29:35.312509+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "And the user provides the PIN",
+      "duration": 9988,
+      "startTime": "2026-12-04T11:29:35.313292+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "When the issuer request is shown in the wallet app",
+      "duration": 7082,
+      "startTime": "2026-12-04T11:29:45.302352+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "Then the user selects ISSUE button",
+      "duration": 708,
+      "startTime": "2026-12-04T11:29:52.385631+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 10,
+      "description": "And the Wallet app prompts for the transaction code",
+      "duration": 111038,
+      "startTime": "2026-12-04T11:29:53.094741+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 11,
+      "description": "And the user enters the transaction code received from the Issuer",
+      "duration": 0,
+      "startTime": "2026-12-04T11:31:44.134099+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 12,
+      "description": "And the Wallet application shows a successful issuance message",
+      "duration": 6685,
+      "startTime": "2026-12-04T11:31:44.134852+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 13,
+      "description": "And the user selects the CONTINUE button",
+      "duration": 472,
+      "startTime": "2026-12-04T11:31:50.821183+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 14,
+      "description": "Then the document appears on the documents screen",
+      "duration": 1647,
+      "startTime": "2026-12-04T11:31:51.294459+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/preAuthorizationCodeSameDevice",
+    "storyName": "Pre-authorization code same device",
+    "displayName": "Pre-authorization code same device",
+    "path": "android/regressionTests/Automated_Regression_Tests/preAuthorizationCodeSameDevice",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "preAuthorizationCodeSameDevice",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user of the issuer service\n  I want to be able to issue a credential using a transaction code\n  So that it can be securely added to my EUDI Wallet",
+    "type": "feature"
+  },
+  "title": "User initiates credential issuance",
+  "description": "",
+  "tags": [
+    {
+      "name": "rerun_test",
+      "type": "tag",
+      "displayName": "rerun_test"
+    },
+    {
+      "name": "US_PACSD",
+      "type": "tag",
+      "displayName": "US_PACSD"
+    },
+    {
+      "name": "US_PACSD_TC_01",
+      "type": "tag",
+      "displayName": "US_PACSD_TC_01"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-04T11:26:47.622899+02:00[Europe/Athens]",
+  "endTime": "2026-12-04T11:31:53.006571+02:00[Europe/Athens]",
+  "duration": 42726,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

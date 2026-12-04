@@ -1,0 +1,453 @@
+{
+  "name": "Add a document to the EUDI Wallet by scanning a QR code",
+  "id": "issuing-and-storing-attestations-in-the-eudi-wallet-via-qr-code;add-a-document-to-the-eudi-wallet-by-scanning-a-qr-code",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/addDocumentByScanningQRCode:Add a document to the EUDI Wallet by scanning a QR code",
+  "methodName": "Add a document to the EUDI Wallet by scanning a QR code",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Add a document to the EUDI Wallet by scanning a QR code ({issuer=Python})",
+      "duration": 177243,
+      "startTime": "2026-12-02T18:38:11.583793+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 31,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user visits the Issuer service, generates a QR code for a PID attestation using Python and returns to the Home screen of the Wallet",
+          "duration": 56451,
+          "startTime": "2026-12-02T18:38:17.667047+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "When the user opens the Documents screen",
+          "duration": 1981,
+          "startTime": "2026-12-02T18:39:14.120941+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "Then the Documents screen is displayed",
+          "duration": 523,
+          "startTime": "2026-12-02T18:39:16.103578+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the user taps the add document button on the Documents screen",
+          "duration": 1480,
+          "startTime": "2026-12-02T18:39:16.628253+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "Then the wallet displays the Add document screen",
+          "duration": 405,
+          "startTime": "2026-12-02T18:39:18.109668+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "When the user selects the option to scan a QR code",
+          "duration": 2968,
+          "startTime": "2026-12-02T18:39:18.516421+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "Then the wallet opens the scanner to scan the QR code rendered by the Issuer",
+          "duration": 309,
+          "startTime": "2026-12-02T18:39:21.485325+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "When the user scans a valid QR code rendered by the Issuer",
+          "duration": 647,
+          "startTime": "2026-12-02T18:39:21.795867+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "Then the wallet displays the credential offer with the attestation to be issued and the name of the issuer",
+          "duration": 2337,
+          "startTime": "2026-12-02T18:39:22.443367+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "When the user selects the Cancel button on the credential offer",
+          "duration": 1521,
+          "startTime": "2026-12-02T18:39:24.782143+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "Then the issuing process is canceled",
+          "duration": 0,
+          "startTime": "2026-12-02T18:39:26.304399+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "And the user is returned to the Documents screen",
+          "duration": 1466,
+          "startTime": "2026-12-02T18:39:26.305273+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "When the user scans a valid QR code rendered by the Issuer",
+          "duration": 165,
+          "startTime": "2026-12-02T18:39:27.773138+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the user selects the Add document button on the credential offer",
+          "duration": 6645,
+          "startTime": "2026-12-02T18:39:27.939196+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "Then the user proceeds with the attestation issuing flow",
+          "duration": 66071,
+          "startTime": "2026-12-02T18:39:34.585190+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "And the wallet displays a success screen with the details of the issued attestation",
+          "duration": 23781,
+          "startTime": "2026-12-02T18:40:40.657651+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "When the user closes the success screen",
+          "duration": 1705,
+          "startTime": "2026-12-02T18:41:04.440113+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "Then the attestation is added to the EUDI Wallet",
+          "duration": 1613,
+          "startTime": "2026-12-02T18:41:06.146259+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "description": "2: Add a document to the EUDI Wallet by scanning a QR code ({issuer=Kotlin})",
+      "duration": 4720,
+      "startTime": "2026-12-02T18:41:08.877206+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 32,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user visits the Issuer service, generates a QR code for a PID attestation using Kotlin and returns to the Home screen of the Wallet",
+          "duration": 51941,
+          "startTime": "2026-12-02T20:10:06.050057+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "When the user opens the Documents screen",
+          "duration": 2021,
+          "startTime": "2026-12-02T20:10:57.994472+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "Then the Documents screen is displayed",
+          "duration": 535,
+          "startTime": "2026-12-02T20:11:00.016367+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the user taps the add document button on the Documents screen",
+          "duration": 1472,
+          "startTime": "2026-12-02T20:11:00.552607+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "Then the wallet displays the Add document screen",
+          "duration": 343,
+          "startTime": "2026-12-02T20:11:02.026614+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 7,
+          "description": "When the user selects the option to scan a QR code",
+          "duration": 2805,
+          "startTime": "2026-12-02T20:11:02.370435+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 8,
+          "description": "Then the wallet opens the scanner to scan the QR code rendered by the Issuer",
+          "duration": 305,
+          "startTime": "2026-12-02T20:11:05.177010+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 9,
+          "description": "When the user scans a valid QR code rendered by the Issuer",
+          "duration": 684,
+          "startTime": "2026-12-02T20:11:05.483870+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 10,
+          "description": "Then the wallet displays the credential offer with the attestation to be issued and the name of the issuer",
+          "duration": 2549,
+          "startTime": "2026-12-02T20:11:06.168437+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 11,
+          "description": "When the user selects the Cancel button on the credential offer",
+          "duration": 1703,
+          "startTime": "2026-12-02T20:11:08.718647+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 12,
+          "description": "Then the issuing process is canceled",
+          "duration": 0,
+          "startTime": "2026-12-02T20:11:10.423413+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 13,
+          "description": "And the user is returned to the Documents screen",
+          "duration": 1848,
+          "startTime": "2026-12-02T20:11:10.424474+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 14,
+          "description": "When the user scans a valid QR code rendered by the Issuer",
+          "duration": 191,
+          "startTime": "2026-12-02T20:11:12.273748+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 15,
+          "description": "And the user selects the Add document button on the credential offer",
+          "duration": 5865,
+          "startTime": "2026-12-02T20:11:12.465485+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 16,
+          "description": "Then the user proceeds with the attestation issuing flow",
+          "duration": 20134,
+          "startTime": "2026-12-02T20:11:18.332395+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 17,
+          "description": "And the wallet displays a success screen with the details of the issued attestation",
+          "duration": 20751,
+          "startTime": "2026-12-02T20:11:38.468211+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 18,
+          "description": "When the user closes the success screen",
+          "duration": 1797,
+          "startTime": "2026-12-02T20:11:59.220182+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 19,
+          "description": "Then the attestation is added to the EUDI Wallet",
+          "duration": 1589,
+          "startTime": "2026-12-02T20:12:01.018957+02:00[Europe/Athens]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/addDocumentByScanningQRCode",
+    "storyName": "Issuing and storing attestations in the EUDI Wallet via QR code",
+    "displayName": "Issuing and storing attestations in the EUDI Wallet via QR code",
+    "path": "ios/regressionTests/Automated_Regression_Tests/addDocumentByScanningQRCode",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "addDocumentByScanningQRCode",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to issue and store attestations in my EUDI Wallet advertised by issuers\n  So that I can prove to the Relying Parties that I own them when I am requested using my EUDI Wallet",
+    "type": "feature"
+  },
+  "title": "Add a document to the EUDI Wallet by scanning a QR code",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_ADBSQRC",
+      "type": "tag",
+      "displayName": "US_ADBSQRC"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "US_ADBSQRC_TC_01",
+      "type": "tag",
+      "displayName": "US_ADBSQRC_TC_01"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:38:11.583071+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T18:41:13.597521+02:00[Europe/Athens]",
+  "duration": 62535,
+  "projectKey": "",
+  "annotatedResult": "SUCCESS",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "Python"
+        ],
+        "lineNumber": 31,
+        "result": "SUCCESS"
+      },
+      {
+        "values": [
+          "Kotlin"
+        ],
+        "lineNumber": 32,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user visits the Issuer service, generates a QR code for a PID attestation using <issuer> and returns to the Home screen of the Wallet\n\rWhen the user opens the Documents screen\n\rThen the Documents screen is displayed\n\rWhen the user taps the add document button on the Documents screen\n\rThen the wallet displays the Add document screen\n\rWhen the user selects the option to scan a QR code\n\rThen the wallet opens the scanner to scan the QR code rendered by the Issuer\n\rWhen the user scans a valid QR code rendered by the Issuer\n\rThen the wallet displays the credential offer with the attestation to be issued and the name of the issuer\n\rWhen the user selects the Cancel button on the credential offer\n\rThen the issuing process is canceled\n\rAnd the user is returned to the Documents screen\n\rWhen the user scans a valid QR code rendered by the Issuer\n\rAnd the user selects the Add document button on the credential offer\n\rThen the user proceeds with the attestation issuing flow\n\rAnd the wallet displays a success screen with the details of the issued attestation\n\rWhen the user closes the success screen\n\rThen the attestation is added to the EUDI Wallet\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user visits the Issuer service, generates a QR code for a PID attestation using <issuer> and returns to the Home screen of the Wallet\nWhen the user opens the Documents screen\nThen the Documents screen is displayed\nWhen the user taps the add document button on the Documents screen\nThen the wallet displays the Add document screen\nWhen the user selects the option to scan a QR code\nThen the wallet opens the scanner to scan the QR code rendered by the Issuer\nWhen the user scans a valid QR code rendered by the Issuer\nThen the wallet displays the credential offer with the attestation to be issued and the name of the issuer\nWhen the user selects the Cancel button on the credential offer\nThen the issuing process is canceled\nAnd the user is returned to the Documents screen\nWhen the user scans a valid QR code rendered by the Issuer\nAnd the user selects the Add document button on the credential offer\nThen the user proceeds with the attestation issuing flow\nAnd the wallet displays a success screen with the details of the issued attestation\nWhen the user closes the success screen\nThen the attestation is added to the EUDI Wallet"
+}

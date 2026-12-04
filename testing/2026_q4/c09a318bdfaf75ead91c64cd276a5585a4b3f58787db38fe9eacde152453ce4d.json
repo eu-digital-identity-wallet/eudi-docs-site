@@ -1,0 +1,141 @@
+{
+  "name": "Verify History screen UI updates",
+  "id": "validate-history-flow-ui-improvements;verify-history-screen-ui-updates",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/improveHistoryFlowUieudidoctestingapplication:Verify History screen UI updates",
+  "methodName": "Verify History screen UI updates",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the History section is displayed",
+      "duration": 12830,
+      "startTime": "2026-12-04T11:25:48.518636+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "And the corresponding icon should be updated to History",
+      "duration": 367,
+      "startTime": "2026-12-04T11:26:01.349715+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then all references to Transactions should be displayed as History",
+      "duration": 878,
+      "startTime": "2026-12-04T11:26:01.717436+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And the search field should be labelled Search",
+      "duration": 355,
+      "startTime": "2026-12-04T11:26:02.596033+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the filter section is collapsed",
+      "duration": 1045,
+      "startTime": "2026-12-04T11:26:02.951552+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "And collapsed filter sections should display a downward arrow",
+      "duration": 1998,
+      "startTime": "2026-12-04T11:26:03.997468+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "Then expanded filter sections should display an upward arrow",
+      "duration": 362,
+      "startTime": "2026-12-04T11:26:05.996650+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/improveHistoryFlowUieudidoctestingapplication",
+    "storyName": "Validate History Flow UI Improvements",
+    "displayName": "Validate History Flow UI Improvements",
+    "path": "android/regressionTests/Automated_Regression_Tests/improveHistoryFlowUieudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveHistoryFlowUieudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user\n  I want the History interface to be clear and consistent\n  So that I can easily navigate and understand my previous activities",
+    "type": "feature"
+  },
+  "title": "Verify History screen UI updates",
+  "description": "",
+  "tags": [
+    {
+      "name": "rerun_test",
+      "type": "tag",
+      "displayName": "rerun_test"
+    },
+    {
+      "name": "US_IHFUEDTA",
+      "type": "tag",
+      "displayName": "US_IHFUEDTA"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "US_IHFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IHFUEDTA_TC_01"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-04T11:25:21.164807+02:00[Europe/Athens]",
+  "endTime": "2026-12-04T11:26:06.419317+02:00[Europe/Athens]",
+  "duration": 40184,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

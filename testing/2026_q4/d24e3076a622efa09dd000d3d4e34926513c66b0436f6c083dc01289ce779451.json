@@ -1,0 +1,109 @@
+{
+  "name": "Verify Add Document screen options and issuance display",
+  "id": "improve-add-document-flow-ui;verify-add-document-screen-options-and-issuance-display",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/improveAddDocumentFlowUieudidoctestingapplication:Verify Add Document screen options and issuance display",
+  "methodName": "Verify Add Document screen options and issuance display",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user opens the Add Document screen",
+      "duration": 12348,
+      "startTime": "2026-12-02T19:01:55.536960Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "When the user selects add document from the list",
+      "duration": 1534,
+      "startTime": "2026-12-02T19:02:07.885691Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then the QR code option is displayed in the top right corner",
+      "duration": 314,
+      "startTime": "2026-12-02T19:02:09.421076Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And when the user proceeds with attestation issuance, no instance count is shown",
+      "duration": 128895,
+      "startTime": "2026-12-02T19:02:09.735807Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/improveAddDocumentFlowUieudidoctestingapplication",
+    "storyName": "Improve Add Document Flow UI",
+    "displayName": "Improve Add Document Flow UI",
+    "path": "android/regressionTests/Automated_Regression_Tests/improveAddDocumentFlowUieudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveAddDocumentFlowUieudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user\n  I want a clearer and more consistent experience when adding documents to my wallet\n  So that I can easily understand available actions and complete the process without confusion",
+    "type": "feature"
+  },
+  "title": "Verify Add Document screen options and issuance display",
+  "description": "",
+  "tags": [
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "US_IADFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IADFUEDTA_TC_01"
+    },
+    {
+      "name": "US_IADFUEDTA",
+      "type": "tag",
+      "displayName": "US_IADFUEDTA"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T19:01:32.291668Z[UTC]",
+  "endTime": "2026-12-02T19:04:18.688077Z[UTC]",
+  "duration": 35592,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

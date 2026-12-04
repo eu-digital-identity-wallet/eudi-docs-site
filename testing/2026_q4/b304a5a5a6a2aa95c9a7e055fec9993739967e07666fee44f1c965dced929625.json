@@ -1,0 +1,205 @@
+{
+  "name": "Verify onboarding screens and wallet setup information",
+  "id": "user-onboarding-experience;verify-onboarding-screens-and-wallet-setup-information",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/improveOnboardingFlowUIeudidoctestingapplication:Verify onboarding screens and wallet setup information",
+  "methodName": "Verify onboarding screens and wallet setup information",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user launches the application for the first time or opens it again",
+      "duration": 3,
+      "startTime": "2026-12-02T18:58:44.317535+02:00[Europe/Athens]",
+      "exception": {
+        "errorType": "java.lang.NullPointerException",
+        "message": "Cannot invoke \"org.openqa.selenium.support.ui.WebDriverWait.until(java.util.function.Function)\" because the return value of \"eu.europa.eudi.utils.factory.MobileWebDriverFactory.getWait()\" is null",
+        "stackTrace": [
+          {
+            "declaringClass": "eu.europa.eudi.pages.Wallet",
+            "methodName": "eudiPageIsDisplayed",
+            "fileName": "Wallet.java",
+            "lineNumber": 2954
+          },
+          {
+            "declaringClass": "eu.europa.eudi.stepdefs.AutomatedStepDefs",
+            "methodName": "theUserLaunchesTheApplicationForTheFirstTimeOrOpensItAgain",
+            "fileName": "AutomatedStepDefs.java",
+            "lineNumber": 1795
+          },
+          {
+            "declaringClass": "\u273d",
+            "methodName": "the user launches the application for the first time or opens it again",
+            "fileName": "file:///Users/ftheofil/Documents/eudi-doc-testing-application-internal/src/test/resources/features/ios/regressionTests/Automated_Regression_Tests/improveOnboardingFlowUIeudidoctestingapplication.feature",
+            "lineNumber": 9
+          }
+        ]
+      },
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "When the user proceeds through the onboarding flow",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.320896+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then the updated wallet logo is shown consistently across the onboarding screens",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.321182+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And the message Secure your wallet with a PIN code and connect to your National System is displayed on the screen",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.321441+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the Type a PIN label is displayed above the PIN input fields",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.321712+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "And the Next button is not displayed after a PIN is entered",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.321975+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "When the user completes the PIN entry",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.322198+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "And the Confirm PIN label is displayed above the input fields",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.322421+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "And the user re-enters the PIN",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.322676+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 10,
+      "description": "When the user opens the application again after successfully issuing a PID",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.322911+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 11,
+      "description": "And navigates to the Home tab",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.323142+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 12,
+      "description": "Then the greeting displays Welcome, [Name]",
+      "duration": 0,
+      "startTime": "2026-12-02T18:58:44.323373+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/improveOnboardingFlowUIeudidoctestingapplication",
+    "storyName": "User onboarding experience",
+    "displayName": "User onboarding experience",
+    "path": "ios/regressionTests/Automated_Regression_Tests/improveOnboardingFlowUIeudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveOnboardingFlowUIeudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a new user\n  I want a clear onboarding flow\n  So that I can set up my wallet smoothly",
+    "type": "feature"
+  },
+  "title": "Verify onboarding screens and wallet setup information",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_IOFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IOFUEDTA_TC_01"
+    },
+    {
+      "name": "US_IOFUEDTA",
+      "type": "tag",
+      "displayName": "US_IOFUEDTA"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:58:39.482321+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T18:58:44.324548+02:00[Europe/Athens]",
+  "duration": 4842,
+  "projectKey": "",
+  "annotatedResult": "SUCCESS",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS"
+}

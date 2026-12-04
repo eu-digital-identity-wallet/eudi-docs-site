@@ -1,0 +1,159 @@
+{
+  "name": "Display Trust Mark when opening the Wallet for the first time",
+  "id": "view-wallet-solution-certification-information;display-trust-mark-when-opening-the-wallet-for-the-first-time",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/ViewWalletCertificationInformation:Display Trust Mark when opening the Wallet for the first time",
+  "methodName": "Display Trust Mark when opening the Wallet for the first time",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user opens the Wallet for first time",
+      "duration": 1,
+      "startTime": "2026-12-02T18:37:36.862770+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "And the Wallet displays Trust Mark view",
+      "duration": 1706,
+      "startTime": "2026-12-02T18:37:36.864083+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "When the user selects the Continue button",
+      "duration": 1230,
+      "startTime": "2026-12-02T18:37:38.571457+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And the Wallet displays Login screen",
+      "duration": 21965,
+      "startTime": "2026-12-02T18:37:39.803206+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "And the authenticated user is on Wallet home screen",
+      "duration": 348,
+      "startTime": "2026-12-02T18:38:01.770052+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "When user selects the burger menu and chooses About EUDI Wallet",
+      "duration": 2732,
+      "startTime": "2026-12-02T18:38:02.119189+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "And Trust Mark content is displayed",
+      "duration": 427,
+      "startTime": "2026-12-02T18:38:04.852049+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "Then Wallet displays general informational text explaining the certification of Wallet Solutions within the EUDI Wallet ecosystem",
+      "duration": 0,
+      "startTime": "2026-12-02T18:38:05.280004+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "And Wallet displays informational text according to the device language settings",
+      "duration": 330,
+      "startTime": "2026-12-02T18:38:05.281007+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/ViewWalletCertificationInformation",
+    "storyName": "View Wallet Solution certification information",
+    "displayName": "View Wallet Solution certification information",
+    "path": "ios/regressionTests/Automated_Regression_Tests/ViewWalletCertificationInformation",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "ViewWalletCertificationInformation",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a EUDI Wallet User\n  I want to view information about the certification of the Wallet Solution,\n  so that I understand what wallet certification means and how the wallet solution is certified within the European Digital Identity framework.",
+    "type": "feature"
+  },
+  "title": "Display Trust Mark when opening the Wallet for the first time",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_VWCI_TC_01",
+      "type": "tag",
+      "displayName": "US_VWCI_TC_01"
+    },
+    {
+      "name": "US_VWCI",
+      "type": "tag",
+      "displayName": "US_VWCI"
+    },
+    {
+      "name": "GERMAN_LANGUAGE",
+      "type": "tag",
+      "displayName": "GERMAN_LANGUAGE"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:37:30.770297+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T18:38:06.748549+02:00[Europe/Athens]",
+  "duration": 6093,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

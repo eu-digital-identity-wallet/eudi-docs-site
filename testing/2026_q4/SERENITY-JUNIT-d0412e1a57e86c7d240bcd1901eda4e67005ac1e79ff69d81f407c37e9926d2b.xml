@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="PID-07 Issuing mdoc and sd-jwt PID together at once" skipped="0" tests="1" time="257.44" timestamp="2026-12-02 08:26:05"><testcase name="Issuing and storing PID in both mdoc and SD-JWT VC formats"/></testsuite>

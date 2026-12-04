@@ -1,0 +1,162 @@
+{
+  "name": "Verify Authentication introduction and guidance",
+  "id": "improve-authentication-flow-ui;verify-authentication-introduction-and-guidance",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/improveAuthenticationFlowUIeudidoctestingapplication:Verify Authentication introduction and guidance",
+  "methodName": "Verify Authentication introduction and guidance",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "1: Verify Authentication introduction and guidance ({credential=PID (MSO Mdoc), issuer=Python})",
+      "duration": 66715,
+      "startTime": "2026-12-02T19:04:18.796873Z[UTC]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0,
+      "lineNumber": 18,
+      "children": [
+        {
+          "number": 2,
+          "description": "Given the user is on the Home page and then selects Authenticate with PID (MSO Mdoc) and Python",
+          "duration": 11098,
+          "startTime": "2026-12-02T19:04:51.774612Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 3,
+          "description": "When the user chooses in person",
+          "duration": 17955,
+          "startTime": "2026-12-02T19:05:02.873918Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 4,
+          "description": "And the title Authenticate my identity is shown",
+          "duration": 1086,
+          "startTime": "2026-12-02T19:05:20.832046Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 5,
+          "description": "When the user chooses online",
+          "duration": 2365,
+          "startTime": "2026-12-02T19:05:21.918713Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        },
+        {
+          "number": 6,
+          "description": "Then the scan the QR code provided by the interacting party is displayed",
+          "duration": 1169,
+          "startTime": "2026-12-02T19:05:24.284783Z[UTC]",
+          "result": "SUCCESS",
+          "precondition": false,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/improveAuthenticationFlowUIeudidoctestingapplication",
+    "storyName": "Improve Authentication Flow UI",
+    "displayName": "Improve Authentication Flow UI",
+    "path": "android/regressionTests/Automated_Regression_Tests/improveAuthenticationFlowUIeudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveAuthenticationFlowUIeudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user\n  I want clear guidance when authenticating my identity\n  So that I understand what action is required and can complete the authentication process without confusion",
+    "type": "feature"
+  },
+  "title": "Verify Authentication introduction and guidance",
+  "description": "",
+  "tags": [
+    {
+      "name": "automation",
+      "type": "tag",
+      "displayName": "automation"
+    },
+    {
+      "name": "US_IAFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IAFUEDTA_TC_01"
+    },
+    {
+      "name": "US_IAFUEDTA",
+      "type": "tag",
+      "displayName": "US_IAFUEDTA"
+    },
+    {
+      "name": "Q2_2026",
+      "type": "tag",
+      "displayName": "Q2_2026"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    }
+  ],
+  "startTime": "2026-12-02T19:04:18.796705Z[UTC]",
+  "endTime": "2026-12-02T19:05:25.513616Z[UTC]",
+  "duration": 44076,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "dataTable": {
+    "headers": [
+      "credential",
+      "issuer"
+    ],
+    "rows": [
+      {
+        "values": [
+          "PID (MSO Mdoc)",
+          "Python"
+        ],
+        "lineNumber": 18,
+        "result": "SUCCESS"
+      }
+    ],
+    "predefinedRows": true,
+    "scenarioOutline": "Given the user is on the Home page and then selects Authenticate with <credential> and <issuer>\n\rWhen the user chooses in person\n\rAnd the title Authenticate my identity is shown\n\rWhen the user chooses online\n\rThen the scan the QR code provided by the interacting party is displayed\n\r",
+    "dataSetDescriptors": [
+      {
+        "startRow": 0,
+        "rowCount": 0,
+        "name": "",
+        "description": ""
+      }
+    ]
+  },
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "scenarioOutline": "Given the user is on the Home page and then selects Authenticate with <credential> and <issuer>\nWhen the user chooses in person\nAnd the title Authenticate my identity is shown\nWhen the user chooses online\nThen the scan the QR code provided by the interacting party is displayed",
+  "annotatedResult": "SUCCESS"
+}

@@ -1,0 +1,271 @@
+{
+  "name": "Verify + button is removed",
+  "id": "user-document-management-experience;verify-+-button-is-removed",
+  "scenarioId": "ios/regressionTests/Automated_Regression_Tests/improveDocumentFlowUieudidoctestingapplication:Verify + button is removed",
+  "methodName": "Verify + button is removed",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user launches the app",
+      "duration": 24652,
+      "startTime": "2026-12-02T18:50:37.985125+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "When Document List screen is displayed",
+      "duration": 0,
+      "startTime": "2026-12-02T18:51:02.638405+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then the + button is not visible anymore",
+      "duration": 61955,
+      "startTime": "2026-12-02T18:51:02.639245+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "And the user is on Document List screen",
+      "duration": 778,
+      "startTime": "2026-12-02T18:52:04.595468+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "Then search field should display the label Search",
+      "duration": 518,
+      "startTime": "2026-12-02T18:52:05.374489+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 6,
+      "description": "When user scrolls down the list",
+      "duration": 0,
+      "startTime": "2026-12-02T18:52:05.893736+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 7,
+      "description": "Then Add document FAB should collapse to icon only",
+      "duration": 0,
+      "startTime": "2026-12-02T18:52:05.894734+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 8,
+      "description": "When user scrolls up",
+      "duration": 0,
+      "startTime": "2026-12-02T18:52:05.895179+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 9,
+      "description": "Then FAB should expand to show label and icon",
+      "duration": 0,
+      "startTime": "2026-12-02T18:52:05.895548+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 10,
+      "description": "Given user opens a document details screen",
+      "duration": 1793,
+      "startTime": "2026-12-02T18:52:05.895921+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 11,
+      "description": "When user navigates at the bottom of the screen",
+      "duration": 44845,
+      "startTime": "2026-12-02T18:52:07.690336+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 12,
+      "description": "And the remaining instances section is displayed at the bottom of the screen page",
+      "duration": 560,
+      "startTime": "2026-12-02T18:52:52.535928+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 13,
+      "description": "And Eye button should be placed next to Document Details text",
+      "duration": 7941,
+      "startTime": "2026-12-02T18:52:53.097348+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 14,
+      "description": "When user observes the top of the screen",
+      "duration": 0,
+      "startTime": "2026-12-02T18:53:01.039149+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 15,
+      "description": "And Issuer details card is displayed on top",
+      "duration": 3219,
+      "startTime": "2026-12-02T18:53:01.039575+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 16,
+      "description": "And button should be labeled Remove from wallet",
+      "duration": 46150,
+      "startTime": "2026-12-02T18:53:04.260501+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 17,
+      "description": "And text Delete document should not be visible",
+      "duration": 0,
+      "startTime": "2026-12-02T18:53:50.411584+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 18,
+      "description": "And user opens the Filter screen on device",
+      "duration": 3535,
+      "startTime": "2026-12-02T18:53:50.412241+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 19,
+      "description": "And filter section is collapsed",
+      "duration": 826,
+      "startTime": "2026-12-02T18:53:53.948174+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 20,
+      "description": "And use switches instead of checkboxes on filters",
+      "duration": 664,
+      "startTime": "2026-12-02T18:53:54.775231+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 21,
+      "description": "Then a check button should be visible in upper right corner",
+      "duration": 722,
+      "startTime": "2026-12-02T18:53:55.440394+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 22,
+      "description": "And the Apply button should not be visible anymore",
+      "duration": 0,
+      "startTime": "2026-12-02T18:53:56.163709+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "ios/regressionTests/Automated_Regression_Tests/improveDocumentFlowUieudidoctestingapplication",
+    "storyName": "User document management experience",
+    "displayName": "User document management experience",
+    "path": "ios/regressionTests/Automated_Regression_Tests/improveDocumentFlowUieudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "ios",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveDocumentFlowUieudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user\n  I want a clearer and more intuitive document management experience\n  So that I can view, manage, and update my documents with minimal confusion and consistent UI patterns",
+    "type": "feature"
+  },
+  "title": "Verify + button is removed",
+  "description": "",
+  "tags": [
+    {
+      "name": "US_IDFUEDTA",
+      "type": "tag",
+      "displayName": "US_IDFUEDTA"
+    },
+    {
+      "name": "US_IDFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IDFUEDTA_TC_01"
+    },
+    {
+      "name": "IOS",
+      "type": "tag",
+      "displayName": "IOS"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-02T18:50:31.815919+02:00[Europe/Athens]",
+  "endTime": "2026-12-02T18:53:57.277758+02:00[Europe/Athens]",
+  "duration": 30821,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

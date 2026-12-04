@@ -1,0 +1,123 @@
+{
+  "name": "Verify Change PIN screen and cancellation prompt",
+  "id": "improve-my-wallet-flow-ui;verify-change-pin-screen-and-cancellation-prompt",
+  "scenarioId": "android/regressionTests/Automated_Regression_Tests/improveMyWalletFlowUIeudidoctestingapplication:Verify Change PIN screen and cancellation prompt",
+  "methodName": "Verify Change PIN screen and cancellation prompt",
+  "testSteps": [
+    {
+      "number": 1,
+      "description": "Given the user opens the Settings option",
+      "duration": 12273,
+      "startTime": "2026-12-04T12:10:34.211934+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 2,
+      "description": "When the user accesses the Change PIN screen",
+      "duration": 1283,
+      "startTime": "2026-12-04T12:10:46.487306+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 3,
+      "description": "Then the title is displayed as Change PIN",
+      "duration": 320,
+      "startTime": "2026-12-04T12:10:47.771384+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 4,
+      "description": "When the user taps Back button",
+      "duration": 979,
+      "startTime": "2026-12-04T12:10:48.093324+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    },
+    {
+      "number": 5,
+      "description": "Then a confirmation prompt is displayed with the text Cancel PIN change",
+      "duration": 866,
+      "startTime": "2026-12-04T12:10:49.073814+02:00[Europe/Athens]",
+      "result": "SUCCESS",
+      "precondition": false,
+      "level": 0
+    }
+  ],
+  "userStory": {
+    "id": "android/regressionTests/Automated_Regression_Tests/improveMyWalletFlowUIeudidoctestingapplication",
+    "storyName": "Improve My Wallet Flow UI",
+    "displayName": "Improve My Wallet Flow UI",
+    "path": "android/regressionTests/Automated_Regression_Tests/improveMyWalletFlowUIeudidoctestingapplication",
+    "pathElements": [
+      {
+        "name": "android",
+        "description": ""
+      },
+      {
+        "name": "regressionTests",
+        "description": ""
+      },
+      {
+        "name": "Automated_Regression_Tests",
+        "description": ""
+      },
+      {
+        "name": "improveMyWalletFlowUIeudidoctestingapplication",
+        "description": ""
+      }
+    ],
+    "narrative": "  As a user\n  I want clearer navigation and more intuitive options within the My Wallet section\n  So that I can easily access key information, manage my PIN, and understand available support resources",
+    "type": "feature"
+  },
+  "title": "Verify Change PIN screen and cancellation prompt",
+  "description": "",
+  "tags": [
+    {
+      "name": "rerun_test",
+      "type": "tag",
+      "displayName": "rerun_test"
+    },
+    {
+      "name": "US_IMWFUEDTA_TC_01",
+      "type": "tag",
+      "displayName": "US_IMWFUEDTA_TC_01"
+    },
+    {
+      "name": "US_IMWFUEDTA",
+      "type": "tag",
+      "displayName": "US_IMWFUEDTA"
+    },
+    {
+      "name": "ANDROID",
+      "type": "tag",
+      "displayName": "ANDROID"
+    },
+    {
+      "name": "GENERAL_TESTS",
+      "type": "tag",
+      "displayName": "GENERAL_TESTS"
+    },
+    {
+      "name": "automated",
+      "type": "tag",
+      "displayName": "automated"
+    }
+  ],
+  "startTime": "2026-12-04T12:09:46.711444+02:00[Europe/Athens]",
+  "endTime": "2026-12-04T12:10:50.005073+02:00[Europe/Athens]",
+  "duration": 59773,
+  "projectKey": "",
+  "isManualTestingUpToDate": false,
+  "manual": false,
+  "testSource": "Cucumber",
+  "order": 0,
+  "result": "SUCCESS",
+  "annotatedResult": "SUCCESS"
+}

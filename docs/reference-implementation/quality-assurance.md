@@ -106,6 +106,7 @@ Each release is accompanied by serenity-generated reports summarising test execu
 | 2026.07.39 - Demo | Functional | - [Functional test results](https://docs.eudi.dev/testing/2026_q2/){:target="_blank"} | ✅ Released |
 | 2026.08.41 - Demo | Functional | - [Functional test results](https://docs.eudi.dev/testing/2026_q3a/){:target="_blank"} | ✅ Released |
 | 2026.10.43 - Demo | Functional | - [Functional test results](https://docs.eudi.dev/testing/2026_q3/){:target="_blank"} | ✅ Released |
+| 2026.12.44 - Demo | Functional | - [Functional test results](https://docs.eudi.dev/testing/2026_q4/){:target="_blank"} | ✅ Released |
 
 Older releases remain available in the reports directory of the [testing repository](https://github.com/eu-digital-identity-wallet/eudi-doc-testing-application-internal/actions){:target="_blank"}.
 

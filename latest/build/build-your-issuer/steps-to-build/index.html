@@ -4394,19 +4394,20 @@ python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </
 </code></pre></div>
 </li>
 <li>
-<p>Setup env</p>
+<p>Setup configuration</p>
 </li>
 </ol>
 <ul>
-<li>Copy <code>app/.env.example</code> to <code>app/.env</code> and modify variables.</li>
+<li>Copy <code>app/config_issuer_backend_example.yaml</code> to <code>etc/issuer_config/config_issuer_backend.yaml</code> and modify variables.</li>
 </ul>
-<div class="highlight"><pre><span></span><code>cp<span class="w"> </span>app/.env.example<span class="w"> </span>app/.env
+<div class="highlight"><pre><span></span><code>cp<span class="w"> </span>app/config_issuer_backend_example.yaml<span class="w"> </span>etc/issuer_config/config_issuer_backend.yaml
 </code></pre></div>
+<p>The configuration location can be changed with the <code>ISSUER_CONFIG_PATH</code> environment variable.</p>
 <ol start="7">
 <li>Service Configuration</li>
 </ol>
 <ul>
-<li>Configure the service according to <a href="https://github.com/eu-digital-identity-wallet/eudi-srv-web-issuing-eudiw-py/blob/main/api_docs/configuration.md" target="_blank" rel="noopener">documentation</a>  </li>
+<li>Configure the service according to <a href="https://github.com/eu-digital-identity-wallet/eudi-srv-web-issuing-eudiw-py/blob/main/app/config_issuer_backend_example.yaml" target="_blank" rel="noopener">documentation</a>  </li>
 </ul>
 <ol start="8">
 <li>Install Authorization Server</li>
@@ -4558,16 +4559,16 @@ IP.1 = 127.0.0.1
 </ul>
 </li>
 <li>
-<p>Set Up Environment Variables</p>
-<p>Service parameters and sensitive settings are managed through an environment file.</p>
+<p>Set Up the Configuration File</p>
+<p>Service parameters and sensitive settings are managed through a YAML configuration file.</p>
 <ul>
 <li>
-<p><strong>Create the environment file:</strong> We recommend copying the example file to create your local configuration.</p>
+<p><strong>Create the configuration file:</strong> Copy the example file to create your local configuration.</p>
 </li>
 <li>
-<p><strong>Update variables:</strong> Edit the newly created <code>app/.env</code> file with your specific settings and credentials.</p>
+<p><strong>Update variables:</strong> Edit the newly created <code>etc/issuer_config/config_issuer_backend.yaml</code> file with your specific settings and credentials.</p>
 <ul>
-<li><em>Reference example:</em> <a href="https://github.com/eu-digital-identity-wallet/eudi-srv-web-issuing-eudiw-py/blob/main/app/.env.example" target="_blank" rel="noopener">.env example</a></li>
+<li><em>Reference example:</em> <a href="https://github.com/eu-digital-identity-wallet/eudi-srv-web-issuing-eudiw-py/blob/main/app/config_issuer_backend_example.yaml" target="_blank" rel="noopener">config_issuer_backend_example.yaml</a></li>
 </ul>
 </li>
 </ul>

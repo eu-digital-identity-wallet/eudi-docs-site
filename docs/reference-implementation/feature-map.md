@@ -26,9 +26,9 @@ The following table provides a high-level overview of the key user functionaliti
 | [Issuance](#issuance) | Issuance of verifiable credentials | Completed |
 | [Presentation](#presentation) | Presentation of verifiable credentials | Completed |
 | [rQES](#rqes) | Electronic signing with EUDI Wallet | Completed |
-| [Transaction Logs](#transaction-logs) | Log of historic transactions executed by the EUDI Wallet | In Progress |
-| [Request data deletion from RPs](#request-data-deletion-from-rps) | Users requesting data deletion from Relying Parties they have previously interacted with | In Progress |
-| [Report unlawful or suspicious requests to DPA(s)](#report-unlawful-or-suspicious-requests) | Users reporting suspicious data requests to national Data Protection Authorities | In Progress |
+| [Transaction Logs](#transaction-logs) | Log of historic transactions executed by the EUDI Wallet | Completed |
+| [Request data deletion from RPs](#request-data-deletion-from-rps) | Users requesting data deletion from Relying Parties they have previously interacted with | Completed |
+| [Report unlawful or suspicious requests to DPA(s)](#report-unlawful-or-suspicious-requests) | Users reporting suspicious data requests to national Data Protection Authorities | Completed |
 | [Attestation Revocation](#attestation-revocation) | Revoking issued attestations | Completed |
 | [Pseudonyms](#pseudonyms) | Using pseudonyms (i.e. passkeys) for authentication | Planned |
 | [Wallet Revocation](#wallet-revocation) | Revoking wallet instance | Completed |
@@ -108,7 +108,7 @@ EUDI Wallet Privacy Dashboard provides a record of transactions (i.e. data excha
 
 | Feature | Description | Status |
 | --- | --- | --- |
-| [Transaction Logs (Privacy Dashboard)](https://github.com/eu-digital-identity-wallet/eudi-wallet-reference-implementation-roadmap/issues/22){:target="_blank"} | The EUDI Wallet Privacy Dashboard provides a record of transactions (i.e. data exchanges) executed through the EUDI Wallet. Transaction logs provide a higher degree of transparency, privacy and control for Users over their personal data. | In Progress |
+| [Transaction Logs (Privacy Dashboard)](https://github.com/eu-digital-identity-wallet/eudi-wallet-reference-implementation-roadmap/issues/22){:target="_blank"} | The EUDI Wallet Privacy Dashboard provides a record of transactions (i.e. data exchanges) executed through the EUDI Wallet. Transaction logs provide a higher degree of transparency, privacy and control for Users over their personal data. | Completed |
 
 
 ---
@@ -120,7 +120,7 @@ This covers Users requesting data deletion from Relying Parties they have previo
 
 | Feature | Description | Status |
 | --- | --- | --- |
-|[Request Data Deletion](https://github.com/eu-digital-identity-wallet/eudi-wallet-reference-implementation-roadmap/issues/31){:target="_blank"}| Users request the deletion of their personal attributes from Relying Parties with which they have interacted through their Wallet Unit. | In Progress |
+|[Request Data Deletion](https://github.com/eu-digital-identity-wallet/eudi-wallet-reference-implementation-roadmap/issues/31){:target="_blank"}| Users request the deletion of their personal attributes from Relying Parties with which they have interacted through their Wallet Unit. | Completed |
 
 
 ---
@@ -132,7 +132,7 @@ Users report a Relying Party to the competent national Data Protection Authority
 
 | Feature | Description |Status |
 | --- | --- | --- |
-|[Report unlawful or suspicious requests](https://github.com/eu-digital-identity-wallet/eudi-wallet-reference-implementation-roadmap/issues/32){:target="_blank"}| Users, through the Wallet Unit, report a Relying Party to the competent national Data Protection Authority where an allegedly unlawful or suspicious request for data is received. | In Progress |
+|[Report unlawful or suspicious requests](https://github.com/eu-digital-identity-wallet/eudi-wallet-reference-implementation-roadmap/issues/32){:target="_blank"}| Users, through the Wallet Unit, report a Relying Party to the competent national Data Protection Authority where an allegedly unlawful or suspicious request for data is received. | Completed |
 
 
 ---
